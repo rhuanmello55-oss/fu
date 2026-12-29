@@ -1,0 +1,96 @@
+FutProMobile - Fase 3 / validação Unity 22 jogadores
+Unity 6000.7.1f1
+Registros por jogador extraídos do Unity Editor.log. Os IDs de Animator são HashCode de objeto da sessão, não persistem entre sessões.
+
+[AnimationValidation22] F01 ref=-871792524 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=0,19 moveSpeed=0,00m/s
+[AnimationValidation22] F02 ref=-1041300498 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=0,19 moveSpeed=0,00m/s
+[AnimationValidation22] F03 ref=394801854 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=0,57 moveSpeed=1,20m/s
+[AnimationValidation22] F04 ref=-181951444 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=0,57 moveSpeed=1,20m/s
+[AnimationValidation22] F05 ref=-1604714036 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=0,92 moveSpeed=3,00m/s
+[AnimationValidation22] F06 ref=1802694110 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=0,92 moveSpeed=3,00m/s
+[AnimationValidation22] F07 ref=-690475366 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=1,12 moveSpeed=5,70m/s
+[AnimationValidation22] F08 ref=1829373630 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=1,12 moveSpeed=5,70m/s
+[AnimationValidation22] F09 ref=-1751451396 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=1,12 moveSpeed=5,70m/s
+[AnimationValidation22] F10 ref=246533918 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=0,69 moveSpeed=2,40m/s
+[AnimationValidation22] F11 ref=-641025232 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=0,69 moveSpeed=2,40m/s
+[AnimationValidation22] F12 ref=1192208768 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,75 moveSpeed=0,00m/s
+[AnimationValidation22] F13 ref=853192820 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,75 moveSpeed=0,00m/s
+[AnimationValidation22] F14 ref=617068512 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=2,11 moveSpeed=0,00m/s
+[AnimationValidation22] F15 ref=447560538 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=2,11 moveSpeed=0,00m/s
+[AnimationValidation22] F16 ref=-1693253230 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,23 moveSpeed=0,00m/s
+[AnimationValidation22] F17 ref=2079850384 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,23 moveSpeed=0,00m/s
+[AnimationValidation22] F18 ref=916995400 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,68 moveSpeed=0,00m/s
+[AnimationValidation22] F19 ref=-1223818368 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,68 moveSpeed=0,00m/s
+[AnimationValidation22] F20 ref=212283984 requested=Lateral defensive positioning active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,90 progress=0,83 moveSpeed=2,00m/s
+[AnimationValidation22] GK01 ref=-1915190024 requested=Goalkeeper Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Idle.fbx animSpeed=1,00 progress=0,26 moveSpeed=0,00m/s
+[AnimationValidation22] GK02 ref=-1549494556 requested=Goalkeeper Catch active=Catch clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Catch.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] SUMMARY initial: 22/22 states; 22/22 independent Animator instances
+[AnimationValidation22] F01 ref=-871792524 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=0,81 moveSpeed=0,00m/s
+[AnimationValidation22] F02 ref=-1041300498 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=0,81 moveSpeed=0,00m/s
+[AnimationValidation22] F03 ref=394801854 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=2,38 moveSpeed=1,20m/s
+[AnimationValidation22] F04 ref=-181951444 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=2,38 moveSpeed=1,20m/s
+[AnimationValidation22] F05 ref=-1604714036 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=3,84 moveSpeed=3,00m/s
+[AnimationValidation22] F06 ref=1802694110 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=3,84 moveSpeed=3,00m/s
+[AnimationValidation22] F07 ref=-690475366 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=4,69 moveSpeed=5,70m/s
+[AnimationValidation22] F08 ref=1829373630 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=4,69 moveSpeed=5,70m/s
+[AnimationValidation22] F09 ref=-1751451396 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=4,69 moveSpeed=5,70m/s
+[AnimationValidation22] F10 ref=246533918 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=2,88 moveSpeed=2,40m/s
+[AnimationValidation22] F11 ref=-641025232 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=2,88 moveSpeed=2,40m/s
+[AnimationValidation22] F12 ref=1192208768 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F13 ref=853192820 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F14 ref=617068512 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F15 ref=447560538 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F16 ref=-1693253230 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F17 ref=2079850384 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F18 ref=916995400 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F19 ref=-1223818368 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F20 ref=212283984 requested=Lateral defensive positioning active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,90 progress=3,46 moveSpeed=2,00m/s
+[AnimationValidation22] GK01 ref=-1915190024 requested=Goalkeeper Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Idle.fbx animSpeed=1,00 progress=1,08 moveSpeed=0,00m/s
+[AnimationValidation22] GK02 ref=-1549494556 requested=Goalkeeper Dive active=Dive clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Diving Save.fbx animSpeed=1,00 progress=0,24 moveSpeed=0,00m/s
+[AnimationValidation22] SUMMARY wave-1: 22/22 states; 22/22 independent Animator instances
+[AnimationValidation22] F01 ref=-871792524 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=1,42 moveSpeed=0,00m/s
+[AnimationValidation22] F02 ref=-1041300498 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=1,42 moveSpeed=0,00m/s
+[AnimationValidation22] F03 ref=394801854 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=4,20 moveSpeed=1,20m/s
+[AnimationValidation22] F04 ref=-181951444 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=4,20 moveSpeed=1,20m/s
+[AnimationValidation22] F05 ref=-1604714036 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=6,77 moveSpeed=3,00m/s
+[AnimationValidation22] F06 ref=1802694110 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=6,77 moveSpeed=3,00m/s
+[AnimationValidation22] F07 ref=-690475366 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=8,26 moveSpeed=5,70m/s
+[AnimationValidation22] F08 ref=1829373630 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=8,26 moveSpeed=5,70m/s
+[AnimationValidation22] F09 ref=-1751451396 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=8,26 moveSpeed=5,70m/s
+[AnimationValidation22] F10 ref=246533918 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=5,08 moveSpeed=2,40m/s
+[AnimationValidation22] F11 ref=-641025232 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=5,08 moveSpeed=2,40m/s
+[AnimationValidation22] F12 ref=1192208768 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F13 ref=853192820 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F14 ref=617068512 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F15 ref=447560538 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F16 ref=-1693253230 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F17 ref=2079850384 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F18 ref=916995400 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F19 ref=-1223818368 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F20 ref=212283984 requested=Lateral defensive positioning active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,90 progress=6,09 moveSpeed=2,00m/s
+[AnimationValidation22] GK01 ref=-1915190024 requested=Goalkeeper Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Idle.fbx animSpeed=1,00 progress=1,90 moveSpeed=0,00m/s
+[AnimationValidation22] GK02 ref=-1549494556 requested=Goalkeeper Block active=Block clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Body Block.fbx animSpeed=1,00 progress=0,23 moveSpeed=0,00m/s
+[AnimationValidation22] SUMMARY wave-2: 22/22 states; 22/22 independent Animator instances
+[AnimationValidation22] F01 ref=-871792524 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=2,03 moveSpeed=0,00m/s
+[AnimationValidation22] F02 ref=-1041300498 requested=Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Idle.fbx animSpeed=1,00 progress=2,03 moveSpeed=0,00m/s
+[AnimationValidation22] F03 ref=394801854 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=6,01 moveSpeed=1,20m/s
+[AnimationValidation22] F04 ref=-181951444 requested=Walk active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,62 progress=6,01 moveSpeed=1,20m/s
+[AnimationValidation22] F05 ref=-1604714036 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=9,69 moveSpeed=3,00m/s
+[AnimationValidation22] F06 ref=1802694110 requested=Run active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,00 progress=9,69 moveSpeed=3,00m/s
+[AnimationValidation22] F07 ref=-690475366 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=11,82 moveSpeed=5,70m/s
+[AnimationValidation22] F08 ref=1829373630 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=11,82 moveSpeed=5,70m/s
+[AnimationValidation22] F09 ref=-1751451396 requested=Sprint active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=1,22 progress=11,82 moveSpeed=5,70m/s
+[AnimationValidation22] F10 ref=246533918 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=7,27 moveSpeed=2,40m/s
+[AnimationValidation22] F11 ref=-641025232 requested=Dribble active=Dribble clip=mixamo.com asset=Assets/Game/Animations/Players/Dribble.fbx animSpeed=1,00 progress=7,27 moveSpeed=2,40m/s
+[AnimationValidation22] F12 ref=1192208768 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F13 ref=853192820 requested=Receive active=Receive clip=mixamo.com asset=Assets/Game/Animations/Players/Receive Soccerball.fbx animSpeed=1,00 progress=0,15 moveSpeed=0,00m/s
+[AnimationValidation22] F14 ref=617068512 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F15 ref=447560538 requested=Tackle active=Tackle clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Tackle.fbx animSpeed=1,00 progress=0,44 moveSpeed=0,00m/s
+[AnimationValidation22] F16 ref=-1693253230 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F17 ref=2079850384 requested=Pass active=Pass clip=mixamo.com asset=Assets/Game/Animations/Players/Soccer Pass.fbx animSpeed=1,00 progress=0,49 moveSpeed=0,00m/s
+[AnimationValidation22] F18 ref=916995400 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F19 ref=-1223818368 requested=Shoot active=Kick clip=mixamo.com asset=Assets/Game/Animations/Players/Kick Soccerball.fbx animSpeed=1,00 progress=1,38 moveSpeed=0,00m/s
+[AnimationValidation22] F20 ref=212283984 requested=Lateral defensive positioning active=Run clip=mixamo.com asset=Assets/Game/Animations/Players/Strike Foward Jog.fbx animSpeed=0,90 progress=8,72 moveSpeed=2,00m/s
+[AnimationValidation22] GK01 ref=-1915190024 requested=Goalkeeper Idle active=Idle clip=mixamo.com asset=Assets/Game/Animations/Players/Goalkeeper Idle.fbx animSpeed=1,00 progress=2,72 moveSpeed=0,00m/s
+[AnimationValidation22] GK02 ref=-1549494556 requested=Goalkeeper Throw active=Throw clip=mixamo.com asset=Assets/Game/Animations/Players/Goalie Throw.fbx animSpeed=1,00 progress=0,20 moveSpeed=0,00m/s
+[AnimationValidation22] SUMMARY wave-3: 22/22 states; 22/22 independent Animator instances

@@ -1,0 +1,56 @@
+{
+  "bronze": {
+    "id": "bronze",
+    "nome": "Pacote Bronze",
+    "custoMoedas": 500,
+    "custoAlternativo": "pacote",
+    "qtdCartas": 3,
+    "overallMin": 48,
+    "chances": {
+      "bronze": 58,
+      "prata": 25,
+      "ouro-comum": 10,
+      "ouro-raro": 5,
+      "elite": 1.3,
+      "lendario": 0.4,
+      "idolo-comum": 0.2,
+      "idolo-raro": 0.1
+    }
+  },
+  "prata": {
+    "id": "prata",
+    "nome": "Pacote Prata",
+    "custoMoedas": 1500,
+    "custoAlternativo": "pacote",
+    "qtdCartas": 4,
+    "overallMin": 60,
+    "chances": {
+      "bronze": 22,
+      "prata": 38,
+      "ouro-comum": 20,
+      "ouro-raro": 12,
+      "elite": 5,
+      "lendario": 1.8,
+      "idolo-comum": 0.9,
+      "idolo-raro": 0.3
+    }
+  },
+  "ouro": {
+    "id": "ouro",
+    "nome": "Pacote Ouro",
+    "custoMoedas": 4000,
+    "custoAlternativo": "pacote",
+    "qtdCartas": 5,
+    "overallMin": 70,
+    "chances": {
+      "bronze": 0,
+      "prata": 14,
+      "ouro-comum": 30,
+      "ouro-raro": 28,
+      "elite": 16,
+      "lendario": 6.5,
+      "idolo-comum": 4,
+      "idolo-raro": 1.5
+    }
+  }
+}

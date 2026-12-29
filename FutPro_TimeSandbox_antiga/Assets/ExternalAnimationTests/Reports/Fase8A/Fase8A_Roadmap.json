@@ -1,0 +1,21 @@
+{
+  "phase": "8A",
+  "scope": "audit_only",
+  "project": "FutProMobile",
+  "sourceFiles": ["Assets/Scripts/FutPro.BallContact.cs", "Assets/Scripts/FutPro.Match.cs", "Assets/Scripts/FutPro.Actor.cs", "Assets/Scripts/FutPro.App.cs"],
+  "implemented": ["custom ball state", "passes and shots trajectory variants", "gravity", "ground and air drag", "curve", "swept player contact", "goal posts and crossbar", "goalkeeper catch/parry", "possession and restarts"],
+  "partial": ["animation contact synchronization", "cinematic carry possession", "receiving/interception volumes", "goalkeeper reaction", "AI pressure and support", "header resolution"],
+  "missing": ["Rigidbody production ball", "body collision solver", "shoulder contests", "balance/recovery", "jockey", "zone marking", "aerial duel solver", "surface-specific control", "event-confirmed contact markers"],
+  "reuse": ["MatchState", "MatchSim.Step", "MatchSim.Kick", "TryExecutePendingContact", "ResolveBallContact", "FutProActor individual Animator state"],
+  "risks": ["Random decisions reduce strict determinism", "cinematic possession can diverge from feet", "unconfirmed clip contact timing", "lack of player separation"],
+  "stages": [
+    {"id":1,"name":"instrumentation and deterministic ball tests","tests":["short pass","shot","curve","bounce","post"]},
+    {"id":2,"name":"confirmed animation contact","tests":["pass contact","shot contact","goalkeeper throw"]},
+    {"id":3,"name":"continuous receiving and surfaces","tests":["ground receive","high ball","interception"]},
+    {"id":4,"name":"contest resolver","tests":["shoulder","shield","tackle","separation"]},
+    {"id":5,"name":"defensive intelligence","tests":["jockey","cover","recovery"]},
+    {"id":6,"name":"off-ball attack","tests":["diagonal run","overlap","through-ball run"]},
+    {"id":7,"name":"aerial play","tests":["header attack","header clearance","keeper aerial"]},
+    {"id":8,"name":"mobile performance","tests":["22 players","CPU","memory","long session"]}
+  ]
+}

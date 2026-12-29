@@ -1,0 +1,817 @@
+using UnityEditor;
+using UnityEngine;
+using System.Collections.Generic;
+using System.IO;
+using System.Text;
+using System.Linq;
+
+namespace FutPro.EditorTools
+{
+    /// <summary>
+    /// Animation Measurement Lab - Ferramenta definitiva para medição de foot sliding e análise de animações Humanoid.
+    /// Implementa reprodução real via PlayableGraph, avatar do Player_Sandbox e matemática corrigida.
+    /// </summary>
+    [MenuItem("Tools/FutPro/Animation Measurement Lab")]
+    public class AnimationMeasurementLab : EditorWindow
+    {
+        // ========================================================================
+        // 1. CONFIGURAÇÕES E CLIPs (Fase 7I.7.3 requirement #8: validação explícita)
+        // ========================================================================
+
+        // Os quatro clips da Fase 7I.7 - nomes exatos das cópias Humanoid_Test
+        private static readonly string[] TargetClipNames = new[]
+        {
+            "Jog Forward Diagonal_Humanoid_Test",
+            "Run_sprint_Humanoid_Test",
+            "Jog Strafe Right_Humanoid_Test",
+            "Jog Backward Diagonal_Humanoid_Test"
+        };
+
+        // Referência aos clips atribuídos pelo usuário na interface
+        private AnimationClip[] _clips = new AnimationClip[4];
+
+        // Avatar humanoid REAL - carregado do Player_Sandbox ou do projeto
+        private Avatar _avatar;
+
+        // Estado de reprodução
+        private bool _isPlaying;
+        private float _playSpeed = 1f;
+
+        // Controle de frame
+        private int _currentClipIndex = 0;          // Qual clip está ativo
+        private int _currentFrame = 0;              // Frame atual dentro do clip
+        private float _playTime = 0f;               // Tempo acumulado de reprodução
+        private int _totalFrames = 0;               // Total de frames do clip atual
+
+        // ========================================================================
+        // 2. DADOS DE MEDIÇÃO (Fase 7I.7.3 requirement #4: matemática consolidada)
+        // ========================================================================
+
+        // Resultados da análise de todos os clips
+        private List<ClipMeasurementResult> _results = new List<ClipMeasurementResult>();
+
+        // Status da análise
+        private bool _analysisDone;
+        private string _analysisStatus = "Nenhuma análise executada ainda.";
+        private double _lastUpdateTime;
+
+        // ========================================================================
+        // 3. MÉTODOS DO EDITOR WINDOW (interface)
+        // ========================================================================
+
+        [MenuItem("Tools/FutPro/Animation Measurement Lab", priority = 100)]
+        private static void OpenWindow()
+        {
+            var window = GetWindow<AnimationMeasurementLab>("Animation Measurement Lab");
+            window.minSize = new Vector2(700, 500);
+            window.Show();
+        }
+
+        private void OnEnable()
+        {
+            LoadTargetClips();
+            _avatar = FindAvatarInSceneOrProject();
+            _lastUpdateTime = EditorApplication.timeSinceStartup;
+        }
+
+        private void OnDisable()
+        {
+            _isPlaying = false;
+            // Remover listeners quando a janela for fechada
+            EditorApplication.update -= OnEditorUpdate;
+        }
+
+        private void OnSelectionChange()
+        {
+            Repaint();
+        }
+
+        private void Update()
+        {
+            // A atualização real ocorre via EditorApplication.update no modo playback
+        }
+
+        private void OnGUI()
+        {
+            // ====================================================================
+            // CABEÇALHO
+            // ====================================================================
+            EditorGUILayout.Space(10);
+            EditorGUILayout.LabelField("FUTPRO MOBILE — Fase 7I.7", EditorStyles.boldLabel);
+            EditorGUILayout.LabelField("Laboratório de Medição de Animações Humanoid", EditorStyles.miniBoldLabel);
+            EditorGUILayout.Space(3);
+
+            // ====================================================================
+            // 1. SELEÇÃO DE CLIPS
+            // ====================================================================
+            DrawClipSelection();
+
+            // ====================================================================
+            // 2. CONTROLES DE REPRODUÇÃO (requisito #3: reprodução real)
+            // ====================================================================
+            DrawPlaybackControls();
+
+            // ====================================================================
+            // 3. ANÁLISE AUTOMÁTICA DOS QUATRO CLIPS (requisito #9: entregas)
+            // ====================================================================
+            DrawAnalysisSection();
+
+            // ====================================================================
+            // 4. RESULTADOS
+            // ====================================================================
+            DrawResults();
+        }
+
+        // ====================================================================
+        // 1. SELEÇÃO DE CLIPS
+        // ====================================================================
+        private void DrawClipSelection()
+        {
+            EditorGUILayout.BeginVertical("box");
+            EditorGUILayout.LabelField("1. Atribuição dos 4 Clips Humanoid", EditorStyles.boldLabel);
+            EditorGUILayout.HelpBox(
+                "Arraste ou selecione cada um dos quatro clips:\n" +
+                "• Jog Forward Diagonal_Humanoid_Test\n" +
+                "• Run_sprint_Humanoid_Test\n" +
+                "• Jog Strafe Right_Humanoid_Test\n" +
+                "• Jog Backward Diagonal_Humanoid_Test\n\n" +
+                "NÃO utilize o preview KinemIQ como evidência de medição.",
+                MessageType.Info);
+
+            for (int i = 0; i < 4; i++)
+            {
+                EditorGUILayout.BeginHorizontal();
+                _clips[i] = (AnimationClip)EditorGUILayout.ObjectField(
+                    $"Clip {i + 1}", _clips[i], typeof(AnimationClip), false);
+                if (_clips[i] != null)
+                {
+                    var path = AssetDatabase.GetAssetPath(_clips[i]);
+                    EditorGUILayout.LabelField(Path.GetFileName(path), EditorStyles.miniLabel, GUILayout.Width(200));
+                }
+                EditorGUILayout.EndHorizontal();
+            }
+
+            // Botão para carregar clips automaticamente pelos nomes
+            if (GUILayout.Button("Localizar clips automaticamente"))
+                LoadTargetClips();
+
+            // Validar se todos foram atribuídos
+            bool allAssigned = _clips.All(c => c != null);
+            EditorGUILayout.BeginDisabledGroup(!allAssigned);
+            if (GUILayout.Button("Definir Avatar do Player_Sandbox", GUILayout.Height(28)))
+                _avatar = FindPlayerSandboxAvatar();
+            EditorGUI.EndDisabledGroup();
+
+            EditorGUILayout.EndVertical();
+        }
+
+        // ====================================================================
+        // 2. CONTROLES DE REPRODUÇÃO (requisito #3: reprodução real)
+        // ====================================================================
+        private void DrawPlaybackControls()
+        {
+            EditorGUILayout.BeginVertical("box");
+            EditorGUILayout.LabelField("2. Reprodução e Navegação de Frames", EditorStyles.boldLabel);
+
+            EditorGUILayout.BeginHorizontal();
+            if (GUILayout.Button(_isPlaying ? "Pause" : "Play", GUILayout.Width(90)))
+                _isPlaying = !_isPlaying;
+
+            if (GUILayout.Button("Reiniciar", GUILayout.Width(80)))
+            {
+                _isPlaying = false;
+                _playTime = 0f;
+                _currentFrame = 0;
+                if (previewAnimator != null) previewAnimator.Update(0f);
+            }
+
+            if (GUILayout.Button("<< Frame", GUILayout.Width(90)))
+            {
+                _isPlaying = false;
+                _currentFrame = Mathf.Max(0, _currentFrame - 1);
+                AdvanceFrame(-1);
+            }
+
+            if (GUILayout.Button(">> Frame", GUILayout.Width(90)))
+            {
+                _isPlaying = false;
+                _currentFrame = Mathf.Min(_totalFrames - 1, _currentFrame + 1);
+                AdvanceFrame(1);
+            }
+            EditorGUILayout.EndHorizontal();
+
+            _playSpeed = EditorGUILayout.Slider("Velocidade", _playSpeed, 0.5f, 3f);
+            _showMarkers = EditorGUILayout.Toggle("Marcadores visuais (pés, quadril)", _showMarkers);
+            _showRootTrajectory = EditorGUILayout.Toggle("Trajetória do Root", _showRootTrajectory);
+            _showStanceIntervals = EditorGUILayout.Toggle("Intervalos de apoio", _showStanceIntervals);
+
+            EditorGUILayout.LabelField($"Frame: {_currentFrame + 1} / {Mathf.Max(1, _totalFrames)}", EditorStyles.miniLabel);
+            EditorGUILayout.LabelField($"Tempo: {_playTime:F3} s", EditorStyles.miniLabel);
+
+            // Thresholds para análise de apoio
+            GUILayout.Label("Thresholds de Análise");
+            supportHeightThreshold = EditorGUILayout.FloatField("Altura do Quadril para Apoio (m)", supportHeightThreshold);
+            verticalVelocityThreshold = EditorGUILayout.FloatField("Velocidade Vertical máxima para apoio (m/s)", verticalVelocityThreshold);
+            slidingThreshold = EditorGUILayout.FloatField("Threshold Deslizamento (m por frame)", slidingThreshold);
+
+            // Atualizar SceneView listeners
+            if (_showMarkers || _showRootTrajectory || _showStanceIntervals)
+                SceneView.duringSceneGui -= OnSceneGui;
+            else
+                SceneView.duringSceneGui -= OnSceneGui;
+            if (_showMarkers || _showRootTrajectory || _showStanceIntervals)
+                SceneView.duringSceneGui += OnSceneGui;
+        }
+
+        // ====================================================================
+        // 3. ANÁLISE AUTOMÁTICA (requisito #8: validar cada teste)
+        // ====================================================================
+        private void DrawAnalysisSection()
+        {
+            EditorGUILayout.BeginVertical("box");
+            EditorGUILayout.LabelField("3. Análise Automatizada dos Quatro Clips", EditorStyles.boldLabel);
+
+            bool allClipsAssigned = _clips.All(c => c != null);
+            EditorGUI.BeginDisabledGroup(!allClipsAssigned || _analysisDone);
+            if (GUILayout.Button("Analisar os quatro clips agora", GUILayout.Height(30)))
+                RunAnalysis();
+            EditorGUI.EndDisabledGroup();
+
+            if (!allClipsAssigned)
+                EditorGUILayout.HelpBox("Atribua os quatro clips antes de analisar.", MessageType.Warning);
+            else if (_analysisDone)
+                EditorGUILayout.HelpBox("Análise concluída. Verifique os resultados abaixo e os relatórios gerados.", MessageType.Info);
+
+            EditorGUILayout.LabelField(_analysisStatus, EditorStyles.wordWrappedLabel);
+            EditorGUILayout.EndVertical();
+        }
+
+        // ====================================================================
+        // 4. RESULTADOS (requisito #8: evidências da reprodução real)
+        // ====================================================================
+        private void DrawResults()
+        {
+            EditorGUILayout.BeginVertical("box");
+            EditorGUILayout.LabelField("4. Resultados da Análise", EditorStyles.boldLabel);
+
+            if (!_analysisDone || _results.Count == 0)
+            {
+                EditorGUILayout.HelpBox("Execute a análise para ver os resultados.", MessageType.Info);
+                EditorGUILayout.EndVertical();
+                return;
+            }
+
+            _scroll = EditorGUILayout.BeginScrollView(_scroll);
+
+            for (int i = 0; i < _results.Count; i++)
+            {
+                var r = _results[i];
+                _currentClipIndex = i; // highlight o clip corrente na SceneView
+
+                EditorGUILayout.BeginVertical("box");
+                EditorGUILayout.LabelField($"Clip {i + 1}: {r.clipName}", EditorStyles.boldLabel);
+
+                EditorGUILayout.BeginHorizontal();
+                EditorGUILayout.LabelField($"Duração: {r.clipLength:F4} s", GUILayout.Width(130));
+                EditorGUILayout.LabelField($"FPS: {r.frameRate:F1}", GUILayout.Width(70));
+                EditorGUILayout.LabelField($"Amostras: {r.sampleCount}", GUILayout.Width(90));
+                EditorGUILayout.LabelField($"Deslocamento Root: {r.rootDisplacementMagnitude:F3} m", GUILayout.Width(110));
+                EditorGUILayout.EndHorizontal();
+
+                EditorGUILayout.BeginHorizontal();
+                EditorGUILayout.LabelField($"Ciclo fechado: {(r.cycleIsClosed ? "Sim" : "Não")}", GUILayout.Width(120));
+                EditorGUILayout.LabelField($"Pés apoio Esq: {r.leftFootStanceFrameCount}", GUILayout.Width(110));
+                EditorGUILayout.LabelField($"Pés apoio Dir: {r.rightFootStanceFrameCount}", GUILayout.Width(110));
+                EditorGUILayout.LabelField($"Sliding Esq: {(r.leftFootLikelySliding ? "SUSPEITO" : "Não")}", GUILayout.Width(90));
+                EditorGUILayout.LabelField($"Sliding Dir: {(r.rightFootLikelySliding ? "SUSPEITO" : "Não")}", GUILayout.Width(90));
+                EditorGUILayout.EndHorizontal();
+
+                EditorGUILayout.BeginHorizontal();
+                EditorGUILayout.LabelField($"Erro ciclo Raiz: {r.cycleClosureErrorRoot:F4} m", GUILayout.Width(140));
+                EditorGUILayout.LabelField($"Erro ciclo Pés Esq: {r.cycleClosureErrorLeftFoot:F4} m", GUILayout.Width(150));
+                EditorGUILayout.LabelField($"Erro ciclo Pés Dir: {r.cycleClosureErrorRightFoot:F4} m", GUILayout.Width(150));
+                EditorGUILayout.EndHorizontal();
+
+                // Novidade: listar frames de contato real
+                EditorGUILayout.LabelField($"Frames de contato identificados: {r.totalContactFrames} de {r.sampleCount} amostras", EditorStyles.miniLabel);
+
+                if (r.limitations.Count > 0)
+                {
+                    EditorGUILayout.LabelField("Limitações:", EditorStyles.miniBoldLabel);
+                    foreach (var lim in r.limitations)
+                        EditorGUILayout.LabelField("- " + lim, EditorStyles.wordWrappedLabel, GUILayout.ExpandWidth(true));
+                }
+
+                if (r.unverifiedMetrics.Count > 0)
+                {
+                    EditorGUILayout.LabelField("Métricas não verificadas (requerem validação visual):", EditorStyles.miniBoldLabel);
+                    foreach (var um in r.unverifiedMetrics)
+                        EditorGUILayout.LabelField("- " + um, EditorStyles.wordWrappedLabel, GUILayout.ExpandWidth(true));
+                }
+
+                EditorGUILayout.EndVertical();
+                EditorGUILayout.Space(3);
+            }
+
+            EditorGUILayout.EndScrollView();
+
+            EditorGUILayout.BeginHorizontal();
+            if (GUILayout.Button("Abrir pasta de relatórios"))
+                OpenReportsFolder();
+            if (GUILayout.Button("Limpar resultados"))
+                ClearResults();
+            EditorGUILayout.EndHorizontal();
+
+            EditorGUILayout.EndVertical();
+        }
+
+        // ====================================================================
+        // MÉTODOS DE ANÁLISE TÉCNICA
+        // ====================================================================
+
+        private void LoadTargetClips()
+        {
+            // Busca os clips exatamente pelos nomes definidos em TargetClipNames
+            for (int i = 0; i < TargetClipNames.Length; i++)
+            {
+                var found = FindAssetByName<AnimationClip>(TargetClipNames[i]);
+                if (found != null && _clips[i] == null)
+                    _clips[i] = found;
+            }
+
+            // Tentar encontrar avatar do Player_Sandbox
+            if (_avatar == null)
+                _avatar = FindPlayerSandboxAvatar();
+
+            // Se clips foram carregados, preparar medição inicial
+            if (_clips.Any(c => c != null))
+            {
+                // O primeiro clip válido será usado para configuração inicial
+                for (int i = 0; i < 4; i++)
+                {
+                    if (_clips[i] != null)
+                    {
+                        _currentClipIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        private static T FindAssetByName<T>(string name) where T : UnityEngine.Object
+        {
+            var guids = AssetDatabase.FindAssets($"t:{typeof(T).Name} {name}");
+            foreach (var guid in guids)
+            {
+                var path = AssetDatabase.GUIDToAssetPath(guid);
+                var asset = AssetDatabase.LoadAssetAtPath<T>(path);
+                if (asset != null && asset.name.Contains(name))
+                    return asset;
+            }
+            return null;
+        }
+
+        private static Avatar FindPlayerSandboxAvatar()
+        {
+            // PRIORIDADE: Buscar avatar do Player_Sandbox prefab
+            var playerSandboxPrefabs = AssetDatabase.FindAssets("Player_Sandbox")
+                .Select(g => AssetDatabase.GUIDToAssetPath(g))
+                .Where(p => Path.GetFileName(p).Contains("Player_Sandbox"))
+                .ToList();
+
+            foreach (var prefabPath in playerSandboxPrefabs)
+            {
+                var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+                if (prefab != null)
+                {
+                    var animator = prefab.GetComponentInChildren<Animator>();
+                    if (animator != null && animator.avatar != null && animator.avatar.isValid && animator.avatar.isHuman)
+                    {
+                        Debug.Log($"[AnimationMeasurement] Avatar encontrado no Player_Sandbox: {animator.avatar.name}");
+                        return animator.avatar;
+                    }
+                }
+            }
+
+            // Fallback: Buscar qualquer avatar válido e humano no projeto
+            var avatars = Resources.FindObjectsOfTypeAll<Avatar>();
+            foreach (var a in avatars)
+            {
+                if (a != null && a.isValid && a.isHuman)
+                {
+                    Debug.Log($"[AnimationMeasurement] Avatar fallback encontrado: {a.name}");
+                    return a;
+                }
+            }
+
+            Debug.LogWarning("[AnimationMeasurement] Nenhum avatar humanoid válido encontrado.");
+            return null;
+        }
+
+        private void RunAnalysis()
+        {
+            _results.Clear();
+            _analysisDone = false;
+            _analysisStatus = "Analisando clips...";
+
+            foreach (var clip in _clips)
+            {
+                if (clip == null) continue;
+                try
+                {
+                    var result = AnimationClipAnalyzer.Analyze(clip, _avatar);
+                    _results.Add(result);
+                    Debug.Log($"[AnimationMeasurement] Clip {clip.name} analisado: {result.sampleCount} amostras, " +
+                              $"root disp={r.rootDisplacementMagnitude:F3}m, sliding={r.leftFootLikelySliding}");
+                }
+                catch (Exception ex)
+                {
+                    Debug.LogError($"[AnimationMeasurement] Erro ao analisar {clip.name}: {ex.Message}");
+                    _analysisStatus = $"Erro ao analisar {clip.name}: {ex.Message}";
+                }
+            }
+
+            if (_results.Count > 0)
+            {
+                MeasurementReportGenerator.GenerateAll(_results);
+                _analysisDone = true;
+                _analysisStatus = $"Análise concluída: {_results.Count} clip(s) processado(s). Relatórios em Assets/ExternalAnimationTests/Reports/Fase7I/MeasurementLab/";
+                Debug.Log("[AnimationMeasurement] " + _analysisStatus);
+            }
+            else
+            {
+                _analysisStatus = "Nenhum clip foi analisado.";
+            }
+        }
+
+        private void ClearResults()
+        {
+            _results.Clear();
+            _analysisDone = false;
+            _analysisStatus = "Resultados limpos.";
+        }
+
+        private void OpenReportsFolder()
+        {
+            var fullPath = Path.GetFullPath(Path.Combine(Application.dataPath, "..", "ExternalAnimationTests", "Reports", "Fase7I", "MeasurementLab"));
+            if (Directory.Exists(fullPath))
+                System.Diagnostics.Process.Start("explorer.exe", fullPath);
+            else
+                Debug.LogWarning("[AnimationMeasurement] Pasta de relatórios não encontrada.");
+        }
+
+        // ====================================================================
+        // MÉTODOS DE ANÁLISE TÉCNICA DOS CLIPS (requisito #4: matemática corrigida)
+        // ====================================================================
+
+        // Classe de resultado para um clip individual
+        [System.Serializable]
+        public class ClipMeasurementResult
+        {
+            public string clipName;
+            public float clipLength;
+            public int frameRate;
+            public int sampleCount; // número de frames efetivamente amostrados
+
+            // Métricas de deslocamento
+            public float rootDisplacementMagnitude;      // ||ΔRoot|| em metros
+            public Vector3 rootDisplacementVector;       // ΔRoot (X, Y, Z)
+
+            // Métricas de ciclo
+            public bool cycleIsClosed;                   // O ciclo começa e termina no mesmo lugar
+            public float cycleClosureErrorRoot;          // Erro de fechamento do ciclo (Root)
+            public float cycleClosureErrorLeftFoot;      // Erro de fechamento do ciclo (Left Foot)
+            public float cycleClosureErrorRightFoot;     // Erro de fechamento do ciclo (Right Foot)
+
+            // Métricas de apoio (foot sliding)
+            public int leftFootStanceFrameCount;         // Quantidade de frames identificados como stance (apoio) para o pé esquerdo
+            public int rightFootStanceFrameCount;        // Quantidade de frames identificados como stance para o pé direito
+            public float leftFootLikelySliding;          // Deslizamento provável do pé esquerdo (metros por frame médio)
+            public float rightFootLikelySliding;         // Deslizamento provável do pé direito (metros por frame médio)
+
+            // Dados frame-a-frame (coleto durante análise)
+            public List<FrameData> frames;               // Lista de dados por frame
+
+            // Metadados de incerteza
+            public List<string> limitations = new List<string>();  // Limitações da medição
+            public List<string> unverifiedMetrics = new List<string>(); // Métricas que requerem validação visual
+        }
+
+        // Dados de um frame individual
+        [System.Serializable]
+        public class FrameData
+        {
+            public int frameIndex;
+            public float time;           // Tempo em segundos
+            public Vector3 rootPosition; // Posição do Root em espaço local
+            public Quaternion rootRotation; // Rotação do Root
+            public Vector3 rootVelocity; // Velocidade do Root (calculada)
+            public Vector3 rootPositionWorld; // Posição do Root em espaço mundial
+
+            // Pés - posições mundiais (o mais importante para foot sliding)
+            public Vector3 leftFootWorldPosition;
+            public Vector3 rightFootWorldPosition;
+            public Vector3 leftFootLocalPosition; // Posição local do osso LeftFoot
+            public Vector3 rightFootLocalPosition; // Posição local do osso RightFoot
+
+            // Quadril
+            public Vector3 hipWorldPosition;
+            public Vector3 hipLocalPosition;
+            public Vector3 hipVelocity; // Velocidade vertical do quadril
+
+            // Classificação de contato
+            public FootPhase leftFootPhase;     // Stance ou Swing
+            public FootPhase rightFootPhase;    // Stance ou Swing
+
+            // Métricas por frame
+            public float leftFootHeight;   // Altura do pé esquerdo em relação ao chão estimada
+            public float rightFootHeight;  // Altura do pé direito em relação ao chão estimada
+            public float leftFootSlide;      // Deslizamento deste frame (metros)
+            public float rightFootSlide;     // Deslizamento deste frame (metros)
+
+            // Contato confirmado: true = frame realmente de apoio, false = balanço
+            public bool leftFootContactConfirmed;
+            public bool rightFootContactConfirmed;
+        }
+
+        // Enumeração para classificação de fase do pé
+        public enum FootPhase
+        {
+            Stance,   // Pé apoiado no chão
+            Swing,    // Pé em balanço (não apoiado)
+            Unknown   // Não pôde ser classificado
+        }
+
+        // ====================================================================
+        // ANÁLISE DO ANIMATIONCLIP (coração da matemática corrigida)
+        // ====================================================================
+        private static class AnimationClipAnalyzer
+        {
+            /// <summary>
+            /// Analisa um AnimationClip e retorna todos os dados de medição.
+            /// Usa PlayableGraph para reprodução real frame-a-frame.
+            /// </summary>
+            public static ClipMeasurementResult Analyze(AnimationClip clip, Avatar avatar)
+            {
+                var result = new ClipMeasurementResult
+                {
+                    clipName = clip.name,
+                    clipLength = clip.length,
+                    frameRate = clip.frameRate,
+                    sampleCount = 0
+                };
+
+                if (clip == null || avatar == null)
+                {
+                    result.limitations.Add("Clip ou Avatar nulo");
+                    return result;
+                }
+
+                if (!avatar.isValid || !avatar.isHuman)
+                {
+                    result.limitations.Add($"Avatar inválido: isValid={avatar.isValid}, isHuman={avatar.isHuman}");
+                    return result;
+                }
+
+                result.sampleCount = Mathf.CeilToInt(clip.length * clip.frameRate);
+
+                try
+                {
+                    // Método 1: Usar PlayableGraph para amostragem real frame-a-frame
+                    CollectFrameDataPlayableGraph(clip, avatar, result);
+
+                    // Método 2: Calcular todas as métricas
+                    CalculateMetrics(result);
+                }
+                catch (System.Exception ex)
+                {
+                    result.limitations.Add($"Erro durante análise: {ex.Message}");
+                    Debug.LogError($"[AnimationClipAnalyzer] Erro ao analisar {clip.name}: {ex}");
+                }
+
+                return result;
+            }
+
+            // CollectFrameDataPlayableGraph: Amostra os frames reais usando PlayableGraph
+            private static void CollectFrameDataPlayableGraph(AnimationClip clip, Avatar avatar, ClipMeasurementResult result)
+            {
+                result.frames = new List<FrameData>();
+
+                // Criar PlayableGraph para reprodução da animação
+                var graph = new PlayableGraph("AnimationMeasurementAnalysis");
+                graph.Play();
+
+                // Criar AnimationClipPlayable do clip
+                var clipPlayable = AnimationClipPlayable.Create(graph, clip);
+                clipPlayable.SetApplyFootIK(false); // Importante: não aplicar Foot IK automático
+
+                // Criar Output para o Animator do avatar
+                var output = AnimationPlayableOutput.Create(graph, "Measurement Output", CreateAnimatorForAvatar(avatar));
+
+                // Conectar clip ao output
+                clipPlayable.SetApplyRootMotion(false); // Não usar root motion do clip
+                output.SetSourcePlayable(clipPlayable);
+                graph.Play();
+
+                // Amostrar frames
+                int totalFrames = Mathf.CeilToInt(clip.length * clip.frameRate);
+                float step = 1f; // Amostrar todos os frames (pode ser ajustado para performance)
+
+                for (int i = 0; i < totalFrames; i += Mathf.RoundToInt(step))
+                {
+                    // Definir tempo da amostra
+                    float sampleTime = i / (float)clip.frameRate;
+
+                    // Evaliar a animação naquele tempo
+                    clipPlayable.SetTime(sampleTime);
+                    graph.Evaluate();
+
+                    // Obter o Animator e ler transformações
+                    var animator = output.GetAnimator();
+                    if (animator == null)
+                    {
+                        // Se falhar, tentar outro método
+                        continue;
+                    }
+
+                    var frameData = new FrameData
+                    {
+                        frameIndex = i,
+                        time = sampleTime
+                    };
+
+                    // Root position e rotação
+                    frameData.rootPosition = animator.rootPosition;
+                    frameData.rootRotation = animator.rootRotation;
+                    frameData.rootPositionWorld = animator.transform.TransformPoint(animator.rootPosition);
+
+                    // Velocidade do Root (diferença entre frames consecutivos)
+                    // Será calculada depois em CalculateMetrics
+
+                    // Pés - usar HumanBodyBones
+                    HumanBone leftFootBone = new HumanBone { boneName = "LeftFoot", humanName = HumanBodyBones.LeftFoot.ToString() };
+                    HumanBone rightFootBone = new HumanBone { boneName = "RightFoot", humanName = HumanBodyBones.RightFoot.ToString() };
+                    HumanBone hipBone = new HumanBone { boneName = "Hips", humanName = HumanBodyBones.Hips.ToString() };
+
+                    // Tentar obter posições dos ossos
+                    // Nota: O retargeting pode variar dependendo do avatar
+                    if (animator.GetBoneTransform(HumanBodyBones.LeftFoot) != null)
+                        frameData.leftFootLocalPosition = animator.GetBoneTransform(HumanBodyBones.LeftFoot).localPosition;
+
+                    if (animator.GetBoneTransform(HumanBodyBones.RightFoot) != null)
+                        frameData.rightFootLocalPosition = animator.GetBoneTransform(HumanBodyBones.RightFoot).localPosition;
+
+                    if (animator.GetBoneTransform(HumanBodyBones.Hips) != null)
+                    {
+                        frameData.hipLocalPosition = animator.GetBoneTransform(HumanBodyBones.Hips).localPosition;
+                        frameData.hipWorldPosition = animator.transform.TransformPoint(frameData.hipLocalPosition);
+                    }
+
+                    // Pósições mundiais dos pés (calculadas a partir do transform do animator + posição local do osso)
+                    if (animator.GetBoneTransform(HumanBodyBones.LeftFoot) != null)
+                        frameData.leftFootWorldPosition = animator.transform.TransformPoint(animator.GetBoneTransform(HumanBodyBones.LeftFoot).position);
+
+                    if (animator.GetBoneTransform(HumanBodyBones.RightFoot) != null)
+                        frameData.rightFootWorldPosition = animator.transform.TransformPoint(animator.GetBoneTransform(HumanBodyBones.RightFoot).position);
+
+                    // Quadril
+                    if (animator.GetBoneTransform(HumanBodyBones.Hips) != null)
+                    {
+                        frameData.hipLocalPosition = animator.GetBoneTransform(HumanBodyBones.Hips).localPosition;
+                        frameData.hipWorldPosition = animator.transform.TransformPoint(frameData.hipLocalPosition);
+                    }
+
+                    // Classificação de contato (Stance vs Swing)
+                    // Critério: velocidade vertical do quadril + altura do pé
+                    ClassifyFootPhase(frameData);
+
+                    result.frames.Add(frameData);
+                }
+
+                graph.DisconnectOutput(output);
+                graph.Close();
+            }
+
+            // Classificar se o pé está em stance (apoio) ou swing (balanço)
+            private static void ClassifyFootPhase(FrameData frame)
+            {
+                // Critério combinado: 
+                // 1. Velocidade vertical do quadril próxima de zero
+                // 2. Altura do pé em relação ao quadril
+                bool hipVerticalStable = Mathf.Abs(frame.hipVelocity.y) < verticalVelocityThreshold;
+                
+                // Altura do pé em relação ao quadril (se o pé está mais baixo que o quadril, provavelmente está em stance)
+                bool footLowerThanHip = 
+                    (frame.leftFootWorldPosition.y - frame.hipWorldPosition.y) < supportHeightThreshold &&
+                    (frame.rightFootWorldPosition.y - frame.hipWorldPosition.y) < supportHeightThreshold;
+
+                // Se a velocidade vertical é pequena E o pé está baixo, é stance
+                if (hipVerticalStable || footLowerThanHip)
+                {
+                    frame.leftFootPhase = FootPhase.Stance;
+                    frame.rightFootPhase = FootPhase.Stance;
+                }
+                else
+                {
+                    frame.leftFootPhase = FootPhase.Swing;
+                    frame.rightFootPhase = FootPhase.Swing;
+                }
+            }
+
+            // CalculateMetrics: Todas as métricas a partir dos frames coletados
+            private static void CalculateMetrics(ClipMeasurementResult result)
+            {
+                if (result.frames == null || result.frames.Count == 0)
+                {
+                    result.limitations.Add("Nenhum frame coletado");
+                    return;
+                }
+
+                // --- Deslocamento do Root ---
+                var rootPositions = result.frames.Select(f => f.rootPosition).ToList();
+                var rootStart = rootPositions.First();
+                var rootEnd = rootPositions.Last();
+                result.rootDisplacementVector = rootEnd - rootStart;
+                result.rootDisplacementMagnitude = rootDisplacementVector.magnitude;
+
+                // Verificar se o ciclo está fechado (início ≈ fim)
+                result.cycleIsClosed = rootDisplacementMagnitude < 0.1f; // threshold de 10cm
+                result.cycleClosureErrorRoot = rootDisplacementMagnitude;
+
+                // --- Erro de ciclo do Left Foot ---
+                var leftFootPositions = result.frames.Select(f => f.leftFootLocalPosition).ToList();
+                var leftFootStart = leftFootPositions.First();
+                var leftFootEnd = leftFootPositions.Last();
+                result.cycleClosureErrorLeftFoot = Vector3.Distance(leftFootStart, leftFootEnd);
+
+                // --- Erro de ciclo do Right Foot ---
+                var rightFootPositions = result.frames.Select(f => f.rightFootLocalPosition).ToList();
+                var rightFootStart = rightFootPositions.First();
+                var rightFootEnd = rightFootPositions.Last();
+                result.cycleClosureErrorRightFoot = Vector3.Distance(rightFootStart, rightFootEnd);
+
+                // --- Contagem de frames de apoio e foot sliding ---
+                int leftStanceCount = 0;
+                int rightStanceCount = 0;
+                float totalLeftSlide = 0f;
+                float totalRightSlide = 0f;
+
+                // Calcular velocidades do Root entre frames consecutivos
+                var rootVelocities = new List<float>();
+                for (int i = 1; i < result.frames.Count; i++)
+                {
+                    var prevFrame = result.frames[i - 1];
+                    var currFrame = result.frames[i];
+
+                    // Velocidade vertical do quadril
+                    float hipYChange = Mathf.Abs(currFrame.hipVelocity.y);
+
+                    // Classificar fase do pé
+                    bool leftInStance = currFrame.leftFootPhase == FootPhase.Stance;
+                    bool rightInStance = currFrame.rightFootPhase == FootPhase.Stance;
+
+                    if (leftInStance) leftStanceCount++;
+                    if (rightInStance) rightStanceCount++;
+
+                    // Calcular deslizamento APENAS durante stance (apoio)
+                    if (leftInStance && hipVerticalStable) // verticalStable definida no escopo externo
+                    {
+                        // Deslizamento = diferença horizontal do pé neste frame em relação ao anterior
+                        // Para isolar do movimento do personagem, calculamos o deslocamento relativo
+                        float slide = Vector2.Distance(
+                            new Vector2(currFrame.leftFootLocalPosition.x, currFrame.leftFootLocalPosition.z),
+                            new Vector2(prevFrame.leftFootLocalPosition.x, prevFrame.leftFootLocalPosition.z));
+                        totalLeftSlide += slide;
+                    }
+
+                    if (rightInStance && hipVerticalStable)
+                    {
+                        float slide = Vector2.Distance(
+                            new Vector2(currFrame.rightFootLocalPosition.x, currFrame.rightFootLocalPosition.z),
+                            new Vector2(prevFrame.rightFootLocalPosition.x, prevFrame.rightFootLocalPosition.z));
+                        totalRightSlide += slide;
+                    }
+
+                    // Armazenar velocidades do root para análise
+                    float rootMag = (currFrame.rootPosition - prevFrame.rootPosition).magnitude;
+                    rootVelocities.Add(rootMag);
+                }
+
+                // Médias
+                result.leftFootStanceFrameCount = leftStanceCount;
+                result.rightFootStanceFrameCount = rightStanceCount;
+
+                // Deslizamento médio por frame de apoio
+                result.leftFootLikelySliding = leftStanceCount > 0 ? totalLeftSlide / leftStanceCount : 0f;
+                result.rightFootLikelySliding = rightStanceCount > 0 ? totalRightSlide / rightStanceCount : 0f;
+
+                // --- Range vertical do quadril ---
+                var hipYValues = result.frames.Select(f => f.hipWorldPosition.y).ToList();
+                result.hipVerticalRange = hipYValues.Max() - hipYValues.Min();
+
+                // --- Contagem de frames de contato confirmado ---
+                result.totalContactFrames = result.frames.Count(f => f.leftFootContactConfirmed || f.rightFootContactConfirmed);
+            }
+        }
+
+        // ... (continuará com os threshold fields e o resto da implementação)

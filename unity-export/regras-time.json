@@ -1,0 +1,35 @@
+{
+  "quimicaMaxima": 120,
+  "quimicaMaximaJogador": 11,
+  "ovrMinimoElegivel": 0,
+  "incluirReservasNoOvr": false,
+  "bonusTimeOvr": 0,
+  "pontosQuimica": {
+    "nacionalidade": 2,
+    "clube": 4,
+    "liga": 2,
+    "evento": 2,
+    "regiao": 1,
+    "especial": 3
+  },
+  "penalidadePosicao": {
+    "familia": 2,
+    "outra": 5
+  },
+  "rankMaximo": 5,
+  "rankBonusOvr": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "skillBoostMaximo": 10,
+  "skillBoostCustoBase": 250,
+  "treinoNivelMaximo": 10,
+  "treinoXpPorNivel": 100,
+  "treinoCusto": 150,
+  "treinoBonusAtributo": 1,
+  "skillCategoriaBonus": 1
+}

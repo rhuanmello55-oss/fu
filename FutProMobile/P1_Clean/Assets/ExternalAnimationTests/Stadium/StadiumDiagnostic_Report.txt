@@ -1,0 +1,237 @@
+================================================
+DIAGNÓSTICO DO ESTÁDIO MERIDIANO FC - FUTPRO MOBILE
+================================================
+Data: 2026-12-28 19:10:08
+Unity: 6000.7.1f1
+Render Pipeline: Built-in
+
+--- 1. CENA ATIVA ---
+Caminho: Assets/ExternalAnimationTests/Stadium/Scenes/StadiumPreview.unity
+Root GameObjects: 7
+
+--- 2. PREFAB ---
+Prefab encontrado: Assets/ExternalAnimationTests/Stadium/Prefabs/FutPro_Stadium_Preview.prefab
+Total de objetos no prefab: 39
+  - FutPro_Stadium_Preview: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_field: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - center_circle: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - corner_arc_-1_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - corner_arc_-1_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - corner_arc_1_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - corner_arc_1_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_front_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_front_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_side_a_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_side_a_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_side_b_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_box_side_b_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_front_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_front_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_side_a_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_side_a_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_side_b_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_ga_side_b_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_goal_bot: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_goal_top: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_halfway: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_touch_left: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - line_touch_right: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - pen_mark_bot: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - pen_mark_top: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - penalty_arc_-1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - penalty_arc_1: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_field: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_stands: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stand_seats: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stand_supports: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stand_walls: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_roof: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - roof_beams: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - roof_panels: pos=(0.000, 0.000, 0.000), rot=(270.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_lights: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_goals: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+  - stadium_ads: pos=(0.000, 0.000, 0.000), rot=(0.0, 0.0, 0.0), scale=(1.000, 1.000, 1.000)
+
+--- 3. MODELOS FBX ---
+  stadium_ads.fbx:
+    Vértices: 480, Triângulos: 240, MeshFilters: 1
+    Bounds: center=(0.000, -2.200, 1.100), size=(103.000, 63.600, 1.200)
+  stadium_field.fbx:
+    Vértices: 1227, Triângulos: 2144, MeshFilters: 27
+    Bounds: center=(0.000, 0.000, 0.010), size=(105.240, 68.240, 0.040)
+  stadium_goals.fbx:
+    Vértices: 302, Triângulos: 168, MeshFilters: 1
+    Bounds: center=(0.000, 0.000, 1.280), size=(105.240, 7.560, 2.560)
+  stadium_lights.fbx:
+    Vértices: 296, Triângulos: 176, MeshFilters: 1
+    Bounds: center=(0.000, 0.000, 22.800), size=(130.200, 93.000, 45.600)
+  stadium_roof.fbx:
+    Vértices: 112, Triângulos: 56, MeshFilters: 2
+    Bounds: center=(0.000, 0.000, 17.000), size=(173.000, 84.000, 4.000)
+  stadium_stands.fbx:
+    Vértices: 30160, Triângulos: 15080, MeshFilters: 3
+    Bounds: center=(0.000, -6.300, 9.600), size=(135.925, 92.200, 19.200)
+
+--- 4. MATERIAIS ---
+  Mat_Concrete:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.620, 0.600, 0.580, 1.000)
+    Metallic: 0,05, Smoothness: 0,4
+    MainTexture: concrete_albedo (1024x1024)
+  Mat_Grass:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.180, 0.450, 0.120, 1.000)
+    Metallic: 0, Smoothness: 0,3
+    MainTexture: grass_albedo (1024x1024)
+  Mat_Light:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(1.000, 0.950, 0.800, 1.000)
+    Metallic: 0, Smoothness: 0,1
+    MainTexture: none (0x0)
+  Mat_SeatBlue:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.120, 0.240, 0.470, 1.000)
+    Metallic: 0, Smoothness: 0,5
+    MainTexture: none (0x0)
+  Mat_SeatRed:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.630, 0.120, 0.120, 1.000)
+    Metallic: 0, Smoothness: 0,5
+    MainTexture: none (0x0)
+  Mat_Steel:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.550, 0.550, 0.570, 1.000)
+    Metallic: 0,85, Smoothness: 0,5
+    MainTexture: steel_albedo (1024x1024)
+  Mat_WhiteLine:
+    Shader: Universal Render Pipeline/Lit
+    BaseColor: RGBA(0.950, 0.950, 0.950, 1.000)
+    Metallic: 0, Smoothness: 0,4
+    MainTexture: none (0x0)
+
+--- 5. OBJETOS NA CENA (INSTANCIADOS) ---
+Root: FutPro_Stadium_Preview
+  MeshRenderers: 35
+    - center_circle: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=center_circle, verts=10, tris=8
+    - corner_arc_-1_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=corner_arc_-1_-1, verts=0, tris=0
+    - corner_arc_-1_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=corner_arc_-1_1, verts=0, tris=0
+    - corner_arc_1_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=corner_arc_1_-1, verts=0, tris=0
+    - corner_arc_1_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=corner_arc_1_1, verts=0, tris=0
+    - line_box_front_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_front_-1, verts=4, tris=2
+    - line_box_front_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_front_1, verts=4, tris=2
+    - line_box_side_a_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_side_a_-1, verts=4, tris=2
+    - line_box_side_a_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_side_a_1, verts=4, tris=2
+    - line_box_side_b_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_side_b_-1, verts=4, tris=2
+    - line_box_side_b_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_box_side_b_1, verts=4, tris=2
+    - line_ga_front_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_front_-1, verts=4, tris=2
+    - line_ga_front_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_front_1, verts=4, tris=2
+    - line_ga_side_a_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_side_a_-1, verts=4, tris=2
+    - line_ga_side_a_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_side_a_1, verts=4, tris=2
+    - line_ga_side_b_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_side_b_-1, verts=4, tris=2
+    - line_ga_side_b_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_ga_side_b_1, verts=4, tris=2
+    - line_goal_bot: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_goal_bot, verts=4, tris=2
+    - line_goal_top: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_goal_top, verts=4, tris=2
+    - line_halfway: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_halfway, verts=4, tris=2
+    - line_touch_left: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_touch_left, verts=4, tris=2
+    - line_touch_right: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=line_touch_right, verts=4, tris=2
+    - pen_mark_bot: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=pen_mark_bot, verts=13, tris=12
+    - pen_mark_top: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=pen_mark_top, verts=13, tris=12
+    - penalty_arc_-1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=penalty_arc_-1, verts=17, tris=15
+    - penalty_arc_1: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=penalty_arc_1, verts=17, tris=15
+    - stadium_field: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=stadium_field, verts=1089, tris=2048
+    - stand_seats: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=stand_seats, verts=29568, tris=14784
+    - stand_supports: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=stand_supports, verts=576, tris=288
+    - stand_walls: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=stand_walls, verts=16, tris=8
+    - roof_beams: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=roof_beams, verts=96, tris=48
+    - roof_panels: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=roof_panels, verts=16, tris=8
+    - stadium_lights: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=floodlights, verts=296, tris=176
+    - stadium_goals: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=goals_nets, verts=302, tris=168
+    - stadium_ads: material=Mat_Concrete, shadows=On, receiveShadows=True
+      mesh=advertising, verts=480, tris=240
+  Lights: 0
+  Cameras: 0
+Root: Cam_Wide
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 1
+    - Cam_Wide: pos=(0.000, -90.000, 45.000), rot=(65.0, 0.0, 0.0), FOV=45, tag=MainCamera
+Root: Cam_Side
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 1
+    - Cam_Side: pos=(-110.000, -30.000, 35.000), rot=(70.0, 10.0, 340.0), FOV=45, tag=MainCamera
+Root: Cam_Field
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 1
+    - Cam_Field: pos=(0.000, -85.000, 25.000), rot=(55.0, 0.0, 0.0), FOV=45, tag=MainCamera
+Root: Cam_Grass
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 1
+    - Cam_Grass: pos=(0.000, 0.600, 20.000), rot=(10.0, 0.0, 0.0), FOV=45, tag=MainCamera
+Root: Cam_Stands
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 1
+    - Cam_Stands: pos=(0.000, 20.000, -55.000), rot=(15.0, 0.0, 0.0), FOV=45, tag=MainCamera
+Root: EventSystem
+  MeshRenderers: 0
+  Lights: 0
+  Cameras: 0
+
+--- 6. RENDER SETTINGS E ILUMINAÇÃO ---
+  AmbientMode: Skybox
+  AmbientLight: RGBA(0.500, 0.500, 0.500, 1.000)
+  Fog: False
+  Total lights na cena: 0
+
+--- 7. VERIFICAÇÕES CRÍTICAS ---
+  ✓ Todos os materiais usam shader URP/Lit
+  Field bounds: 105,2m x 0,0m
+  PROBLEMAS ENCONTRADOS:
+  ✗ Múltiplas câmeras com tag 'MainCamera': 5
+  ✗ Nenhuma luz direcional encontrada
+  ✗ Campo com tamanho inesperado: 105,2x0,0 (esperado ~100x68)
+
+--- 8. RESUMO ---
+  Modelos FBX: 6
+  Texturas PNG: 8
+  Materiais: 7
+  Problemas: 3
+
+================================================

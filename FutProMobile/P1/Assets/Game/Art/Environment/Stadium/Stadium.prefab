@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Prefab>
+  <name>Stadium</name>
+  <root>
+    <Component type="Transform">
+      <Position>0, 0, 0</Position>
+      <Rotation>0, 0, 0</Rotation>
+      <Scale>1, 1, 1</Scale>
+    </Component>
+    <Component type="MeshFilter">
+      <sharedMesh>stadium_field</sharedMesh>
+    </Component>
+    <Component type="MeshRenderer">
+      <materials>
+        <Material>Grama Natural</Material>
+      </materials>
+    </Component>
+  </root>
+</Prefab>

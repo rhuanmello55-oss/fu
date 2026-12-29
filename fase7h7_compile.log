@@ -1,0 +1,458 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 15444)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 23268)
+VBCSCompiler prewarm took 14.40 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rhuan" at "2026-12-28T10:23:43.9800096Z"
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'pt' Physical Memory: 32696 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-28T10:23:43Z
+
+COMMAND LINE ARGUMENTS:
+C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+-quit
+-logFile
+C:\Users\rhuan\Desktop\futebol pro mobile\fase7h7_compile.log
+Successfully changed project path to: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [15116]  Target information:
+
+Player connection [15116]  * "[IP] 192.168.1.193 [Port] 55505 [Flags] 2 [Guid] 1856384240 [EditorId] 1856384240 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-24DAS25) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15116] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15116] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 7392, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              57e0c4170ff84e498f800fe4f3285564
+  Correlation Id:          dc71f41a19367df470817682b397ec78
+  External correlation Id: 4176279632839483635
+  Machine Id:              hRSPgVvxbSiU03soarsFpdv5ctE=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rhuan" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rhuan-notifications" at "2026-12-28T10:23:44.0336048Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674306557642-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+[Package Manager] Connected to IPC stream "Upm-24536" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 647e4d8fb4267e2e3326c4d0b324719d
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandboxUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        AMD Radeon RX 5700 XT (ID=0x731f)
+    Vendor:          ATI
+    VRAM:            8151 MB
+    App VRAM Budget: 7383 MB
+    Driver:          32.0.21045.35002
+Initialize mono
+Mono path[0] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56536
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002267 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FUT PRO MOBILE
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.784 seconds
+Domain Reload Profiling: 1499ms
+	BeginReloadAssembly (161ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (454ms)
+		LoadAssemblies (146ms)
+		TypeCache.Refresh (260ms)
+			TypeCache.ScanAssembly (245ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (785ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (213ms)
+			ProcessInitializeOnLoadAttributes (79ms)
+			ProcessInitializeOnLoadMethodAttributes (135ms)
+	Serialization: 42ms
+		Read: 42ms, 3648204 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 59 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.15.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.collab-proxy@a8ed216c148f)
+    com.unity.ide.rider@3.1.2 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ide.rider@d0848de07c73)
+    com.unity.ide.visualstudio@2.0.29 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+    com.unity.searcher@4.9.5 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.inputsystem@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.inputsystem@4c49d908688c)
+    com.unity.render-pipelines.universal@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.universal@247aa70ceb10)
+    com.unity.ugui@2.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ugui@9bb0eab91bef)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.core@a871c6935568)
+    com.unity.shadergraph@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.shadergraph@1d84b66c6adc)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.graph-authoring@9d7c80967034)
+    com.unity.burst@2.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework@1.9.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.test-framework.performance@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+    com.unity.ext.nunit@2.1.1 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 1s172ms
+[579/731    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[727/731    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\FutProSetup.cs(18,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Editor\FutProSetup.cs(28,13): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+
+Assets\Editor\FutProSetup.cs(33,31): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+
+Assets\Editor\FutProAnimSetup.cs(9,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Clips.
+
+Assets\Editor\FutProAnimSetup.cs(11,52): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+[728/731    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 154 defines and 358 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[729/731    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[730/731    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.14 seconds), 5 items updated, 731 evaluated
+Assets\Editor\FutProSetup.cs(18,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Editor\FutProSetup.cs(28,13): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+Assets\Editor\FutProSetup.cs(33,31): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+Assets\Editor\FutProAnimSetup.cs(9,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Clips.
+Assets\Editor\FutProAnimSetup.cs(11,52): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Total cache size 164642575
+Total cache size after purge 164642575, took 00:00:00.1449048
+AssetDatabase: script compilation time: 1.822755s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Assets/Scripts/FutPro.App.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.MarketUi.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.TeamUi.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.HomePremium.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.Home.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.Cards.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.200 seconds
+Domain Reload Profiling: 2365ms
+	BeginReloadAssembly (289ms)
+		DisableScriptedObjects (26ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (97ms)
+	LoadAllAssembliesAndSetupDomain (752ms)
+		LoadAssemblies (349ms)
+		TypeCache.Refresh (150ms)
+			TypeCache.ScanAssembly (134ms)
+		AnalyzeDomain (58ms)
+			BuildScriptInfoCaches (54ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1201ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (129ms)
+			ProcessInitializeOnLoadAttributes (334ms)
+			ProcessInitializeOnLoadMethodAttributes (82ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+	Serialization: 183ms
+		Read: 137ms, 7964724 bytes
+		Write: 46ms, 162159 bytes
+Starting new worker id: 0 with log in C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: aab772281ff0336419ada38a1345a5cb - Path: Assets/Editor/FutProAnimationContactLab.cs.phase7h7.bak' with importer (DefaultImporter)
+Imported 'GUID: aab772281ff0336419ada38a1345a5cb' -> (Import Result ID: 'f128497aa62545b32a29e3a123bc6682') in 0.041 seconds [static dependencies only]. Details - ImportResultOutputID=212998531001a684328f2fc553d732d8 DependenciesID=f3659b4accd13f63d095dd547b1f15bd StaticDependenciesID=66a961c21a80ca17e08cec4ca93cfe2f 
+Importing 'GUID: 7093408e4c9d2c94f8e26b49ac99b76f - Path: Assets/ExternalAnimationTests/Reports/Receive_Humanoid_Test.json' with importer (TextScriptImporter)
+Imported 'GUID: 7093408e4c9d2c94f8e26b49ac99b76f' -> (Import Result ID: '3a71e74ca689662409f21e2332c0eb52') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=d0e679175842599ff2dc03b2ede5e81c DependenciesID=8d0520051a32fc9ccf5c13c53013723e StaticDependenciesID=a417733e4a339821e3af45c2a2420e3b 
+Importing 'GUID: 9715051e34ca14d49ab5119e636ea299 - Path: Assets/ExternalAnimationTests/Reports/Stall Soccerball_Humanoid_Test.json' with importer (TextScriptImporter)
+Imported 'GUID: 9715051e34ca14d49ab5119e636ea299' -> (Import Result ID: 'a1cda60d458598b2b6e68797e7c9f731') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=62bc4c27ba1b8da9d439cd403fcb4ec0 DependenciesID=960f80dc84a93fa31e303511fb55f1dc StaticDependenciesID=09f3ea52938b1083265b478a7d2fcb10 
+Importing 'GUID: 08e1069bd1f572c4b8913eb1f5d3c22f - Path: Assets/ExternalAnimationTests/Reports/Kneeing Soccerball_Humanoid_Test.json' with importer (TextScriptImporter)
+Imported 'GUID: 08e1069bd1f572c4b8913eb1f5d3c22f' -> (Import Result ID: '6acffd99b4a7b3114f7195860a654c5a') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=edcd468395ed05cb619a87c6054fb72a DependenciesID=81aae1c44b583a54b786405cd030d61c StaticDependenciesID=c5ec68b5fee8771d8ef7db6f684ca2e5 
+Importing 'GUID: 2ca6748c03187784da30b3f93f4e8152 - Path: Assets/ExternalAnimationTests/Reports/Fase7H7_Report.md' with importer (TextScriptImporter)
+Imported 'GUID: 2ca6748c03187784da30b3f93f4e8152' -> (Import Result ID: '304f107664a83f4305e3621b57dde8d9') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=d84312a48d387d7dca0d2717929aea31 DependenciesID=bdfeeae78a5b4d77b9c38edbbd9e59ba StaticDependenciesID=f56c8b42e4328f81b52877f9b538ea19 
+
+Asset Pipeline Refresh (id=21304134f5f5db946acfd41d3c0d7270): Total: 4.867 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=2 ms, native=1655 ms
+		Asset DB Callback time: managed=143 ms, native=16 ms
+		Scripting: domain reloads=1, domain reload time=1222 ms, compile time=1826 ms, other=0 ms
+		Serialization: total=195.274 ms / 8540.9 KB (read=139.516 ms / 8313.0 KB, write=55.758 ms / 227.9 KB)
+		Project Asset Count: scripts=1092, non-scripts=2480
+		Asset File Changes: new=5, changed=6, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 15.079ms
+	ApplyChangesToAssetFolders: 0.606ms
+	Scan: 71.934ms
+	Collect global state as custom dependencies: 17.737ms
+	OnSourceAssetsModified: 0.529ms
+	CategorizeScriptCompilationAssets: 25.696ms
+	ProcessAssetsWithTransientArtifactChanges: 68.096ms
+	CategorizeAssets: 49.717ms
+	CompileScripts: 1825.509ms
+	ImportOutOfDateAssets: 1298.226ms (1209.393ms without children)
+		ImportManagerImport: 78.540ms (1.812ms without children)
+			UpdateCategorizedAssets: 0.091ms
+		UnloadImportedAssets: 0.724ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.457ms
+		ImportSchedulerStart: 9.069ms
+	PostProcessAllAssets: 143.387ms
+		XRBuildSystem.XRAssetImported 0.521ms
+		VersionControlSettings.HiddenFilePostprocess 0.140ms
+		MonoPostProcessAllAssets: 141.802ms
+			AssetPostprocessor.OnPostprocessAllAssets 56.550ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.790ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 15.744ms
+			SyncVS.PostprocessSyncProject 12.174ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.934ms
+			AssetChangedListener.OnPostprocessAllAssets 2.363ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.149ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.826ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.762ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.571ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.780ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.750ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.687ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.641ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.601ms
+			AssetEvents.OnPostprocessAllAssets 0.573ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.551ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.472ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.469ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.443ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.390ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.383ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.376ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.363ms
+			PostProcessor.OnPostprocessAllAssets 0.357ms
+			Postprocessor.OnPostprocessAllAssets 0.299ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.291ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.254ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.233ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.200ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.183ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.172ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.160ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.153ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.153ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.124ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.081ms
+	PostAssetChangesProfiler: 3.195ms
+	UnloadStreamsBegin: 1.670ms
+	PersistCurrentRevisions: 0.206ms
+	GenerateScriptTypeHashes: 1.695ms
+	GenerateScriptTypeSerializationHashes: 3.236ms
+	Untracked: 1327.350ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 21.429ms
+Initializing Unity extensions:
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4743 unused Assets / (7.2 MB). Loaded Objects now: 5861.
+Memory consumption went from 412.0 MB to 404.7 MB.
+Total: 12.437700 ms (FindLiveObjects: 0.364200 ms CreateObjectMapping: 0.270000 ms MarkObjects: 9.100300 ms  DeleteObjects: 2.552900 ms)
+
+Serialization during EditorStartup: 269.85 ms / 23547.1 KB (read 214.09 ms / 23319.2 KB, write 55.76 ms / 227.9 KB)
+	DomainReload: 226.13 ms / 11499.1 KB (read 179.83 ms / 11340.8 KB, write 46.30 ms / 158.4 KB)
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-rhuan-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-rhuan channel disconnected successfully.
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 0000000000003C08, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001ABC, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003C08, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000001ABC, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3616
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

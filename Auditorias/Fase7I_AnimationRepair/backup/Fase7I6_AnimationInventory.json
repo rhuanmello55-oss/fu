@@ -1,0 +1,41 @@
+{
+  "inspectionDate": "2026-12-28",
+  "project": "FutPro_AnimationSandbox",
+  "backupDate": "2026-12-28",
+  "originalFile": "Assets/ExternalAnimationTests/Fase7I6_AnimationInventory.json",
+  "clips": {
+    "Jog Forward Diagonal": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Forward Diagonal.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Jog Forward Diagonal_Humanoid_Test.fbx",
+        "exists": true
+      },
+      "issues": ["Foot sliding", "Plant inconsistency"]
+    },
+    "Jog Strafe Right": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Strafe Right.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Jog Strafe Right_Humanoid_Test.fbx",
+        "exists": true
+      },
+      "issues": ["Loop discontinuity", "Arm imbalance"]
+    },
+    "Run/Sprint": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Run_sprint.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Run_sprint_Humanoid_Test.fbx",
+        "exists": true
+      },
+      "issues": ["Abnormal vertical bounce", "Sprint verification"]
+    },
+    "Jog Backward Diagonal": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Backward Diagonal.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Jog Backward Diagonal_Humanoid_Test.fbx",
+        "exists": true
+      },
+      "issues": ["Right foot support", "Arm asymmetry"]
+    }
+  },
+  "notes": "Backup criado antes da implementação da Fase 7I.7"
+}

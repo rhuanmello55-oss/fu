@@ -1,0 +1,1220 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 21240)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15800)
+VBCSCompiler prewarm took 12.36 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rhuan" at "2026-12-28T09:49:33.8178729Z"
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'pt' Physical Memory: 32696 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-28T09:49:33Z
+
+COMMAND LINE ARGUMENTS:
+C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+-executeMethod
+FutProReceiveHumanoidTest.PrepareAllExternalGeneric
+-quit
+-logFile
+C:\Users\rhuan\Desktop\futebol pro mobile\generic_audit.log
+Successfully changed project path to: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [19720]  Target information:
+
+Player connection [19720]  * "[IP] 192.168.1.193 [Port] 55505 [Flags] 2 [Guid] 2703643880 [EditorId] 2703643880 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-24DAS25) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19720] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19720] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 7392, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.4.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              6e5436f593ac49d5b7b399596404fdae
+  Correlation Id:          dc71f41a19367df470817682b397ec78
+  External correlation Id: 6280317787019584335
+  Machine Id:              hRSPgVvxbSiU03soarsFpdv5ctE=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rhuan" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rhuan-notifications" at "2026-12-28T09:49:33.8713332Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674306557642-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-9276" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 647e4d8fb4267e2e3326c4d0b324719d
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandboxUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        AMD Radeon RX 5700 XT (ID=0x731f)
+    Vendor:          ATI
+    VRAM:            8151 MB
+    App VRAM Budget: 7383 MB
+    Driver:          32.0.21045.35002
+Initialize mono
+Mono path[0] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56276
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Users/rhuan/Unity/Editors/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002375 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FUT PRO MOBILE
+Package Manager log level set to [2]
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.751 seconds
+Domain Reload Profiling: 1439ms
+	BeginReloadAssembly (140ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (441ms)
+		LoadAssemblies (128ms)
+		TypeCache.Refresh (242ms)
+			TypeCache.ScanAssembly (229ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (752ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (203ms)
+			ProcessInitializeOnLoadAttributes (64ms)
+			ProcessInitializeOnLoadMethodAttributes (137ms)
+	Serialization: 43ms
+		Read: 43ms, 3648204 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 59 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.collab-proxy@2.15.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.collab-proxy@a8ed216c148f)
+    com.unity.ide.rider@3.1.2 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ide.rider@d0848de07c73)
+    com.unity.ide.visualstudio@2.0.29 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+    com.unity.searcher@4.9.5 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.inputsystem@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.inputsystem@4c49d908688c)
+    com.unity.render-pipelines.universal@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.universal@247aa70ceb10)
+    com.unity.ugui@2.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ugui@9bb0eab91bef)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.core@a871c6935568)
+    com.unity.shadergraph@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.shadergraph@1d84b66c6adc)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.graph-authoring@9d7c80967034)
+    com.unity.burst@2.0.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework@1.9.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.test-framework.performance@6.7.0 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+    com.unity.ext.nunit@2.1.1 (location: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+ExitCode: 4 Duration: 0s854ms
+[579/731    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[727/731    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\FutProSetup.cs(18,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+
+Assets\Editor\FutProSetup.cs(28,13): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+
+Assets\Editor\FutProSetup.cs(33,31): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+
+Assets\Editor\FutProAnimSetup.cs(9,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Clips.
+
+Assets\Editor\FutProAnimSetup.cs(11,52): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+*** Tundra requires additional run (0.82 seconds), 2 items updated, 726 evaluated
+ExitCode: 0 Duration: 0s757ms
+Starting: C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+ExitCode: 0 Duration: 0s663ms
+Finished compiling graph: 734 nodes, 13104 flattened edges (11338 ToBuild, 104 ToUse), maximum node priority 755
+[580/731    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[728/731    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 154 defines and 358 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[729/731    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[730/731    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (0.64 seconds), 4 items updated, 731 evaluated
+Assets\Editor\FutProSetup.cs(18,13): warning CS0618: 'PlayerSettings.SetApplicationIdentifier(BuildTargetGroup, string)' is obsolete: 'Use SetApplicationIdentifier(NamedBuildTarget buildTarget, string identifier) instead'
+Assets\Editor\FutProSetup.cs(28,13): warning CS0618: 'PlayerSettings.SetScriptingBackend(BuildTargetGroup, ScriptingImplementation)' is obsolete: 'Use SetScriptingBackend(NamedBuildTarget buildTarget, ScriptingImplementation backend) instead'
+Assets\Editor\FutProSetup.cs(33,31): warning CS0618: 'PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup, Texture2D[])' is obsolete: 'Use SetIcons(NamedBuildTarget, Texture2D[], IconKind) instead'
+Assets\Editor\FutProAnimSetup.cs(9,25): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: Clips.
+Assets\Editor\FutProAnimSetup.cs(11,52): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
+Total cache size 164642575
+Total cache size after purge 164642575, took 00:00:00.1669275
+AssetDatabase: script compilation time: 2.919341s
+Begin MonoManager ReloadAssembly
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Assets/Scripts/FutPro.App.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.MarketUi.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.TeamUi.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.HomePremium.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.Home.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Assets/Scripts/FutPro.Cards.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.217 seconds
+Domain Reload Profiling: 2427ms
+	BeginReloadAssembly (302ms)
+		DisableScriptedObjects (23ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (789ms)
+		LoadAssemblies (350ms)
+		TypeCache.Refresh (144ms)
+			TypeCache.ScanAssembly (130ms)
+		AnalyzeDomain (69ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1218ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (342ms)
+			ProcessInitializeOnLoadMethodAttributes (83ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+	Serialization: 194ms
+		Read: 145ms, 7964724 bytes
+		Write: 48ms, 162159 bytes
+Starting new worker id: 0 with log in C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=8f3da0810ad9eeb46b38596b76842ff4): Total: 5.987 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1597 ms
+		Asset DB Callback time: managed=167 ms, native=20 ms
+		Scripting: domain reloads=1, domain reload time=1278 ms, compile time=2922 ms, other=0 ms
+		Serialization: total=208.995 ms / 7992.6 KB (read=147.998 ms / 7800.4 KB, write=60.997 ms / 192.2 KB)
+		Project Asset Count: scripts=1091, non-scripts=2439
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 15.084ms
+	ApplyChangesToAssetFolders: 0.615ms
+	Scan: 55.106ms
+	Collect global state as custom dependencies: 18.418ms
+	OnSourceAssetsModified: 0.511ms
+	CategorizeScriptCompilationAssets: 25.334ms
+	ProcessAssetsWithTransientArtifactChanges: 70.115ms
+	CategorizeAssets: 54.877ms
+	CompileScripts: 2921.540ms
+	ImportOutOfDateAssets: 1239.975ms (1225.556ms without children)
+		ReloadNativeAssets: 0.050ms
+		UnloadImportedAssets: 1.000ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.708ms
+		ImportSchedulerStart: 12.657ms
+	PostProcessAllAssets: 170.117ms
+		VCAutoAddAssetPostprocess 1.317ms
+		XRBuildSystem.XRAssetImported 0.703ms
+		MonoPostProcessAllAssets: 167.515ms
+			AssetPostprocessor.OnPostprocessAllAssets 67.791ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 23.599ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 18.744ms
+			SyncVS.PostprocessSyncProject 13.242ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.559ms
+			AssetChangedListener.OnPostprocessAllAssets 3.172ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.083ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.952ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.817ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.806ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.818ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.802ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.648ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.628ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.497ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.478ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.449ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.438ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.397ms
+			AssetEvents.OnPostprocessAllAssets 0.391ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.360ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.347ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.338ms
+			PostProcessor.OnPostprocessAllAssets 0.318ms
+			Postprocessor.OnPostprocessAllAssets 0.293ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.287ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.260ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.239ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.230ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.223ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.200ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.169ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.166ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.141ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.132ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.128ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.105ms
+	PostAssetChangesProfiler: 5.108ms
+	UnloadStreamsBegin: 1.428ms
+	PersistCurrentRevisions: 0.095ms
+	GenerateScriptTypeHashes: 1.343ms
+	GenerateScriptTypeSerializationHashes: 2.495ms
+	Untracked: 1389.068ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 20.296ms
+Initializing Unity extensions:
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4743 unused Assets / (6.3 MB). Loaded Objects now: 5859.
+Memory consumption went from 407.9 MB to 401.6 MB.
+Total: 10.137500 ms (FindLiveObjects: 0.455200 ms CreateObjectMapping: 0.288500 ms MarkObjects: 6.515000 ms  DeleteObjects: 2.744900 ms)
+
+Serialization during EditorStartup: 281.90 ms / 23511.3 KB (read 220.90 ms / 23319.2 KB, write 61.00 ms / 192.2 KB)
+	DomainReload: 238.19 ms / 11499.1 KB (read 189.55 ms / 11340.8 KB, write 48.64 ms / 158.4 KB)
+Importing 'GUID: d6ed7d2919bb7fe4b9d9dbbbab43fee9 - Path: Assets/ExternalAnimationTests/08_Side_Foot_Kick_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 28.860445%;
+Imported 'GUID: d6ed7d2919bb7fe4b9d9dbbbab43fee9' -> (Import Result ID: '0eaa93b5e2948fc50ebe8f070924ebd4') in 0.356 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fa23fb5896e954cc1d5f583989243b9 DependenciesID=d381c606e3cbfdc78ce938b87c284f9f StaticDependenciesID=a9f1b34c4844fe65f1b878416165859c 
+
+Asset Pipeline Refresh (id=2dcacd9b173148549a3786ce4e751649): Total: 0.427 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=8 ms, native=407 ms
+		Asset DB Callback time: managed=6 ms, native=4 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=13.262 ms / 11962.5 KB (read=0.059 ms / 1.6 KB, write=13.203 ms / 11960.9 KB)
+		Project Asset Count: scripts=1091, non-scripts=2440
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.088ms
+	Scan: 17.436ms
+	OnSourceAssetsModified: 0.617ms
+	CategorizeAssets: 34.485ms
+	ImportOutOfDateAssets: 359.015ms (0.252ms without children)
+		ImportManagerImport: 357.668ms (1.327ms without children)
+		UnloadImportedAssets: 0.216ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.615ms
+		ImportSchedulerStart: 0.226ms
+	PostProcessAllAssets: 8.236ms
+		XRBuildSystem.XRAssetImported 2.653ms
+		MonoPostProcessAllAssets: 4.841ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.526ms
+			SyncVS.PostprocessSyncProject 0.896ms
+	PostAssetChangesProfiler: 2.209ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.151ms
+	UnloadStreamsBegin: 0.068ms
+	PersistCurrentRevisions: 0.173ms
+	Untracked: 4.797ms
+
+Importing 'GUID: d6ed7d2919bb7fe4b9d9dbbbab43fee9 - Path: Assets/ExternalAnimationTests/08_Side_Foot_Kick_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 24.392309%;
+Imported 'GUID: d6ed7d2919bb7fe4b9d9dbbbab43fee9' -> (Import Result ID: 'ea094104556858f76593087773421dfe') in 0.458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=379d1515be2bca760d5a28a53de4137b DependenciesID=cfbeef302e20ed8bd7500552e46eedde StaticDependenciesID=550ccdeb8aa723ed3d0a9c3c9daee0e1 
+
+Asset Pipeline Refresh (id=6cffbde2346fb4147b48f3ad2a6ab266): Total: 0.511 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=506 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=13.930 ms / 12410.2 KB (read=0.096 ms / 12.7 KB, write=13.834 ms / 12397.5 KB)
+		Project Asset Count: scripts=1091, non-scripts=2440
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.138ms
+	Scan: 16.087ms
+	Collect global state as custom dependencies: 0.080ms
+	ProcessAssetsWithTransientArtifactChanges: 0.066ms
+	CategorizeAssets: 20.636ms
+	ImportOutOfDateAssets: 459.932ms (0.137ms without children)
+		ImportManagerImport: 458.980ms (0.297ms without children)
+		UnloadImportedAssets: 0.227ms
+		ReloadImportedAssets: 0.518ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.345ms
+		ImportSchedulerStart: 0.212ms
+	PostProcessAllAssets: 2.201ms
+		XRBuildSystem.XRAssetImported 0.437ms
+		MonoPostProcessAllAssets: 1.549ms
+			SyncVS.PostprocessSyncProject 0.942ms
+			AssetChangedListener.OnPostprocessAllAssets 0.182ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 1.569ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.110ms
+	PersistCurrentRevisions: 0.114ms
+	Untracked: 10.003ms
+
+[Generic Audit] Assets/ExternalAnimationTests/08_Side_Foot_Kick_iclone.fbx => Assets/ExternalAnimationTests/08_Side_Foot_Kick_iclone_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=clip
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 28b7f3c07a3f5f14b9db803ec32890af - Path: Assets/ExternalAnimationTests/09_Power_Kick_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 29.630264%;
+Imported 'GUID: 28b7f3c07a3f5f14b9db803ec32890af' -> (Import Result ID: 'bd9e78ea38ab6897c0c8704059a3646c') in 0.306 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59574f3a3681bd5e5bb24dd5f06f0839 DependenciesID=ba11fe929933e12fd7ee4a2366ff4b1b StaticDependenciesID=0ff3117b6a97e7f7564767389715b3c7 
+
+Asset Pipeline Refresh (id=5cd51ab742f9c3d4d907507ff4590962): Total: 0.345 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=341 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=10.209 ms / 12051.3 KB (read=0.041 ms / 1.6 KB, write=10.168 ms / 12049.6 KB)
+		Project Asset Count: scripts=1091, non-scripts=2441
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.088ms
+	Scan: 10.522ms
+	CategorizeAssets: 20.905ms
+	ImportOutOfDateAssets: 307.287ms (0.181ms without children)
+		ImportManagerImport: 306.311ms (0.282ms without children)
+		UnloadImportedAssets: 0.201ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.360ms
+		ImportSchedulerStart: 0.203ms
+	PostProcessAllAssets: 2.336ms
+		XRBuildSystem.XRAssetImported 0.426ms
+		MonoPostProcessAllAssets: 1.253ms
+			SyncVS.PostprocessSyncProject 0.879ms
+	PostAssetChangesProfiler: 1.368ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.110ms
+	UnloadStreamsBegin: 0.060ms
+	PersistCurrentRevisions: 0.102ms
+	Untracked: 2.273ms
+
+Importing 'GUID: 28b7f3c07a3f5f14b9db803ec32890af - Path: Assets/ExternalAnimationTests/09_Power_Kick_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Worker ready: AssetImportWorkerHW0 0
+Keyframe reduction: Ratio: 26.392817%;
+Imported 'GUID: 28b7f3c07a3f5f14b9db803ec32890af' -> (Import Result ID: 'ad5d6101d40828ce0a30084cd2d113b4') in 0.451 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5482c56eede8ac1da9bf305e5f72b09 DependenciesID=50f61493433f7336c9ba2dfed8450567 StaticDependenciesID=b16d8c77b4cf6b002e2a1095e76027fb 
+
+Asset Pipeline Refresh (id=a44e98c00a066664fbc1bc0ee5e97aba): Total: 0.501 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=496 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=13.485 ms / 12475.1 KB (read=0.080 ms / 12.7 KB, write=13.405 ms / 12462.4 KB)
+		Project Asset Count: scripts=1091, non-scripts=2441
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.137ms
+	Scan: 18.791ms
+	Collect global state as custom dependencies: 0.085ms
+	ProcessAssetsWithTransientArtifactChanges: 0.060ms
+	CategorizeAssets: 20.918ms
+	ImportOutOfDateAssets: 453.041ms (0.137ms without children)
+		ImportManagerImport: 452.066ms (0.287ms without children)
+		UnloadImportedAssets: 0.232ms
+		ReloadImportedAssets: 0.499ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.376ms
+		ImportSchedulerStart: 0.197ms
+	PostProcessAllAssets: 1.988ms
+		XRBuildSystem.XRAssetImported 0.425ms
+		MonoPostProcessAllAssets: 1.335ms
+			SyncVS.PostprocessSyncProject 0.892ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 1.540ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.093ms
+	PersistCurrentRevisions: 0.132ms
+	Untracked: 3.997ms
+
+[Generic Audit] Assets/ExternalAnimationTests/09_Power_Kick_iclone.fbx => Assets/ExternalAnimationTests/09_Power_Kick_iclone_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=clip
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: fea786465a2b10344aeabe4c36e554fd - Path: Assets/ExternalAnimationTests/15_Goalkeeper_Save_01_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 29.354010%;
+Imported 'GUID: fea786465a2b10344aeabe4c36e554fd' -> (Import Result ID: '03c22b1c787746625ad944ce9e5fa690') in 0.326 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a47067af7bf33f16e1798ec5d31487a DependenciesID=801ca815e78fc86b78291c686b053b37 StaticDependenciesID=4c4f0bc18ddc8efafb290c3db33637b1 
+
+Asset Pipeline Refresh (id=fa7936e7269f76745bbc3eac9d7156c9): Total: 0.368 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=362 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=12.768 ms / 12251.1 KB (read=0.050 ms / 1.6 KB, write=12.718 ms / 12249.5 KB)
+		Project Asset Count: scripts=1091, non-scripts=2442
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.098ms
+	Scan: 12.110ms
+	CategorizeAssets: 20.570ms
+	ImportOutOfDateAssets: 327.644ms (0.186ms without children)
+		ImportManagerImport: 326.651ms (0.293ms without children)
+		UnloadImportedAssets: 0.179ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.361ms
+		ImportSchedulerStart: 0.235ms
+	PostProcessAllAssets: 2.628ms
+		XRBuildSystem.XRAssetImported 0.410ms
+		MonoPostProcessAllAssets: 1.536ms
+			SyncVS.PostprocessSyncProject 0.928ms
+			AssetChangedListener.OnPostprocessAllAssets 0.226ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 1.510ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.117ms
+	UnloadStreamsBegin: 0.064ms
+	PersistCurrentRevisions: 0.113ms
+	Untracked: 2.524ms
+
+Importing 'GUID: fea786465a2b10344aeabe4c36e554fd - Path: Assets/ExternalAnimationTests/15_Goalkeeper_Save_01_iclone_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 23.370546%;
+Imported 'GUID: fea786465a2b10344aeabe4c36e554fd' -> (Import Result ID: 'dd8b161e2e2f08324ceef5da8118d8b2') in 0.491 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=218170b06f26e335ea54d9784841d948 DependenciesID=ebdbe07ced14f6891fb4dad40ce67d89 StaticDependenciesID=bb56f92db3f5e8bad70cb0700da434d9 
+
+Asset Pipeline Refresh (id=79060628c43da37488ad2493ce1ce22b): Total: 0.547 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=542 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=16.637 ms / 12763.8 KB (read=0.086 ms / 12.7 KB, write=16.552 ms / 12751.0 KB)
+		Project Asset Count: scripts=1091, non-scripts=2442
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.161ms
+	Scan: 16.409ms
+	Collect global state as custom dependencies: 0.109ms
+	OnSourceAssetsModified: 0.073ms
+	ProcessAssetsWithTransientArtifactChanges: 0.100ms
+	CategorizeAssets: 27.391ms
+	ImportOutOfDateAssets: 493.421ms (0.143ms without children)
+		ImportManagerImport: 492.179ms (0.327ms without children)
+		UnloadImportedAssets: 0.357ms
+		ReloadImportedAssets: 0.536ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.499ms
+		ImportSchedulerStart: 0.208ms
+	PostProcessAllAssets: 2.079ms
+		XRBuildSystem.XRAssetImported 0.463ms
+		MonoPostProcessAllAssets: 1.375ms
+			SyncVS.PostprocessSyncProject 0.956ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.056ms
+	PostAssetChangesProfiler: 1.507ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.117ms
+	PersistCurrentRevisions: 0.119ms
+	Untracked: 5.407ms
+
+[Generic Audit] Assets/ExternalAnimationTests/15_Goalkeeper_Save_01_iclone.fbx => Assets/ExternalAnimationTests/15_Goalkeeper_Save_01_iclone_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=clip
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: ca50bc687dfa99a4684182a2f2e7cad4 - Path: Assets/ExternalAnimationTests/Fallen Idle_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 63.677536%;
+Imported 'GUID: ca50bc687dfa99a4684182a2f2e7cad4' -> (Import Result ID: '7bc50637d4eaf5e33c250c9b06c330d1') in 0.140 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=75dcb6b227c344f81ba985eaf079ae90 DependenciesID=7c9f7281ecee7564d05f0a1732953552 StaticDependenciesID=8178b04964e78924f1555928350f3606 
+Asset Pipeline Refresh (id=e764d4c9ed553e34da137bfe39b16eb5): Total: 0.189 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ca50bc687dfa99a4684182a2f2e7cad4 - Path: Assets/ExternalAnimationTests/Fallen Idle_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 11.086955%;
+Imported 'GUID: ca50bc687dfa99a4684182a2f2e7cad4' -> (Import Result ID: '159705675c9d8f7e9f9fdf11c9480fd0') in 0.243 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=249960ada5e0be9cfab0193d6930cfc0 DependenciesID=ce01e2bf3e158a233e6fbaf53e3bfec0 StaticDependenciesID=6d03f1dbda13d2808802c0837c448e78 
+Asset Pipeline Refresh (id=1055c3dd10e2a0b48b83dbc09c6ffbbf): Total: 0.290 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Fallen Idle.fbx => Assets/ExternalAnimationTests/Fallen Idle_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 6ae0011b4c4e27b41a648d581d3d5f7b - Path: Assets/ExternalAnimationTests/Goalkeeper Directing_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 14.327407%;
+Imported 'GUID: 6ae0011b4c4e27b41a648d581d3d5f7b' -> (Import Result ID: '3a4b58f458d14900083f090a4faf2f7a') in 0.162 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52214661767a58a13486467d5784bf21 DependenciesID=168021869fca43295582423fea54606f StaticDependenciesID=a930f4cfac5a56d471e1ef3a0f8fbe4b 
+Asset Pipeline Refresh (id=6839335e6ca4dc04ea8d1908fc7cc003): Total: 0.206 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6ae0011b4c4e27b41a648d581d3d5f7b - Path: Assets/ExternalAnimationTests/Goalkeeper Directing_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 46.114059%;
+Imported 'GUID: 6ae0011b4c4e27b41a648d581d3d5f7b' -> (Import Result ID: '2bb40914681e03d9573c4bc4ae0f442a') in 0.277 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6aaa7782edbdb8192351361a3389a807 DependenciesID=4e325528c0b0669e9b5b3faae7094220 StaticDependenciesID=2c15d2c0707601352ce22707591a2c67 
+
+Asset Pipeline Refresh (id=2704aeabdc33af140ba2d30044ea9b58): Total: 0.325 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=320 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=4.074 ms / 3425.4 KB (read=0.083 ms / 12.8 KB, write=3.991 ms / 3412.5 KB)
+		Project Asset Count: scripts=1091, non-scripts=2444
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.163ms
+	Scan: 15.570ms
+	Collect global state as custom dependencies: 0.080ms
+	ProcessAssetsWithTransientArtifactChanges: 0.057ms
+	CategorizeAssets: 22.267ms
+	ImportOutOfDateAssets: 279.183ms (0.177ms without children)
+		ImportManagerImport: 278.125ms (0.317ms without children)
+		UnloadImportedAssets: 0.227ms
+		ReloadImportedAssets: 0.501ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.397ms
+		ImportSchedulerStart: 0.223ms
+	PostProcessAllAssets: 2.148ms
+		XRBuildSystem.XRAssetImported 0.478ms
+		MonoPostProcessAllAssets: 1.426ms
+			SyncVS.PostprocessSyncProject 1.017ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.052ms
+	PostAssetChangesProfiler: 1.456ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.091ms
+	PersistCurrentRevisions: 0.135ms
+	Untracked: 4.023ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Goalkeeper Directing.fbx => Assets/ExternalAnimationTests/Goalkeeper Directing_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 059ccdaae9b58b74a81e69720255bbab - Path: Assets/ExternalAnimationTests/Goalkeeper Miss_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 15.543071%;
+Imported 'GUID: 059ccdaae9b58b74a81e69720255bbab' -> (Import Result ID: '9fe671294e20fcb55fa2cf6a78811718') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ceb2eea507db0929b6f8e465ece0608 DependenciesID=d430c54a95f5441d8a0e24b1e5015639 StaticDependenciesID=30bf13f86390804c499119ee615febbf 
+Asset Pipeline Refresh (id=1f9c382710834ce4989d2d7ba6a297c3): Total: 0.166 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 059ccdaae9b58b74a81e69720255bbab - Path: Assets/ExternalAnimationTests/Goalkeeper Miss_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 44.382027%;
+Imported 'GUID: 059ccdaae9b58b74a81e69720255bbab' -> (Import Result ID: 'ab5bf55c529f6060afa602500aa3e3b5') in 0.245 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fdd0dbf424c853bd31bb5787db114155 DependenciesID=4c6f8cf889d29425bc7f4484bae53c7f StaticDependenciesID=6066e06b27bce5898cbe67b4587b77cc 
+Asset Pipeline Refresh (id=9ffa851ff3c88b94e99c7a01f4897e76): Total: 0.289 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Goalkeeper Miss.fbx => Assets/ExternalAnimationTests/Goalkeeper Miss_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 3453b1a9ac3a38947b35f45d5649d3f9 - Path: Assets/ExternalAnimationTests/Goalkeeper Scoop_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 15.163502%;
+Imported 'GUID: 3453b1a9ac3a38947b35f45d5649d3f9' -> (Import Result ID: 'cf9868572ce1353d2c7dc2728f7e74ca') in 0.131 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=169f43f0ffef2cf785193b9677be420c DependenciesID=07e3d0050a5aad34b3d4df6ceb0259ff StaticDependenciesID=3944b3624c0cf19ac300afa0ba4a3179 
+Asset Pipeline Refresh (id=ff5b7c31f7965784d89befb04092ccb6): Total: 0.172 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3453b1a9ac3a38947b35f45d5649d3f9 - Path: Assets/ExternalAnimationTests/Goalkeeper Scoop_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 47.293091%;
+Imported 'GUID: 3453b1a9ac3a38947b35f45d5649d3f9' -> (Import Result ID: '7518fa24ee62e8a7396780fc65ea0ec4') in 0.258 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3112c16bba9c63bc7dc913ccfeed5c86 DependenciesID=fa7fcdc6c0887a80d0d2fa03ae1dce74 StaticDependenciesID=d6271f43ede6f8989b5b204cc421733e 
+
+Asset Pipeline Refresh (id=79e643ee369667641860c873bb3a228f): Total: 0.303 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=297 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=3.988 ms / 2860.7 KB (read=0.090 ms / 12.8 KB, write=3.898 ms / 2847.9 KB)
+		Project Asset Count: scripts=1091, non-scripts=2446
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.143ms
+	Scan: 13.818ms
+	Collect global state as custom dependencies: 0.082ms
+	ProcessAssetsWithTransientArtifactChanges: 0.055ms
+	CategorizeAssets: 19.924ms
+	ImportOutOfDateAssets: 260.715ms (0.164ms without children)
+		ImportManagerImport: 259.707ms (0.315ms without children)
+		UnloadImportedAssets: 0.244ms
+		ReloadImportedAssets: 0.546ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.360ms
+		ImportSchedulerStart: 0.213ms
+	PostProcessAllAssets: 2.198ms
+		XRBuildSystem.XRAssetImported 0.439ms
+		MonoPostProcessAllAssets: 1.497ms
+			SyncVS.PostprocessSyncProject 0.976ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.075ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.073ms
+	PostAssetChangesProfiler: 1.487ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.093ms
+	PersistCurrentRevisions: 0.123ms
+	Untracked: 3.898ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Goalkeeper Scoop.fbx => Assets/ExternalAnimationTests/Goalkeeper Scoop_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 557af58828388b245903e8f219af4a92 - Path: Assets/ExternalAnimationTests/Jog Backward Diagonal_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 29.076088%;
+Imported 'GUID: 557af58828388b245903e8f219af4a92' -> (Import Result ID: 'dd3162fea81b16c955e2e039812a51bf') in 0.128 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f6501e8ff09eddbce452e46c79d18ec DependenciesID=969c155f6d7948c46a22c1d140de5790 StaticDependenciesID=2953c6040f6095b368080cc9d8784c2f 
+Asset Pipeline Refresh (id=86becc5f2c20e824c9b5b745162a6abe): Total: 0.171 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 557af58828388b245903e8f219af4a92 - Path: Assets/ExternalAnimationTests/Jog Backward Diagonal_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 62.240799%;
+Imported 'GUID: 557af58828388b245903e8f219af4a92' -> (Import Result ID: '0e6f50110a2a5020d52d73f3b6b88e72') in 0.247 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c139733fcf3adb1cf57cf1f964f3ed6a DependenciesID=264a670a6f0c996a008b5f06aa3410b3 StaticDependenciesID=cb27ef9bfb729286b30d09fa3f6d700e 
+
+Asset Pipeline Refresh (id=de93a8295c2133d46a49cd54aba90f88): Total: 0.301 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=295 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=4.340 ms / 2674.1 KB (read=0.092 ms / 12.8 KB, write=4.247 ms / 2661.3 KB)
+		Project Asset Count: scripts=1091, non-scripts=2447
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.160ms
+	Scan: 16.302ms
+	Collect global state as custom dependencies: 0.094ms
+	OnSourceAssetsModified: 0.050ms
+	ProcessAssetsWithTransientArtifactChanges: 0.094ms
+	CategorizeAssets: 24.371ms
+	ImportOutOfDateAssets: 250.113ms (0.148ms without children)
+		ImportManagerImport: 248.975ms (0.387ms without children)
+		UnloadImportedAssets: 0.287ms
+		ReloadImportedAssets: 0.729ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.456ms
+		ImportSchedulerStart: 0.203ms
+	PostProcessAllAssets: 2.476ms
+		XRBuildSystem.XRAssetImported 0.597ms
+		MonoPostProcessAllAssets: 1.536ms
+			SyncVS.PostprocessSyncProject 0.992ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.071ms
+	PostAssetChangesProfiler: 1.790ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.106ms
+	PersistCurrentRevisions: 0.112ms
+	Untracked: 4.995ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Jog Backward Diagonal.fbx => Assets/ExternalAnimationTests/Jog Backward Diagonal_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 9a94f1753ec7f92458b99c76c1458de3 - Path: Assets/ExternalAnimationTests/Jog Forward Diagonal_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 23.666666%;
+Imported 'GUID: 9a94f1753ec7f92458b99c76c1458de3' -> (Import Result ID: '03fc1b730063f85ea4f0aa8b7c3f3c2c') in 0.134 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76a69acf03e2009750fe500bca62ac7b DependenciesID=0965c5c108b5cb3112590b12cbb8cece StaticDependenciesID=4a7993cd65889440bf845b952c8278f6 
+Asset Pipeline Refresh (id=5d46cc365a4e67047b77e776bab72188): Total: 0.179 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9a94f1753ec7f92458b99c76c1458de3 - Path: Assets/ExternalAnimationTests/Jog Forward Diagonal_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 60.276924%;
+Imported 'GUID: 9a94f1753ec7f92458b99c76c1458de3' -> (Import Result ID: 'ec3d6c7f49f6b47487108ab4ed3f6037') in 0.234 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bb59874c7e28ce40c87975c3818bd420 DependenciesID=60a7b42aeb1283b9642ee3a6b9eabbac StaticDependenciesID=5b5b65e073c5f911a322fe9806df43fe 
+Asset Pipeline Refresh (id=54ec786bf11792247a89170869ce8535): Total: 0.285 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Jog Forward Diagonal.fbx => Assets/ExternalAnimationTests/Jog Forward Diagonal_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: b7a9f150c5f36254d9460c5c18706986 - Path: Assets/ExternalAnimationTests/Jog Strafe Right_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 53.668488%;
+Imported 'GUID: b7a9f150c5f36254d9460c5c18706986' -> (Import Result ID: '867a7ee300d228bd3755a1747871d5b8') in 0.132 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23b667dbe1e1820b1ccc17adead51c84 DependenciesID=72528ca809a9c63ba495fb2e2135fb33 StaticDependenciesID=3cd42ce2c42017c348560e01dcc7231e 
+Asset Pipeline Refresh (id=5bfb44b33a0b33448a6fea2486b547b9): Total: 0.175 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b7a9f150c5f36254d9460c5c18706986 - Path: Assets/ExternalAnimationTests/Jog Strafe Right_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 55.585285%;
+Imported 'GUID: b7a9f150c5f36254d9460c5c18706986' -> (Import Result ID: '72f9f303bbebe417b037c594c8879fe0') in 0.240 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=472f4d9f16c1242e09773153f96a83de DependenciesID=5aa947ce7b5a3e7da2a5101044358820 StaticDependenciesID=79a672d3cad587adc36f01c2758e3d55 
+Asset Pipeline Refresh (id=30c30a41eaf86ef498387d4df7293116): Total: 0.291 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Jog Strafe Right.fbx => Assets/ExternalAnimationTests/Jog Strafe Right_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 4b0d2d0afa037cc49912d8628e0b57a1 - Path: Assets/ExternalAnimationTests/Kneeing Soccerball_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 24.322916%;
+Imported 'GUID: 4b0d2d0afa037cc49912d8628e0b57a1' -> (Import Result ID: 'c69ba4abf6dab5b5e6facea6af41f1be') in 0.134 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be3e067d0c88bfa10b4890fe6dfe4a3d DependenciesID=e89533cfe1787423a30f4ebb309a4c42 StaticDependenciesID=00707b561410961135dffeb6edd64119 
+Asset Pipeline Refresh (id=a231858bc4e957247b67e0003b6da647): Total: 0.177 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4b0d2d0afa037cc49912d8628e0b57a1 - Path: Assets/ExternalAnimationTests/Kneeing Soccerball_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 45.576923%;
+Imported 'GUID: 4b0d2d0afa037cc49912d8628e0b57a1' -> (Import Result ID: '8319f910717b55a5763a8f171d0c8de2') in 0.258 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6e0dfc1d2d88861b20b09da7219809a DependenciesID=bf04406300cd18f54e70fec74c3d2ee5 StaticDependenciesID=9d2a454d67db49d559ea33984a73d255 
+
+Asset Pipeline Refresh (id=72b937845525dc143b1db1d0fbdcc7d1): Total: 0.308 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=302 ms
+		Asset DB Callback time: managed=2 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=4.144 ms / 2633.5 KB (read=0.115 ms / 12.8 KB, write=4.029 ms / 2620.7 KB)
+		Project Asset Count: scripts=1091, non-scripts=2450
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.161ms
+	Scan: 15.413ms
+	Collect global state as custom dependencies: 0.099ms
+	ProcessAssetsWithTransientArtifactChanges: 0.057ms
+	CategorizeAssets: 22.802ms
+	ImportOutOfDateAssets: 260.419ms (0.237ms without children)
+		ImportManagerImport: 259.263ms (0.415ms without children)
+		UnloadImportedAssets: 0.251ms
+		ReloadImportedAssets: 0.559ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.435ms
+		ImportSchedulerStart: 0.201ms
+	PostProcessAllAssets: 2.516ms
+		XRBuildSystem.XRAssetImported 0.530ms
+		MonoPostProcessAllAssets: 1.635ms
+			SyncVS.PostprocessSyncProject 1.114ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.068ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 1.971ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.130ms
+	PersistCurrentRevisions: 0.112ms
+	Untracked: 4.433ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Kneeing Soccerball.fbx => Assets/ExternalAnimationTests/Kneeing Soccerball_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: a981190597f85cd449f794927fbe8660 - Path: Assets/ExternalAnimationTests/Move_get_up_from_the_ground_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 20.830629%;
+Imported 'GUID: a981190597f85cd449f794927fbe8660' -> (Import Result ID: '3653f38c776e506098a6d7c477700310') in 0.029 seconds [static dependencies only]. Details - ImportResultOutputID=057e0bcd910b7b3a7513a62ee9427d56 DependenciesID=bf990e2ae4e6fbeef3201fe26733c3b8 StaticDependenciesID=a4322b0292fdef94c29785fb82de4fcc 
+Asset Pipeline Refresh (id=d0ca703baebc24646a34f866dacb3b80): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a981190597f85cd449f794927fbe8660 - Path: Assets/ExternalAnimationTests/Move_get_up_from_the_ground_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 37.701862%;
+File 'Move_get_up_from_the_ground_Humanoid_Test' has animation import warnings. See Import Messages in Animation Import Settings for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:49)
+
+[Assets/Editor/FutProReceiveHumanoidTest.cs line 49]
+
+Imported 'GUID: a981190597f85cd449f794927fbe8660' -> (Import Result ID: '25e30989218d5bdba394fa417ab881b8') in 0.365 seconds [static dependencies only]. Details - ImportResultOutputID=10f03366669c0d5d06fdfa5701f05579 DependenciesID=4a3055338ea66d4889a76e89aa554a9a StaticDependenciesID=95e03083afae9f2feae5687412d7ff51 
+
+Asset Pipeline Refresh (id=4f394bd4a1e7d7d4ba2e0576ccba2adf): Total: 0.417 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=412 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.630 ms / 374.4 KB (read=0.078 ms / 10.9 KB, write=1.552 ms / 363.5 KB)
+		Project Asset Count: scripts=1091, non-scripts=2451
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.158ms
+	Scan: 16.610ms
+	Collect global state as custom dependencies: 0.093ms
+	ProcessAssetsWithTransientArtifactChanges: 0.066ms
+	CategorizeAssets: 23.030ms
+	ImportOutOfDateAssets: 367.695ms (0.187ms without children)
+		ImportManagerImport: 366.390ms (0.420ms without children)
+		UnloadImportedAssets: 0.209ms
+		ReloadImportedAssets: 0.437ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.635ms
+		ImportSchedulerStart: 0.238ms
+	PostProcessAllAssets: 2.300ms
+		XRBuildSystem.XRAssetImported 0.569ms
+		MonoPostProcessAllAssets: 1.459ms
+			SyncVS.PostprocessSyncProject 1.040ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.058ms
+	PostAssetChangesProfiler: 1.585ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.132ms
+	PersistCurrentRevisions: 0.155ms
+	Untracked: 4.691ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Move_get_up_from_the_ground.fbx => Assets/ExternalAnimationTests/Move_get_up_from_the_ground_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=Move_get_up_from_the_ground
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 1ca3ba735066c8c4f830b73d0b653480 - Path: Assets/ExternalAnimationTests/Receive_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 20.445736%;
+Imported 'GUID: 1ca3ba735066c8c4f830b73d0b653480' -> (Import Result ID: '1d277188b6ce456ee7128878f9b36a4a') in 0.130 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1072915e4474c11d21514a3fc1403f70 DependenciesID=20c2f39c93e80890c25190d4f0769e37 StaticDependenciesID=ba5c8970ebe4cf6cb3022258b154ae67 
+Asset Pipeline Refresh (id=043c671707eff21478754a2d081ccbb9): Total: 0.175 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1ca3ba735066c8c4f830b73d0b653480 - Path: Assets/ExternalAnimationTests/Receive_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 59.445435%;
+Imported 'GUID: 1ca3ba735066c8c4f830b73d0b653480' -> (Import Result ID: '338ca6ab6840556a14447a59826e3777') in 0.241 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=841840be2b531ef57d10fdad8ed3dc1b DependenciesID=f3a7194cd7daa3198ed201bd958c3e80 StaticDependenciesID=4a0767119566fbb443fbab321e116919 
+Asset Pipeline Refresh (id=0edabc26c5914ef4e8dd2cbc35ceabce): Total: 0.291 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Receive.fbx => Assets/ExternalAnimationTests/Receive_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: b81ad798d75c8db43bf9fd533b600de4 - Path: Assets/ExternalAnimationTests/Run_sprint_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 34.104477%;
+Imported 'GUID: b81ad798d75c8db43bf9fd533b600de4' -> (Import Result ID: '5a1bc892da7f22ce79dfb35e1e900095') in 0.032 seconds [static dependencies only]. Details - ImportResultOutputID=c88d4ed193e6c957c1c7d669596aac6b DependenciesID=0ee845fc49a1a3808a8c7c1c8ad85ef5 StaticDependenciesID=3b8e14d235c3be0cfbfd417ebbf2ccea 
+Asset Pipeline Refresh (id=147cc36e0f9835140bbfc72d72b70198): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b81ad798d75c8db43bf9fd533b600de4 - Path: Assets/ExternalAnimationTests/Run_sprint_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 57.071430%;
+File 'Run_sprint_Humanoid_Test' has animation import warnings. See Import Messages in Animation Import Settings for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:49)
+
+[Assets/Editor/FutProReceiveHumanoidTest.cs line 49]
+
+Imported 'GUID: b81ad798d75c8db43bf9fd533b600de4' -> (Import Result ID: '75e4767609faf62a5b0fb7dc929ab127') in 0.316 seconds [static dependencies only]. Details - ImportResultOutputID=6bf1650b9f5267420be84ee9e9c83c83 DependenciesID=4f560a05325bb3c27c824f7404d49dd9 StaticDependenciesID=b09a61e9d9a7cce11176d7d64a7c2fea 
+
+Asset Pipeline Refresh (id=0979ccabebd917a46a1869d714303471): Total: 0.374 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=369 ms
+		Asset DB Callback time: managed=1 ms, native=2 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.910 ms / 323.2 KB (read=0.053 ms / 10.7 KB, write=1.857 ms / 312.5 KB)
+		Project Asset Count: scripts=1091, non-scripts=2453
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.145ms
+	Scan: 21.726ms
+	Collect global state as custom dependencies: 0.110ms
+	ProcessAssetsWithTransientArtifactChanges: 0.071ms
+	CategorizeAssets: 24.477ms
+	ImportOutOfDateAssets: 318.209ms (0.178ms without children)
+		ImportManagerImport: 316.975ms (0.408ms without children)
+		UnloadImportedAssets: 0.228ms
+		ReloadImportedAssets: 0.360ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.516ms
+		ImportSchedulerStart: 0.281ms
+	PostProcessAllAssets: 2.689ms
+		XRBuildSystem.XRAssetImported 0.597ms
+		MonoPostProcessAllAssets: 1.530ms
+			SyncVS.PostprocessSyncProject 1.028ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.076ms
+	PostAssetChangesProfiler: 1.543ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.093ms
+	PersistCurrentRevisions: 0.132ms
+	Untracked: 4.901ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Run_sprint.fbx => Assets/ExternalAnimationTests/Run_sprint_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=Run_sprint
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 2a58aead163e1124c8d954dc18aae2d6 - Path: Assets/ExternalAnimationTests/Soccer Spin_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 28.659197%;
+Imported 'GUID: 2a58aead163e1124c8d954dc18aae2d6' -> (Import Result ID: '3d6abf2a3078f5316b773023974cc77c') in 0.132 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6fbe6c7c2dde760615d3f694e35ab630 DependenciesID=34e1246fc56dc77df12357053c3f6a75 StaticDependenciesID=67e85f311bba9ec5bfb9ce4ef927c05a 
+Asset Pipeline Refresh (id=d840db819a8da534cbfb364e05510eb0): Total: 0.173 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2a58aead163e1124c8d954dc18aae2d6 - Path: Assets/ExternalAnimationTests/Soccer Spin_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 71.459572%;
+Imported 'GUID: 2a58aead163e1124c8d954dc18aae2d6' -> (Import Result ID: 'cc4e9778396ee503d4d7f4a5568f7a94') in 0.262 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=573e651ef64cdd92db47fc4f4f0fbb44 DependenciesID=4ee49bbded54294ca69948b12e944db4 StaticDependenciesID=4400f720666a23a5d18aa4ea41a477c1 
+
+Asset Pipeline Refresh (id=d5b01c0ab07a69d40829f64425d98133): Total: 0.316 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=1 ms, native=311 ms
+		Asset DB Callback time: managed=1 ms, native=1 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=3.598 ms / 2788.0 KB (read=0.081 ms / 12.8 KB, write=3.517 ms / 2775.2 KB)
+		Project Asset Count: scripts=1091, non-scripts=2454
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.184ms
+	Scan: 16.554ms
+	Collect global state as custom dependencies: 0.103ms
+	ProcessAssetsWithTransientArtifactChanges: 0.079ms
+	CategorizeAssets: 25.806ms
+	ImportOutOfDateAssets: 264.457ms (0.153ms without children)
+		ImportManagerImport: 263.379ms (0.320ms without children)
+		UnloadImportedAssets: 0.259ms
+		ReloadImportedAssets: 0.465ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.417ms
+		ImportSchedulerStart: 0.214ms
+	PostProcessAllAssets: 2.252ms
+		XRBuildSystem.XRAssetImported 0.429ms
+		MonoPostProcessAllAssets: 1.537ms
+			SyncVS.PostprocessSyncProject 1.105ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.061ms
+	PostAssetChangesProfiler: 1.509ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.119ms
+	PersistCurrentRevisions: 0.125ms
+	Untracked: 4.933ms
+
+[Generic Audit] Assets/ExternalAnimationTests/Soccer Spin.fbx => Assets/ExternalAnimationTests/Soccer Spin_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: 2e0c7a5facf16be458402406b4bacd4d - Path: Assets/ExternalAnimationTests/Soccer Trip_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 29.315468%;
+Imported 'GUID: 2e0c7a5facf16be458402406b4bacd4d' -> (Import Result ID: '5052f9f6fd6479d926c96c3918fe37fa') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=19122b78e7e4c57bb8f8a30f77a44d2b DependenciesID=092be636fba2a6a66c069d0ec5e2b4e7 StaticDependenciesID=e7c8019bee970ff5b7c67cbdb8155106 
+Asset Pipeline Refresh (id=25f126b8eb7cf4d409804e6b9cc86ba1): Total: 0.164 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 2e0c7a5facf16be458402406b4bacd4d - Path: Assets/ExternalAnimationTests/Soccer Trip_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 67.237045%;
+Imported 'GUID: 2e0c7a5facf16be458402406b4bacd4d' -> (Import Result ID: '48489f2a0999ac266abf3fec9465ff70') in 0.249 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6df31d599414e4e6ed6831d76171bf7 DependenciesID=ed3f45ca34d1b5ad8f0cd1146aa58009 StaticDependenciesID=cbd5de267a24b51327fcf7bca67e3430 
+Asset Pipeline Refresh (id=5a8dc1d513aeca544b0df937ea6aab8c): Total: 0.297 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Soccer Trip.fbx => Assets/ExternalAnimationTests/Soccer Trip_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Importing 'GUID: ddc525ce1f72da34b902c28542d15bdc - Path: Assets/ExternalAnimationTests/Stall Soccerball_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 10.881696%;
+Imported 'GUID: ddc525ce1f72da34b902c28542d15bdc' -> (Import Result ID: 'fa9a0a2c294358d2dbb18906b1f0e812') in 0.129 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce9224652dc9788445fb8669686303b6 DependenciesID=a64ba7a903f50a9377795ec4169bf838 StaticDependenciesID=e4c43cc32c3b67487624f4e3f092156c 
+Asset Pipeline Refresh (id=fc2aded0e0c35934aaf098ee23716848): Total: 0.170 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ddc525ce1f72da34b902c28542d15bdc - Path: Assets/ExternalAnimationTests/Stall Soccerball_Humanoid_Test.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 35.247253%;
+Imported 'GUID: ddc525ce1f72da34b902c28542d15bdc' -> (Import Result ID: '957902f1df2b57d85e18d247c021ced7') in 0.248 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e55877f86299a77385d82a49d4ecd26b DependenciesID=3e34aa88a7e6aa460ab749e7e812e86b StaticDependenciesID=37382cb5b0085f3717a18cbeea35c18b 
+Asset Pipeline Refresh (id=491c8b2e612465f449ef247f2eea03e2): Total: 0.298 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Generic Audit] Assets/ExternalAnimationTests/Stall Soccerball.fbx => Assets/ExternalAnimationTests/Stall Soccerball_Humanoid_Test.fbx avatarValid=True avatarHuman=True clip=mixamo.com
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FutProReceiveHumanoidTest:PrepareAllExternalGeneric () (at Assets/Editor/FutProReceiveHumanoidTest.cs:52)
+
+(Filename: Assets/Editor/FutProReceiveHumanoidTest.cs Line: 52)
+
+Asset Pipeline Refresh (id=9253a9ad7238bcd46870f06edd1fdabd): Total: 0.008 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-rhuan-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-rhuan channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000012C0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000037E8, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000012C0, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000037E8, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3624
+Exiting batchmode successfully now!
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

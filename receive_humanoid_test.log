@@ -1,0 +1,25 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 2104)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 19508)
+VBCSCompiler prewarm took 14.61 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rhuan" at "2026-12-28T09:20:08.708314Z"
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'pt' Physical Memory: 32696 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-28T09:20:08Z
+
+COMMAND LINE ARGUMENTS:
+C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Unity.exe
+-batchmode
+-projectPath
+C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+-executeMethod
+FutProReceiveHumanoidTest.Run
+-quit
+-logFile
+C:\Users\rhuan\Desktop\futebol pro mobile\receive_humanoid_test.log
+Successfully changed project path to: C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_AnimationSandbox
+C:/Users/rhuan/Desktop/futebol pro mobile/FutPro_AnimationSandbox
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 1

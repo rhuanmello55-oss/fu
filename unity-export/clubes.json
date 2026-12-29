@@ -1,0 +1,322 @@
+[
+  {
+    "id": "estrela-do-norte-fc",
+    "clubId": "estrela-do-norte-fc",
+    "leagueId": "liga-horizonte",
+    "ligaId": "liga-horizonte",
+    "liga": "Liga Horizonte",
+    "nome": "Estrela do Norte FC",
+    "sigla": "EN",
+    "cor": "#1d4ed8",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#1d4ed8",
+      "corSecundaria": "#ca8a04",
+      "detalhe": "triangulo"
+    }
+  },
+  {
+    "id": "real-mare-ac",
+    "clubId": "real-mare-ac",
+    "leagueId": "liga-horizonte",
+    "ligaId": "liga-horizonte",
+    "liga": "Liga Horizonte",
+    "nome": "Real Maré AC",
+    "sigla": "RM",
+    "cor": "#0891b2",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#0891b2",
+      "corSecundaria": "#0d9488",
+      "detalhe": "circulo"
+    }
+  },
+  {
+    "id": "atle-tico-vulca-o",
+    "clubId": "atle-tico-vulca-o",
+    "leagueId": "liga-horizonte",
+    "ligaId": "liga-horizonte",
+    "liga": "Liga Horizonte",
+    "nome": "Atlético Vulcão",
+    "sigla": "AV",
+    "cor": "#dc2626",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#dc2626",
+      "corSecundaria": "#65a30d",
+      "detalhe": "faixa"
+    }
+  },
+  {
+    "id": "unia-o-serra-ec",
+    "clubId": "unia-o-serra-ec",
+    "leagueId": "liga-horizonte",
+    "ligaId": "liga-horizonte",
+    "liga": "Liga Horizonte",
+    "nome": "União Serra EC",
+    "sigla": "US",
+    "cor": "#16a34a",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#16a34a",
+      "corSecundaria": "#475569",
+      "detalhe": "losango"
+    }
+  },
+  {
+    "id": "porto-luz-sc",
+    "clubId": "porto-luz-sc",
+    "leagueId": "liga-horizonte",
+    "ligaId": "liga-horizonte",
+    "liga": "Liga Horizonte",
+    "nome": "Porto Luz SC",
+    "sigla": "PLS",
+    "cor": "#f59e0b",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#f59e0b",
+      "corSecundaria": "#2563eb",
+      "detalhe": "raio"
+    }
+  },
+  {
+    "id": "falco-es-do-hero-i-fc",
+    "clubId": "falco-es-do-hero-i-fc",
+    "leagueId": "liga-costeira",
+    "ligaId": "liga-costeira",
+    "liga": "Liga Costeira",
+    "nome": "Falcões do Herói FC",
+    "sigla": "FH",
+    "cor": "#7c3aed",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#7c3aed",
+      "corSecundaria": "#9333ea",
+      "detalhe": "onda"
+    }
+  },
+  {
+    "id": "galos-do-amanhecer",
+    "clubId": "galos-do-amanhecer",
+    "leagueId": "liga-costeira",
+    "ligaId": "liga-costeira",
+    "liga": "Liga Costeira",
+    "nome": "Galos do Amanhecer",
+    "sigla": "GA",
+    "cor": "#ea580c",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#ea580c",
+      "corSecundaria": "#db2777",
+      "detalhe": "triangulo"
+    }
+  },
+  {
+    "id": "tigres-da-plani-cie",
+    "clubId": "tigres-da-plani-cie",
+    "leagueId": "liga-costeira",
+    "ligaId": "liga-costeira",
+    "liga": "Liga Costeira",
+    "nome": "Tigres da Planície",
+    "sigla": "TP",
+    "cor": "#ca8a04",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#ca8a04",
+      "corSecundaria": "#059669",
+      "detalhe": "circulo"
+    }
+  },
+  {
+    "id": "a-guias-do-lago",
+    "clubId": "a-guias-do-lago",
+    "leagueId": "liga-costeira",
+    "ligaId": "liga-costeira",
+    "liga": "Liga Costeira",
+    "nome": "Águias do Lago",
+    "sigla": "ÁL",
+    "cor": "#0d9488",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#0d9488",
+      "corSecundaria": "#b91c1c",
+      "detalhe": "faixa"
+    }
+  },
+  {
+    "id": "lobos-do-deserto",
+    "clubId": "lobos-do-deserto",
+    "leagueId": "liga-costeira",
+    "ligaId": "liga-costeira",
+    "liga": "Liga Costeira",
+    "nome": "Lobos do Deserto",
+    "sigla": "LD",
+    "cor": "#65a30d",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#65a30d",
+      "corSecundaria": "#334155",
+      "detalhe": "losango"
+    }
+  },
+  {
+    "id": "corac-o-es-de-ac-o-ec",
+    "clubId": "corac-o-es-de-ac-o-ec",
+    "leagueId": "liga-vulcao",
+    "ligaId": "liga-vulcao",
+    "liga": "Liga Vulcão",
+    "nome": "Corações de Aço EC",
+    "sigla": "CA",
+    "cor": "#475569",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#475569",
+      "corSecundaria": "#0284c7",
+      "detalhe": "raio"
+    }
+  },
+  {
+    "id": "sereias-do-sul",
+    "clubId": "sereias-do-sul",
+    "leagueId": "liga-vulcao",
+    "ligaId": "liga-vulcao",
+    "liga": "Liga Vulcão",
+    "nome": "Sereias do Sul",
+    "sigla": "SS",
+    "cor": "#2563eb",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#2563eb",
+      "corSecundaria": "#c026d3",
+      "detalhe": "onda"
+    }
+  },
+  {
+    "id": "trovo-es-do-vale",
+    "clubId": "trovo-es-do-vale",
+    "leagueId": "liga-vulcao",
+    "ligaId": "liga-vulcao",
+    "liga": "Liga Vulcão",
+    "nome": "Trovões do Vale",
+    "sigla": "TV",
+    "cor": "#9333ea",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#9333ea",
+      "corSecundaria": "#a16207",
+      "detalhe": "triangulo"
+    }
+  },
+  {
+    "id": "corujas-da-noite",
+    "clubId": "corujas-da-noite",
+    "leagueId": "liga-vulcao",
+    "ligaId": "liga-vulcao",
+    "liga": "Liga Vulcão",
+    "nome": "Corujas da Noite",
+    "sigla": "CN",
+    "cor": "#db2777",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#db2777",
+      "corSecundaria": "#1d4ed8",
+      "detalhe": "circulo"
+    }
+  },
+  {
+    "id": "bu-falos-do-rio",
+    "clubId": "bu-falos-do-rio",
+    "leagueId": "liga-vulcao",
+    "ligaId": "liga-vulcao",
+    "liga": "Liga Vulcão",
+    "nome": "Búfalos do Rio",
+    "sigla": "BR",
+    "cor": "#059669",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#059669",
+      "corSecundaria": "#0891b2",
+      "detalhe": "faixa"
+    }
+  },
+  {
+    "id": "fe-nix-de-ember",
+    "clubId": "fe-nix-de-ember",
+    "leagueId": "liga-estelar",
+    "ligaId": "liga-estelar",
+    "liga": "Liga Estelar",
+    "nome": "Fênix de Ember",
+    "sigla": "FE",
+    "cor": "#b91c1c",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#b91c1c",
+      "corSecundaria": "#dc2626",
+      "detalhe": "losango"
+    }
+  },
+  {
+    "id": "gigantes-da-serra",
+    "clubId": "gigantes-da-serra",
+    "leagueId": "liga-estelar",
+    "ligaId": "liga-estelar",
+    "liga": "Liga Estelar",
+    "nome": "Gigantes da Serra",
+    "sigla": "GS",
+    "cor": "#334155",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#334155",
+      "corSecundaria": "#16a34a",
+      "detalhe": "raio"
+    }
+  },
+  {
+    "id": "estrelas-cadentes-ac",
+    "clubId": "estrelas-cadentes-ac",
+    "leagueId": "liga-estelar",
+    "ligaId": "liga-estelar",
+    "liga": "Liga Estelar",
+    "nome": "Estrelas Cadentes AC",
+    "sigla": "EC",
+    "cor": "#0284c7",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#0284c7",
+      "corSecundaria": "#f59e0b",
+      "detalhe": "onda"
+    }
+  },
+  {
+    "id": "leo-es-do-bairro",
+    "clubId": "leo-es-do-bairro",
+    "leagueId": "liga-estelar",
+    "ligaId": "liga-estelar",
+    "liga": "Liga Estelar",
+    "nome": "Leões do Bairro",
+    "sigla": "LB",
+    "cor": "#c026d3",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#c026d3",
+      "corSecundaria": "#7c3aed",
+      "detalhe": "triangulo"
+    }
+  },
+  {
+    "id": "navios-do-horizonte",
+    "clubId": "navios-do-horizonte",
+    "leagueId": "liga-estelar",
+    "ligaId": "liga-estelar",
+    "liga": "Liga Estelar",
+    "nome": "Navios do Horizonte",
+    "sigla": "NH",
+    "cor": "#a16207",
+    "escudo": {
+      "formato": "geometrico",
+      "corPrincipal": "#a16207",
+      "corSecundaria": "#ea580c",
+      "detalhe": "circulo"
+    }
+  }
+]

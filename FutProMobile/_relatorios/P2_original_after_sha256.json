@@ -1,0 +1,282 @@
+[
+  {
+    "path": "Assets\\FutProGameplay.meta",
+    "sha256": "BAFE03CF170CD49F8FFB7817C3B1E888A37C7F9D93B7B77FBF0E7D133416DB00"
+  },
+  {
+    "path": "Assets\\FutProVisualLab.meta",
+    "sha256": "B57EBE43144E22DB310183CBC78189766080F6869BA33113623E40D8F4A1C4F3"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Editor.meta",
+    "sha256": "A9260923BB20574CA9CD6872357FB583704284012721E6BB2079A1647907C6A7"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime.meta",
+    "sha256": "928B1D498741BFE98D58B9DC6FECAFD828DB5A1DD547946D75806ADCFC76DF6F"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Scenes.meta",
+    "sha256": "4A2A435D3D16BBBAC1756E473A10A7257556BB3FC4C92095915CB8FA77D1743E"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Editor\\FutProGameplaySandboxBuilder.cs",
+    "sha256": "BE63EAA98CA1E68E6320F7AB7F70E856AC21D818869D94418146E396F93FE12E"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Editor\\FutProGameplaySandboxBuilder.cs.meta",
+    "sha256": "1896EE35E7378239434FC2205F9B257A2CF2AFDA47CD36E7E62A5332FD3771BA"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\BallPhysicsController.cs",
+    "sha256": "4A2EC4D93513A62D74F6F83D18E82D7639B74434D0F8C239B3C47A512F8F7BC2"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\BallPhysicsController.cs.meta",
+    "sha256": "10BA647A61FCF6D7A31EF03DFC79A557A9093650C57C77CFA881D78203ADF1FA"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\BallPossessionController.cs",
+    "sha256": "AFC81695108B5AA25281FEE6E1CB06B30FE2FA069A43BFD5A5447CA12BC4A765"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\BallPossessionController.cs.meta",
+    "sha256": "7D396CAF6E65F7C4E75684D659176F6DF686190F15B82F15C885913BA4BC023E"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayFollowCamera.cs",
+    "sha256": "3B1918C539B973C853E229A9858097B56BB1A5221426704A592A912596C94568"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayFollowCamera.cs.meta",
+    "sha256": "3D130FE055BDEFCD118F8A4317604737506E5DC1E2F998DD29F940BD93FB132B"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplaySandboxUi.cs",
+    "sha256": "6849DD555A7AC7C614DC42EFC3EA13CC21883FD8832856CAF298144A82339D3C"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplaySandboxUi.cs.meta",
+    "sha256": "BE28E9F9BB306243461604FEB49E39462D549F497093CECA4689CF51EE01642E"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayTestHud.cs",
+    "sha256": "64B2CB2CC074FB6D6A4D64D57F423FEE26189DE11EC4D44F51B2E274B353FA3A"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayTestHud.cs.meta",
+    "sha256": "7BD55DB3A315834758521D23BAB457842D5C675A1668559EA879D65FF8E2BA28"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayVirtualControls.cs",
+    "sha256": "D5C9B8BA076B37B0289A1D1C3D21C68B5405360A3EDB1729D41C38E967F79EA1"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\GameplayVirtualControls.cs.meta",
+    "sha256": "87E692B2B3FE7C8E3E9446B344A851ADFA2759C41BC89404489F4750C6F189DE"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerAttributes.cs",
+    "sha256": "B2F3B41D6EE61A134496C711471AB3643684A6848D420E17793026B59F47F33E"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerAttributes.cs.meta",
+    "sha256": "62CB98500A5A382A2644F7E834C2D356CF9CDC0E027ED170BEB16B369A0B3398"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerInputProvider.cs",
+    "sha256": "462C3E6439EAF81AE8C6CD5360FC875D450D2E2F8A59A158539BDFBE0FFC5CC7"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerInputProvider.cs.meta",
+    "sha256": "6CED91F76D0331A4B5EC295083DCDEFFC2C14FC4E2BC09007056ABB7CFFB516A"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerMovementController.cs",
+    "sha256": "C21D2192DB2721CB5E0D1088207E5EF68CD4647A51574AE4F091615274AB50FC"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\PlayerMovementController.cs.meta",
+    "sha256": "3FC5CC4CB6FB7B15A760B5219AB4003828C1A156F496D3CDD1279CD589DA9596"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\VerticeAssistRuntime.cs",
+    "sha256": "E97B4D89DED24B247DA4027C2A9A5AC14747AB0684BAAD01559ACFC6A526C2F7"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Runtime\\VerticeAssistRuntime.cs.meta",
+    "sha256": "11CAF193FE7F7D2339635CCA1D27C807C86802291A7CE44316E0C8A2DEFCE504"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Scenes\\FutPro_GameplayFoundation.unity",
+    "sha256": "B41C3033A9D373B908BA50C2568FA93026EE0D2DE0E8ED5CE448C605444E3ADA"
+  },
+  {
+    "path": "Assets\\FutProGameplay\\Scenes\\FutPro_GameplayFoundation.unity.meta",
+    "sha256": "169587B602F5E22E93A2F1BAE698D0C7BDCAB73477FB32F5CBB2F3963421DF84"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Editor.meta",
+    "sha256": "C7882FAD282E6BE1E13799564C82C42229C02E7C16202197C5A21CB465E90CE5"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Runtime.meta",
+    "sha256": "9120FC8DFB824D9DCC694AE2AA4B832A6BDCC7C13F2D80331A2E39DB1BFE84E9"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source.meta",
+    "sha256": "36B392AC0D14954C07350A383AC18F7A4E74363A0A471A1AE84D82A510D14DE0"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Editor\\FutProPlayerVisualLabBuilder.cs",
+    "sha256": "276544D9E8228C74ECA68EE7B689A670A281D52D5C122EB85E967C016197A5B7"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Editor\\FutProPlayerVisualLabBuilder.cs.meta",
+    "sha256": "F0126140439C522757D3B9DE7FBAA64958304A2C816223FEF40029A89374A590"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Runtime\\FutProPlayerVisualLabRuntime.cs",
+    "sha256": "D9DE434C96DF5C73B72BA26F9C32734624D28C03CFBF2EBB89B6F3E1BBB9BB63"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Runtime\\FutProPlayerVisualLabRuntime.cs.meta",
+    "sha256": "CC39489361715EAAFD76CD8E4742B10008D6EA3A40068D7067E85E8378FC7421"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Player.controller",
+    "sha256": "06B20839145EC54C34B89DD93FFEF23389A4CD3BE062EB1773F09A13FF531EED"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Player.controller.meta",
+    "sha256": "F18517974D47095400CA9359AFBEC18B2C042D9DB85BF5DC50BDBCA71DDCD6A9"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Player.prefab",
+    "sha256": "2107C2117749147D3C56B808CA127798CD853487563ECE44B1AD154DB0A8297B"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Player.prefab.meta",
+    "sha256": "9124108FFB393A88D5828E73309538F8244AC4097E62A5568A4DB31F4F870FB7"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Soccer Idle.fbx",
+    "sha256": "D1093BC194C8A956CA199E0710997E2DCE7E1BA7E4782AE53B9CD54339521855"
+  },
+  {
+    "path": "Assets\\FutProVisualLab\\Source\\Soccer Idle.fbx.meta",
+    "sha256": "DC9943A9C72CE2D902A9DF2AC8D69CE116E013AA222AC49941DB1F80DC67CB88"
+  },
+  {
+    "path": "Packages\\manifest.json",
+    "sha256": "BA59827149057AED165A20A62BE51F4A118B0774A0D4A5E9B6DDA490F1C1E0E1"
+  },
+  {
+    "path": "Packages\\packages-lock.json",
+    "sha256": "2C2925F4EC3C171D19FFF8FF4E9B331DCC891CFED2623A510C0594A9881FAAE6"
+  },
+  {
+    "path": "ProjectSettings\\AudioManager.asset",
+    "sha256": "9543C41DBFC7D3951217C4DD9481ED026EB8E529B85ECF4463969A0FEA747729"
+  },
+  {
+    "path": "ProjectSettings\\ClusterInputManager.asset",
+    "sha256": "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623"
+  },
+  {
+    "path": "ProjectSettings\\DynamicsManager.asset",
+    "sha256": "785919EC02924B9125BD572087D9E3CEB1844B1CCEB3FF6144C1C1F56CD79047"
+  },
+  {
+    "path": "ProjectSettings\\EditorBuildSettings.asset",
+    "sha256": "1942C088DDFEEEF348FDF12390E2A2D6DA51056E197458D67969D44E7B2CBBD3"
+  },
+  {
+    "path": "ProjectSettings\\EditorSettings.asset",
+    "sha256": "FD9CB4111F54D48664E974593C30712072444F1C90109101CA7ABD25203F4B36"
+  },
+  {
+    "path": "ProjectSettings\\GraphicsSettings.asset",
+    "sha256": "DABEDF9D199CA8FB1C8BE2FB20E1BE187B2326022D475E8AC4EF56DFB4947435"
+  },
+  {
+    "path": "ProjectSettings\\InputManager.asset",
+    "sha256": "D0F454DDB880912ABCAE92E3E12957A7446786BA89E24937E019FF3BBC0D4300"
+  },
+  {
+    "path": "ProjectSettings\\MemorySettings.asset",
+    "sha256": "C91FC544AD801AD806B777CD5276175B8BC7D169C5806631EA205F75AE2F3193"
+  },
+  {
+    "path": "ProjectSettings\\MultiplayerManager.asset",
+    "sha256": "ABA89FD1A1DDAD182727AD82727E536D27372E90328A8196DA2A4560398983DD"
+  },
+  {
+    "path": "ProjectSettings\\NavMeshAreas.asset",
+    "sha256": "7EBBF8F53B8033104E1878B95CA07A28D0954092D81C220F14196A42F651E658"
+  },
+  {
+    "path": "ProjectSettings\\PackageManager.policy",
+    "sha256": "A1AA8217972514684A1A62A18D2F72B439D19FD3D461BBBEC8EC6CBFAF525BFB"
+  },
+  {
+    "path": "ProjectSettings\\PackageManagerSettings.asset",
+    "sha256": "7B7B9F303633715B18C8DA2539873CCDE551880A9559F59D2EBD7E5A77829A32"
+  },
+  {
+    "path": "ProjectSettings\\Physics2DSettings.asset",
+    "sha256": "7280037AC908E26D4519825446C92C80A8520308016B171522760B535AADCBC0"
+  },
+  {
+    "path": "ProjectSettings\\PhysicsCoreProjectSettings2D.asset",
+    "sha256": "BEDC5339A832C60DC3F11B84ABC4F4384DBFA20B0CD9AD6C444B907E751FC35E"
+  },
+  {
+    "path": "ProjectSettings\\PresetManager.asset",
+    "sha256": "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C"
+  },
+  {
+    "path": "ProjectSettings\\ProjectAuditorSettings.asset",
+    "sha256": "CD1E86592DC2960DD75591FA2ED726033EEEE50BF4F7C8C40B093EF17F2CB02B"
+  },
+  {
+    "path": "ProjectSettings\\ProjectSettings.asset",
+    "sha256": "8484E50E7DB83D1F8CA33A0907D24ADDC63A27081F0F5745791163E57A6A95F3"
+  },
+  {
+    "path": "ProjectSettings\\ProjectVersion.txt",
+    "sha256": "AE20BA5ACB5F301326DBC63334F1CE9A837A1DA36C4ED2F2D85079646468A166"
+  },
+  {
+    "path": "ProjectSettings\\QualitySettings.asset",
+    "sha256": "7B50EF28444DBFBE59C53B9A20DDA646A92A0F1A3239170B29176EFDF9609CBC"
+  },
+  {
+    "path": "ProjectSettings\\SceneTemplateSettings.json",
+    "sha256": "BB9098B3BFCDE78D93E264B96F7B77B5430E64E8C57A7AAD7F5A5D9C3945E16A"
+  },
+  {
+    "path": "ProjectSettings\\TagManager.asset",
+    "sha256": "996628FDC904025B83606BBFBDA4FE08C0BBE916475146110E77CDC2F22C2013"
+  },
+  {
+    "path": "ProjectSettings\\TimeManager.asset",
+    "sha256": "3396F52FDC16D445024E01D7A2D99DB6F0A37569D1D73C0302E9FFB857D90287"
+  },
+  {
+    "path": "ProjectSettings\\UIToolkitProjectSettings.asset",
+    "sha256": "2A3DFC8D3D533F2BB391D360BEDFB829209E28E180E9A64675713421AD8B88C2"
+  },
+  {
+    "path": "ProjectSettings\\UnityConnectSettings.asset",
+    "sha256": "428C3037CF3BFEAD2E21175D2C4CC6E260B51C9DA25DC06516C40B75744939B4"
+  },
+  {
+    "path": "ProjectSettings\\VersionControlSettings.asset",
+    "sha256": "E199CDFA6A8F2BF33CFD47E549198F13E3EB2A5099E908FDB4E0F14D939CCC6B"
+  },
+  {
+    "path": "ProjectSettings\\VFXManager.asset",
+    "sha256": "D2937FE93FF49C2CE60F888056B70EBC0A1DF7DD5E22DAB3FA41678C2A3F3858"
+  }
+]

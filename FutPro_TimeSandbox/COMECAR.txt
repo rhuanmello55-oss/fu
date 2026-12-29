@@ -1,0 +1,7 @@
+1. Feche o Unity.
+2. Crie a pasta C:\Users\rhuan\Desktop\futebol pro mobile\FutPro_TimeSandbox
+3. Copie para ela Assets, Packages e ProjectSettings do projeto principal (unity\FutProMobile).
+4. Extraia este ZIP dentro dela (a pasta .codex fica ao lado de Assets). Se o Windows esconder a pasta, ative "Itens ocultos".
+5. Abra essa pasta no Codex, marque o projeto como confiável se ele perguntar, e cole:
+
+Leia EQUIPE_FUTPRO.md. Você é o diretor. Crie o subagente auditor para mapear o projeto e espere o resultado. Grave docs/MAPA.md, proponha o plano da etapa 2 e pare para eu aprovar.

@@ -1,0 +1,7 @@
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule" preserve="all"/>
+  <assembly fullname="UnityEngine.CoreModule">
+    <type fullname="UnityEngine.Sprite" preserve="all"/>
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all"/>
+  </assembly>
+</linker>

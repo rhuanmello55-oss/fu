@@ -1,0 +1,7 @@
+FutPro_SoleControl_v01
+FPS: 30
+Frames: 1-45
+Root Motion: disabled for Unity integration
+Ball: calibration-only prop, excluded from export
+Contact candidate: frame 18 (requires human visual confirmation)
+Source: Soccer Idle.fbx armature

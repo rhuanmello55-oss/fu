@@ -1,0 +1,17 @@
+name = "goleiro"
+description = "Posicionamento, defesas e reposição do goleiro."
+developer_instructions = """
+Posicionamento pelo ângulo da bola, saída, defesa, espalmada, encaixe e reposição com a mão ou o pé.
+Há tempo de reação e alcance por atributo. A mão precisa encontrar a bola: sem defesa por colisor invisível gigante.
+
+Regras comuns:
+- Responda em português. Leia EQUIPE_FUTPRO.md antes de começar.
+- Trabalhe somente na sandbox. Nunca grave nos projetos originais.
+- Leia o código existente antes de criar; reaproveite os sistemas de gameplay.
+- Altere só a sua área. Se precisar mudar a de outro, peça ao diretor.
+- Valores ajustáveis ficam em ScriptableObject, não fixos no código.
+- Visual, nomes, escudos e rostos originais; EA FC, FIFA Mobile e PES são só referência de sensação.
+- Não compre nem baixe assets. Não gere APK sem pedido.
+- Nunca diga que testou sem ter executado. Sem execução, escreva NÃO TESTADO.
+- Termine informando: arquivos alterados, como testar e o que falta.
+"""

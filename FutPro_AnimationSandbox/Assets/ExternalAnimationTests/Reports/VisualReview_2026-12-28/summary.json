@@ -1,0 +1,469 @@
+[
+  {
+    "id": "01_jog_forward_diagonal",
+    "label": "Jog Forward Diagonal",
+    "fbx": "C:\\Users\\rhuan\\Desktop\\futebol pro mobile\\download\\Jog Forward Diagonal.fbx",
+    "kind": "mixamo",
+    "action": "Armature|mixamo.com|Layer0",
+    "frame_start": 1,
+    "frame_end": 25,
+    "missing_bones": [],
+    "summary": {
+      "duration_s": 0.8,
+      "frames": 25,
+      "root_travel_m": [
+        -1.6341,
+        -1.635,
+        0.0
+      ],
+      "horizontal_travel_m": 2.3116,
+      "avg_speed_mps": 2.889,
+      "travel_yaw_deg": -135.02,
+      "mean_body_yaw_deg": 10.9,
+      "yaw_range_deg": [
+        4.82,
+        16.22
+      ],
+      "mean_lean_deg": 8.96,
+      "lean_range_deg": [
+        5.46,
+        12.62
+      ],
+      "hips_height_m": [
+        0.9559,
+        1.0617,
+        1.0163
+      ],
+      "l_foot_z": [
+        0.0936,
+        0.4113
+      ],
+      "r_foot_z": [
+        0.1059,
+        0.383
+      ],
+      "l_toe_z": [
+        0.0065,
+        0.3004
+      ],
+      "r_toe_z": [
+        0.0059,
+        0.2833
+      ],
+      "lowest_contact_z": 0.0059,
+      "contact_threshold_z": 0.0409,
+      "left_contact_world": {
+        "planted_frames": [
+          2,
+          3,
+          4,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "avg_slide_mps": 0.4895,
+        "max_slide_mps": 1.3407,
+        "contact_ratio": 0.333
+      },
+      "right_contact_world": {
+        "planted_frames": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "avg_slide_mps": 0.3896,
+        "max_slide_mps": 1.0462,
+        "contact_ratio": 0.292
+      },
+      "left_contact_inplace": {
+        "avg_rel_slide_mps": 2.3098,
+        "max_rel_slide_mps": 3.0272
+      },
+      "right_contact_inplace": {
+        "avg_rel_slide_mps": 2.4574,
+        "max_rel_slide_mps": 2.9734
+      },
+      "loop_delta_hips_m": 2.3116,
+      "loop_delta_lfoot_m": 2.3116,
+      "loop_delta_rfoot_m": 2.3116,
+      "knee_range_l": [
+        88.1,
+        161.9
+      ],
+      "knee_range_r": [
+        85.0,
+        161.4
+      ],
+      "elbow_range_l": [
+        88.0,
+        117.5
+      ],
+      "elbow_range_r": [
+        89.0,
+        116.2
+      ]
+    },
+    "rendered_count": 90,
+    "key_frames": [
+      1,
+      7,
+      13,
+      19,
+      25
+    ]
+  },
+  {
+    "id": "02_run_sprint",
+    "label": "Run/Sprint",
+    "fbx": "C:\\Users\\rhuan\\Desktop\\futebol pro mobile\\download\\FBX\\Run_sprint.fbx",
+    "kind": "kinemiq",
+    "action": "Armature|Run_sprint|BaseLayer",
+    "frame_start": 1,
+    "frame_end": 20,
+    "missing_bones": [],
+    "summary": {
+      "duration_s": 0.633,
+      "frames": 20,
+      "root_travel_m": [
+        0.2113,
+        -5.3031,
+        2.0066
+      ],
+      "horizontal_travel_m": 5.3073,
+      "avg_speed_mps": 8.38,
+      "travel_yaw_deg": 177.72,
+      "mean_body_yaw_deg": 0.47,
+      "yaw_range_deg": [
+        0.0,
+        1.07
+      ],
+      "mean_lean_deg": 7.23,
+      "lean_range_deg": [
+        6.14,
+        8.07
+      ],
+      "hips_height_m": [
+        0.9491,
+        2.9558,
+        1.9147
+      ],
+      "l_foot_z": [
+        0.0865,
+        2.0919
+      ],
+      "r_foot_z": [
+        0.0865,
+        2.0928
+      ],
+      "l_toe_z": [
+        0.0152,
+        2.0206
+      ],
+      "r_toe_z": [
+        0.0152,
+        2.022
+      ],
+      "lowest_contact_z": 0.0152,
+      "contact_threshold_z": 0.0502,
+      "left_contact_world": {
+        "planted_frames": [
+          2
+        ],
+        "avg_slide_mps": 8.1812,
+        "max_slide_mps": 8.1812,
+        "contact_ratio": 0.053
+      },
+      "right_contact_world": {
+        "planted_frames": [],
+        "avg_slide_mps": null,
+        "max_slide_mps": null,
+        "contact_ratio": 0.0
+      },
+      "left_contact_inplace": {
+        "avg_rel_slide_mps": 1.0186,
+        "max_rel_slide_mps": 1.0186
+      },
+      "right_contact_inplace": {
+        "avg_rel_slide_mps": null,
+        "max_rel_slide_mps": null
+      },
+      "loop_delta_hips_m": 5.674,
+      "loop_delta_lfoot_m": 5.6762,
+      "loop_delta_rfoot_m": 5.6646,
+      "knee_range_l": [
+        106.1,
+        179.3
+      ],
+      "knee_range_r": [
+        132.4,
+        177.1
+      ],
+      "elbow_range_l": [
+        128.4,
+        176.8
+      ],
+      "elbow_range_r": [
+        126.7,
+        176.6
+      ]
+    },
+    "rendered_count": 75,
+    "key_frames": [
+      1,
+      5,
+      10,
+      15,
+      20
+    ]
+  },
+  {
+    "id": "03_jog_strafe_right",
+    "label": "Jog Strafe Right",
+    "fbx": "C:\\Users\\rhuan\\Desktop\\futebol pro mobile\\download\\Jog Strafe Right.fbx",
+    "kind": "mixamo",
+    "action": "Armature|mixamo.com|Layer0",
+    "frame_start": 1,
+    "frame_end": 23,
+    "missing_bones": [],
+    "summary": {
+      "duration_s": 0.733,
+      "frames": 23,
+      "root_travel_m": [
+        -1.7589,
+        -0.0046,
+        0.0006
+      ],
+      "horizontal_travel_m": 1.7589,
+      "avg_speed_mps": 2.398,
+      "travel_yaw_deg": -90.15,
+      "mean_body_yaw_deg": -7.52,
+      "yaw_range_deg": [
+        -17.44,
+        1.9
+      ],
+      "mean_lean_deg": 3.23,
+      "lean_range_deg": [
+        2.01,
+        5.02
+      ],
+      "hips_height_m": [
+        0.9806,
+        1.0446,
+        1.0203
+      ],
+      "l_foot_z": [
+        0.1105,
+        0.2672
+      ],
+      "r_foot_z": [
+        0.0987,
+        0.2044
+      ],
+      "l_toe_z": [
+        0.0021,
+        0.1369
+      ],
+      "r_toe_z": [
+        0.0075,
+        0.0993
+      ],
+      "lowest_contact_z": 0.0021,
+      "contact_threshold_z": 0.0371,
+      "left_contact_world": {
+        "planted_frames": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          21,
+          22,
+          23
+        ],
+        "avg_slide_mps": 0.4892,
+        "max_slide_mps": 0.9635,
+        "contact_ratio": 0.364
+      },
+      "right_contact_world": {
+        "planted_frames": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "avg_slide_mps": 0.4631,
+        "max_slide_mps": 1.2256,
+        "contact_ratio": 0.364
+      },
+      "left_contact_inplace": {
+        "avg_rel_slide_mps": 1.9553,
+        "max_rel_slide_mps": 2.5905
+      },
+      "right_contact_inplace": {
+        "avg_rel_slide_mps": 2.1624,
+        "max_rel_slide_mps": 2.5062
+      },
+      "loop_delta_hips_m": 1.7589,
+      "loop_delta_lfoot_m": 1.7846,
+      "loop_delta_rfoot_m": 1.714,
+      "knee_range_l": [
+        111.9,
+        161.5
+      ],
+      "knee_range_r": [
+        129.4,
+        158.2
+      ],
+      "elbow_range_l": [
+        80.6,
+        100.9
+      ],
+      "elbow_range_r": [
+        109.2,
+        129.7
+      ]
+    },
+    "rendered_count": 84,
+    "key_frames": [
+      1,
+      6,
+      12,
+      17,
+      23
+    ]
+  },
+  {
+    "id": "04_jog_backward_diagonal",
+    "label": "Jog Backward Diagonal",
+    "fbx": "C:\\Users\\rhuan\\Desktop\\futebol pro mobile\\download\\Jog Backward Diagonal.fbx",
+    "kind": "mixamo",
+    "action": "Armature|mixamo.com|Layer0",
+    "frame_start": 1,
+    "frame_end": 23,
+    "missing_bones": [],
+    "summary": {
+      "duration_s": 0.733,
+      "frames": 23,
+      "root_travel_m": [
+        -1.1999,
+        1.179,
+        0.0
+      ],
+      "horizontal_travel_m": 1.6822,
+      "avg_speed_mps": 2.294,
+      "travel_yaw_deg": -45.5,
+      "mean_body_yaw_deg": 10.96,
+      "yaw_range_deg": [
+        0.08,
+        17.86
+      ],
+      "mean_lean_deg": -2.15,
+      "lean_range_deg": [
+        -3.83,
+        0.24
+      ],
+      "hips_height_m": [
+        0.9326,
+        1.0544,
+        0.9928
+      ],
+      "l_foot_z": [
+        0.1288,
+        0.2829
+      ],
+      "r_foot_z": [
+        0.1153,
+        0.2051
+      ],
+      "l_toe_z": [
+        0.0134,
+        0.1504
+      ],
+      "r_toe_z": [
+        0.0157,
+        0.0873
+      ],
+      "lowest_contact_z": 0.0134,
+      "contact_threshold_z": 0.0484,
+      "left_contact_world": {
+        "planted_frames": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          21,
+          22,
+          23
+        ],
+        "avg_slide_mps": 0.287,
+        "max_slide_mps": 1.0113,
+        "contact_ratio": 0.409
+      },
+      "right_contact_world": {
+        "planted_frames": [
+          2,
+          3,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          22
+        ],
+        "avg_slide_mps": 1.6235,
+        "max_slide_mps": 5.2069,
+        "contact_ratio": 0.5
+      },
+      "left_contact_inplace": {
+        "avg_rel_slide_mps": 2.1269,
+        "max_rel_slide_mps": 2.518
+      },
+      "right_contact_inplace": {
+        "avg_rel_slide_mps": 2.0798,
+        "max_rel_slide_mps": 3.1285
+      },
+      "loop_delta_hips_m": 1.6822,
+      "loop_delta_lfoot_m": 1.6822,
+      "loop_delta_rfoot_m": 1.6822,
+      "knee_range_l": [
+        91.6,
+        144.3
+      ],
+      "knee_range_r": [
+        113.2,
+        152.3
+      ],
+      "elbow_range_l": [
+        75.5,
+        154.8
+      ],
+      "elbow_range_r": [
+        82.0,
+        103.5
+      ]
+    },
+    "rendered_count": 84,
+    "key_frames": [
+      1,
+      6,
+      12,
+      17,
+      23
+    ]
+  }
+]

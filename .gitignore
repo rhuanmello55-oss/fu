@@ -1,0 +1,21 @@
+# Unity generated folders
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Ll]ogs/
+**/[Oo]bj/
+**/[Bb]uilds/
+**/[Bb]uild/
+**/.gradle/
+**/.gradle-home/
+**/[Bb]uildSystemData/
+**/[Uu]ser[Ss]ettings/
+
+# IDE and OS files
+**/.vs/
+**/.idea/
+**/*.csproj
+**/*.sln
+**/*.user
+**/*.userprefs
+**/.DS_Store
+Thumbs.db

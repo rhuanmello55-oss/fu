@@ -1,0 +1,27 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Animations;
+using UnityEngine.Playables;
+using UnityEngine.UI;
+
+namespace FutPro.AnimationChapter1
+{
+    public sealed class Chapter1AnimationLabRuntime : MonoBehaviour
+    {
+        [System.Serializable] public class ClipEntry { public string category; public string sourceFbx; public AnimationClip clip; }
+        [SerializeField] GameObject playerPrefab, goalkeeperPrefab;
+        [SerializeField] List<ClipEntry> clips = new List<ClipEntry>();
+        readonly List<PlayableGraph> graphs = new List<PlayableGraph>();
+        readonly List<Animator> animators = new List<Animator>();
+        Text selectedLabel; GameObject player, keeper;
+
+        void Start() { player = Spawn(playerPrefab, new Vector3(-2.4f, 0, 0), "PLAYER"); keeper = Spawn(goalkeeperPrefab, new Vector3(2.4f, 0, 0), "GOALKEEPER"); BuildUi(); if (clips.Count > 0) Play(0, 0); }
+        GameObject Spawn(GameObject prefab, Vector3 position, string label) { if (!prefab) return null; var go = Instantiate(prefab, position, Quaternion.identity); go.name = "Lab_" + label; var a = go.GetComponentInChildren<Animator>(true); if (a) { a.runtimeAnimatorController = null; a.applyRootMotion = false; a.cullingMode = AnimatorCullingMode.AlwaysAnimate; animators.Add(a); } var t = new GameObject(label + " Label").AddComponent<TextMesh>(); t.text = label; t.characterSize = .05f; t.anchor = TextAnchor.MiddleCenter; t.transform.SetParent(go.transform, false); t.transform.localPosition = Vector3.up * 2.4f; return go; }
+        void BuildUi() { var canvas = new GameObject("Chapter1 Lab Controls").AddComponent<Canvas>(); canvas.renderMode = RenderMode.ScreenSpaceOverlay; var scaler = canvas.gameObject.AddComponent<CanvasScaler>(); scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize; scaler.referenceResolution = new Vector2(1280, 720); canvas.gameObject.AddComponent<GraphicRaycaster>(); var panel = new GameObject("Controls").AddComponent<VerticalLayoutGroup>(); panel.transform.SetParent(canvas.transform, false); var rect = panel.GetComponent<RectTransform>(); rect.anchorMin = new Vector2(0, 1); rect.anchorMax = new Vector2(0, 1); rect.pivot = new Vector2(0, 1); rect.anchoredPosition = new Vector2(18, -18); rect.sizeDelta = new Vector2(330, 650); selectedLabel = MakeText(panel.transform, "Selecione um clip"); for (int i = 0; i < clips.Count; i++) { int index = i; var b = MakeButton(panel.transform, clips[i].category + " | " + clips[i].clip.name); b.onClick.AddListener(() => Play(index, clips[index].category == "GOLEIRO" ? 1 : 0)); } MakeButton(panel.transform, "PAUSAR / RETOMAR").onClick.AddListener(TogglePause); MakeButton(panel.transform, "REINICIAR").onClick.AddListener(() => { for (int i = 0; i < graphs.Count; i++) if (graphs[i].IsValid()) graphs[i].GetRootPlayable(0).SetTime(0); }); }
+        Text MakeText(Transform parent, string value) { var go = new GameObject("Status"); go.transform.SetParent(parent, false); var text = go.AddComponent<Text>(); text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); text.color = Color.white; text.text = value; text.fontSize = 18; text.raycastTarget = false; return text; }
+        Button MakeButton(Transform parent, string value) { var go = new GameObject(value); go.transform.SetParent(parent, false); var image = go.AddComponent<Image>(); image.color = new Color(.08f, .12f, .18f, .92f); var button = go.AddComponent<Button>(); var text = MakeText(go.transform, value); text.alignment = TextAnchor.MiddleCenter; var r = go.GetComponent<RectTransform>(); r.sizeDelta = new Vector2(320, 32); return button; }
+        void Play(int index, int actor) { if (index < 0 || index >= clips.Count || !clips[index].clip || actor >= animators.Count) return; if (graphs.Count <= actor) while (graphs.Count <= actor) graphs.Add(default); if (graphs[actor].IsValid()) graphs[actor].Destroy(); var graph = PlayableGraph.Create("Chapter1 Lab " + actor); var output = AnimationPlayableOutput.Create(graph, "Clip", animators[actor]); var playable = AnimationClipPlayable.Create(graph, clips[index].clip); playable.SetApplyFootIK(false); output.SetSourcePlayable(playable); graph.Play(); graphs[actor] = graph; selectedLabel.text = clips[index].category + " | " + clips[index].clip.name + "\nFBX: " + clips[index].sourceFbx + "\nAnimator: " + animators[actor].gameObject.name; }
+        void TogglePause() { for (int i = 0; i < graphs.Count; i++) if (graphs[i].IsValid()) { var root = graphs[i].GetRootPlayable(0); root.SetSpeed(root.GetSpeed() == 0 ? 1 : 0); } }
+        void OnDestroy() { foreach (var graph in graphs) if (graph.IsValid()) graph.Destroy(); }
+    }
+}

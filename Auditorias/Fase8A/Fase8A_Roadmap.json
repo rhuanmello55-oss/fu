@@ -1,0 +1,58 @@
+{
+  "project": "FutProMobile",
+  "scope": "read_only_main_project",
+  "mainProject": "C:/Users/rhuan/Desktop/futebol pro mobile/unity/FutProMobile",
+  "sandboxTouched": false,
+  "auditedFiles": [
+    "Assets/Scripts/FutPro.BallContact.cs",
+    "Assets/Scripts/FutPro.Match.cs",
+    "Assets/Scripts/FutPro.Actor.cs",
+    "Assets/Scripts/FutPro.App.cs"
+  ],
+  "statusLegend": {
+    "implemented": "presente no código, não validado em runtime nesta auditoria",
+    "partial": "há base funcional, mas faltam regras, sincronização ou validação",
+    "missing": "não localizado como sistema completo",
+    "unverified": "não confirmado por execução visual ou aparelho"
+  },
+  "findings": {
+    "ball": {"status":"implemented", "notes":["estado determinístico","gravidade, drag e quique","curva","postes/travessão","swept contact"]},
+    "passes": {"status":"implemented", "types":["curto","rasteiro","longo","profundidade","elevado","cruzamento"], "runtimeVerified":false},
+    "shots": {"status":"partial", "types":["normal","forte","colocado","folha seca","cavadinha"], "missingOrUnverified":["voleio","primeira","chapada como cadeia específica"]},
+    "animationContact": {"status":"partial", "issue":"tokens sem Animation Events confirmados; fallback temporal"},
+    "reception": {"status":"partial", "issue":"resolução por segmento, altura, raio e probabilidade; não colisão física de membros"},
+    "bodyDuels": {"status":"missing", "current":"TryTackle troca posse por distância/atributos/probabilidade", "needed":["impulso","separação","desequilíbrio","recuperação","disputa aérea"]},
+    "defenseAI": {"status":"partial", "needed":["jockey","contenção","cobertura","linhas de passe","decisão de bote"]},
+    "attackAI": {"status":"partial", "needed":["desmarcação","ataque ao espaço","corridas curvas","ultrapassagem","apoio coordenado"]},
+    "goalkeeper": {"status":"partial", "present":["posicionamento","catch/parry","reposição"], "unverified":["mergulhos","recuperação","seleção contextual"]}
+  },
+  "phases": [
+    {"id":"A","name":"Instrumentação e invariantes","dependsOn":[],"deliverables":["replay do estado","logs","testes determinísticos"]},
+    {"id":"B","name":"Contato sincronizado","dependsOn":["A"],"deliverables":["janelas de passe/chute/cabeceio/reposição","fallback compatível"]},
+    {"id":"C","name":"Domínio e primeiro toque","dependsOn":["B"],"deliverables":["classificador por tipo","testes de limiar"]},
+    {"id":"D","name":"Disputas corporais","dependsOn":["A","C"],"deliverables":["volumes","separação","desequilíbrio","recuperação"]},
+    {"id":"E","name":"Defesa tática","dependsOn":["D"],"deliverables":["jockey","contenção","cobertura","bote contextual"]},
+    {"id":"F","name":"Ataque sem bola","dependsOn":["C","E"],"deliverables":["desmarcação","corridas ao espaço","apoio","ultrapassagem"]},
+    {"id":"G","name":"Goleiros e jogo aéreo","dependsOn":["B","C","D"],"deliverables":["defesas","mergulhos","cabeceios","reposições"]},
+    {"id":"H","name":"Otimização Android","dependsOn":["E","F","G"],"deliverables":["profiling 22 jogadores","broad-phase","LOD de decisão","teste em aparelhos"]}
+  ],
+  "tests": [
+    "trajetória e quique da bola",
+    "passes por tipo e recepção",
+    "chutes com curva e cavadinha",
+    "contato com postes/travessão",
+    "domínio por altura/velocidade",
+    "disputa ombro a ombro",
+    "desarme e recuperação",
+    "cabeceio ofensivo/defensivo",
+    "goleiro catch/parry/dive",
+    "22 jogadores e profiling Android"
+  ],
+  "externalPrinciples": [
+    "controle contextual e responsivo",
+    "atributos/estilos alterando resultados",
+    "movimentação coletiva orientada por papéis",
+    "separação entre decisão, física e apresentação"
+  ],
+  "limitations": ["somente leitura estática", "sem Play Mode", "sem build Android", "sem aprovação visual"]
+}

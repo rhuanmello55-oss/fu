@@ -1,0 +1,19 @@
+# ninja log v5
+34	1389	8201114872958500	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3a9ffef01709db76
+1756	1839	8201114877534442	C:/Users/rhuan/Desktop/futebol pro mobile/unity/FutProMobile/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3l722973/obj/arm64-v8a/libgame.so	ba3001013e7579d7
+22	1387	8201114872948296	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	f4c0e38bda34d6b5
+17	1485	8201114873937727	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1be85d936967c0e2
+28	1429	8201114873376407	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	bb2be4398fbc1e0b
+48	1537	8201114874482397	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	917f2b423e0ab8fa
+12	1447	8201114873575149	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e4f3542c60c751d7
+5	1756	8201114876665636	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	4d7cb814e1075b82
+41	1672	8201114875816786	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	aec2a02cf79dc270
+48	3122	8201777399294311	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	3442a9b4a179fc49
+25	3149	8201777399544082	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	c6b11b1c2ecd4284
+68	3224	8201777400354243	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	1e50a6600a9a53a5
+33	3254	8201777400675576	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	504775afef492c1c
+17	3348	8201777401553623	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	d84efa8c081c1ed1
+58	3690	8201777404832145	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	9e0fce9c8bfe58a4
+78	3857	8201777406002337	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	78cdc64aa730824d
+40	4045	8201777408437664	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2a57627af56640aa
+4046	4252	8201777410709003	C:/Users/rhuan/Desktop/futebol pro mobile/unity/FutProMobile/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3l722973/obj/arm64-v8a/libgame.so	74b695047170200d

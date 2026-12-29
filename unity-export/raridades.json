@@ -1,0 +1,66 @@
+{
+  "bronze": {
+    "id": "bronze",
+    "nome": "Bronze",
+    "overallMin": 50,
+    "overallMax": 59,
+    "multiplicadorPreco": 1,
+    "ordem": 1
+  },
+  "prata": {
+    "id": "prata",
+    "nome": "Prata",
+    "overallMin": 60,
+    "overallMax": 69,
+    "multiplicadorPreco": 1.25,
+    "ordem": 2
+  },
+  "ouro-comum": {
+    "id": "ouro-comum",
+    "nome": "Ouro Comum",
+    "overallMin": 70,
+    "overallMax": 82,
+    "multiplicadorPreco": 1.6,
+    "ordem": 3
+  },
+  "ouro-raro": {
+    "id": "ouro-raro",
+    "nome": "Ouro Raro",
+    "overallMin": 83,
+    "overallMax": 88,
+    "multiplicadorPreco": 2.2,
+    "ordem": 4
+  },
+  "elite": {
+    "id": "elite",
+    "nome": "Elite",
+    "overallMin": 85,
+    "overallMax": 89,
+    "multiplicadorPreco": 3.4,
+    "ordem": 5
+  },
+  "lendario": {
+    "id": "lendario",
+    "nome": "Lendário",
+    "overallMin": 89,
+    "overallMax": 95,
+    "multiplicadorPreco": 5,
+    "ordem": 6
+  },
+  "idolo-comum": {
+    "id": "idolo-comum",
+    "nome": "Ídolo Comum",
+    "overallMin": 87,
+    "overallMax": 89,
+    "multiplicadorPreco": 4.5,
+    "ordem": 7
+  },
+  "idolo-raro": {
+    "id": "idolo-raro",
+    "nome": "Ídolo Raro",
+    "overallMin": 90,
+    "overallMax": 95,
+    "multiplicadorPreco": 7,
+    "ordem": 8
+  }
+}

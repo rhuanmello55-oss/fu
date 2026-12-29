@@ -1,0 +1,13 @@
+{
+  "project": "FutPro_AnimationSandbox",
+  "evidence": "Assets/ExternalAnimationTests/Reports/Fase7I/VisualFrames",
+  "captureType": "PNG sequence via Unity ScreenCapture",
+  "unityRecorderAvailable": false,
+  "artisticApproval": false,
+  "results": [
+    {"movement":"Jog Forward Diagonal","fbx":"Jog Forward Diagonal_Humanoid_Test.fbx","technical":"Humanoid válido; clip carregado","visual":"Reprodução observada na galeria conjunta; foot sliding não confirmado","recommendation":"AJUSTAR"},
+    {"movement":"Run/Sprint","fbx":"Run_sprint_Humanoid_Test.fbx","technical":"Humanoid válido; clip carregado","visual":"Reprodução observada na galeria conjunta; avaliação quadro a quadro pendente","recommendation":"AJUSTAR"},
+    {"movement":"Jog Strafe Right","fbx":"Jog Strafe Right_Humanoid_Test.fbx","technical":"Humanoid válido; clip carregado","visual":"Reprodução observada na galeria conjunta; alinhamento lateral pendente","recommendation":"AJUSTAR"},
+    {"movement":"Jog Backward Diagonal","fbx":"Jog Backward Diagonal_Humanoid_Test.fbx","technical":"Humanoid válido; clip carregado","visual":"Reprodução observada na galeria conjunta; direção e pés pendentes","recommendation":"AJUSTAR"}
+  ]
+}

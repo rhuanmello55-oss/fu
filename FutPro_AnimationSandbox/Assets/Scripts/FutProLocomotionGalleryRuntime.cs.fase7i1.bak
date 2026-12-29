@@ -1,0 +1,33 @@
+#if UNITY_EDITOR
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Playables;
+using UnityEngine.Animations;
+
+public class FutProLocomotionGalleryRuntime : MonoBehaviour
+{
+    public List<AnimationClip> clips = new List<AnimationClip>();
+    public bool playing = true;
+    readonly List<PlayableGraph> graphs = new List<PlayableGraph>();
+    readonly List<AnimationClipPlayable> playables = new List<AnimationClipPlayable>();
+    float elapsed;
+
+    void OnEnable(){ Build(); }
+    void Start(){
+        var app=FindAnyObjectByType<FutPro.FutProApp>(); if(app) Destroy(app.gameObject);
+        foreach(var canvas in FindObjectsByType<Canvas>()) canvas.enabled=false;
+        Build();
+    }
+    void Update(){
+        if (Input.GetKeyDown(KeyCode.Space)){ playing=!playing; foreach(var g in graphs) if(g.IsValid()) g.GetRootPlayable(0).SetSpeed(playing?1:0); }
+        if (Input.GetKeyDown(KeyCode.R)) ResetAll();
+    }
+    public void Build(){ if(graphs.Count>0 || clips.Count==0) return; for(int i=0;i<clips.Count;i++){
+        var go=GameObject.Find("Locomotion_"+i.ToString("00")); if(!go||!clips[i]) continue; var a=go.GetComponentInChildren<Animator>(true); if(!a) continue;
+        a.runtimeAnimatorController=null; a.applyRootMotion=false; a.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+        var g=PlayableGraph.Create("FutPro Locomotion Gallery "+i); g.SetTimeUpdateMode(DirectorUpdateMode.GameTime); var o=AnimationPlayableOutput.Create(g,"Clip",a); var p=AnimationClipPlayable.Create(g,clips[i]); p.SetApplyFootIK(false); p.SetApplyPlayableIK(false); o.SetSourcePlayable(p); g.Play(); graphs.Add(g); playables.Add(p);
+    }}
+    public void ResetAll(){ elapsed=0; for(int i=0;i<playables.Count;i++) if(playables[i].IsValid()) playables[i].SetTime(0); }
+    void OnDisable(){ foreach(var g in graphs) if(g.IsValid()) g.Destroy(); graphs.Clear(); playables.Clear(); }
+}
+#endif

@@ -1,0 +1,11 @@
+--- adb starting (pid 8744) ---
+12-27 17:08:55.065  8744 11304 I adb     : main.cpp:65 Android Debug Bridge version 1.0.41
+12-27 17:08:55.065  8744 11304 I adb     : main.cpp:65 Version 37.0.1-15733141
+12-27 17:08:55.065  8744 11304 I adb     : main.cpp:65 Installed as C:\Users\rhuan\Unity\Editors\6000.7.1f1\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe
+12-27 17:08:55.065  8744 11304 I adb     : main.cpp:65 Running on Windows 10.0.19045
+12-27 17:08:55.065  8744 11304 I adb     : main.cpp:65 
+12-27 17:12:19.056  8744 11304 I adb     : adb.cpp:1288 adb server killed by remote request
+12-27 17:12:19.062  8744 11304 I adb     : transport.cpp:1123 kicking transport 0x106e238 127.0.0.1:5555
+12-27 17:12:19.062  8744 13576 I adb     : transport.cpp:1222 127.0.0.1:5555: connection terminated: read failed
+12-27 17:12:19.063  8744 11304 I adb     : transport.cpp:1123 kicking transport 0xfc9848 emulator-5554
+12-27 17:12:19.063  8744 11616 I adb     : transport.cpp:1222 emulator-5554: connection terminated: read failed

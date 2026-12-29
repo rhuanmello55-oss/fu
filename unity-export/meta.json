@@ -1,0 +1,6 @@
+{
+  "jogadores": 300,
+  "clubes": 20,
+  "exclusivo": "kael-ferraz",
+  "origem": "logica/dados.js"
+}

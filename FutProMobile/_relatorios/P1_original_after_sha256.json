@@ -1,0 +1,2862 @@
+[
+  {
+    "path": "Assets\\__TemporaryAnimationFBXGallery-Audit.md",
+    "sha256": "02360C95427D170FCF0400BA9267FBCEF64D5AB95342C3C256C3817CC6D1EE9E"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationFBXGallery-Audit.md.meta",
+    "sha256": "DF03A4BB3BD826074D582D543E0F2B2A63CC4E85B1A11849EAD304E8CC072A95"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationFBXGallery.unity",
+    "sha256": "09F48090352673D0799C65F7512DAAAC0330D06E698EDBB72E764C2A2092DB53"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationFBXGallery.unity.meta",
+    "sha256": "D65E169F8EA630E330A47B6426D39DCA0F85655B72405559E32C266BE77EE42D"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation.unity",
+    "sha256": "EF975BDED28F9172A751AFAFA23D94C659C1C26AE74F6AB250915C79A3415A47"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation.unity.meta",
+    "sha256": "A7E29BD0D6CBFF3EE4E86742F75808A757670F2E4DCF8AF6EAC94E6D94F787E5"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation22-Report.txt",
+    "sha256": "2BA665B8123573A39DBF88C1CAF3017FD8B4A6338F67E384967F948475F5EF02"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation22-Report.txt.meta",
+    "sha256": "21A037A62D6FD9351DF5A8F251FF5C3CF72160B48A02354FA9DB6AACA2BE155B"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation22.unity",
+    "sha256": "FF3486674F90C7898175669DB20EBC5FBA4B2F72292E84BD827E700784F3D2C4"
+  },
+  {
+    "path": "Assets\\__TemporaryAnimationValidation22.unity.meta",
+    "sha256": "045EC05C22242AAE3AA91AC8B60B288617CAF4ABCEF60A95D1CBD6D8CAAFEEA9"
+  },
+  {
+    "path": "Assets\\Animations.meta",
+    "sha256": "6B47840DD62D0926AFDE439C7E0F2A86A72E8900270D74C9F7667AF8634C6AB1"
+  },
+  {
+    "path": "Assets\\Editor.meta",
+    "sha256": "ECCD961CA8430F52904DC4090ED0D9A901EA3E8183B44DD7F8ABCBBE1B2C014A"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests.meta",
+    "sha256": "6D85415EF981C1008190ADF9B2646380C64C6F05FE287CBE8728F7AC82A4B440"
+  },
+  {
+    "path": "Assets\\FutPro_Match_MVP.unity",
+    "sha256": "5240B5D3070356B2104F09E97D40F68A95E9C7704A110484762507F9409F0F35"
+  },
+  {
+    "path": "Assets\\FutPro_Match_MVP.unity.meta",
+    "sha256": "42F7548AD5363A48E44BB3139A7C916425C52723057330227A4EFCA438080B68"
+  },
+  {
+    "path": "Assets\\Game.meta",
+    "sha256": "527779985C2AF49DCD27257EB873C9601BC97C1256AAD3CF34A3880893ED1365"
+  },
+  {
+    "path": "Assets\\InputSystem_Actions.inputactions",
+    "sha256": "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39"
+  },
+  {
+    "path": "Assets\\InputSystem_Actions.inputactions.meta",
+    "sha256": "3B4E424A80F5B4FA76B6ABD774884A24285EAA61F22FF9BB20E5AD505FD8B569"
+  },
+  {
+    "path": "Assets\\link.xml",
+    "sha256": "D777DB84C8226106897DAAD004DB4859743AD06A34A58D296E6EF8D77E889CD1"
+  },
+  {
+    "path": "Assets\\link.xml.meta",
+    "sha256": "4179BF468454D990648C72B5A676F24AA6645F29D737B003A42143F8507583FF"
+  },
+  {
+    "path": "Assets\\Menu.meta",
+    "sha256": "80BD8797E3B8DF56628C4D34591F0A52A29FBE7A014FEE580228A05C7CAB711A"
+  },
+  {
+    "path": "Assets\\Readme.asset",
+    "sha256": "4C07679DA90DF32FDB2F4CAAEB24CB93DBBB4470CA491B08F39D78B3B758EA9D"
+  },
+  {
+    "path": "Assets\\Readme.asset.meta",
+    "sha256": "46C6B89AC1D47BD0C0D1A8B141AE3E32CD95D3E74C49381F0D9F942488C254CE"
+  },
+  {
+    "path": "Assets\\Resources.meta",
+    "sha256": "B0F4F897526B6A352232DBED4666606F39526504E0946E9A6291211E3D7AEE7D"
+  },
+  {
+    "path": "Assets\\Scenes.meta",
+    "sha256": "92598EF42AEAA7813A50E780BCEE1AD6C832B257592D09FFB0E6FB6116BB703F"
+  },
+  {
+    "path": "Assets\\Scripts.meta",
+    "sha256": "4758FB69645D68DF0631BC2C882453CF3B627AE5223B29AD51494AC74CBB7B54"
+  },
+  {
+    "path": "Assets\\Settings.meta",
+    "sha256": "73C8E19843240273FACB0AF6BDBF430D719E397ADED705629594060CE25CE7AD"
+  },
+  {
+    "path": "Assets\\StreamingAssets.meta",
+    "sha256": "D3070E66CBEDDC7881445ABC3A542F6C782AA7B3BAEA53E25A02F0BEFF7DB036"
+  },
+  {
+    "path": "Assets\\TextMesh Pro.meta",
+    "sha256": "8529D84D190A68AEB1A16E0A90308081BD30A738DBCC63C63B2A93C53B9A11B3"
+  },
+  {
+    "path": "Assets\\TutorialInfo.meta",
+    "sha256": "07F022E5932C833D026E020B27D73452EBD781993B616D76003494AF1E140946"
+  },
+  {
+    "path": "Assets\\Editor\\__TemporaryAnimationFbxGallery.cs",
+    "sha256": "30C7F55A5614D1143F64C26B173673744087333E58B2BCF8A0F5F9920E63BCA6"
+  },
+  {
+    "path": "Assets\\Editor\\__TemporaryAnimationFbxGallery.cs.meta",
+    "sha256": "A2AADFFD78184997697218DC6B87D1A730B536A59FE746A130788F354CE7DD76"
+  },
+  {
+    "path": "Assets\\Editor\\__TemporaryAnimationValidationSetup.cs",
+    "sha256": "BBDEB5979D6622060310211BABF83E1E8ABAFB93EA978F6149B7B8212E680A6D"
+  },
+  {
+    "path": "Assets\\Editor\\__TemporaryAnimationValidationSetup.cs.meta",
+    "sha256": "835502AA40531CA8D146215F28B68D14D149F8AA013A8F48C0FB64F5E093906A"
+  },
+  {
+    "path": "Assets\\Editor\\Fase7BTests.cs",
+    "sha256": "D2CE17435774A4EFE2E78790A02C54DCD76434D4C62B282D229A350D88B15450"
+  },
+  {
+    "path": "Assets\\Editor\\Fase7BTests.cs.meta",
+    "sha256": "9F737C49482FF056EBDDD79B524E017462CE32BAE5788FC5950D9453ADB0CD7A"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimationContactLab.cs",
+    "sha256": "343BE960910ABA6DAA677EC58BA4BF7B4AF5997041F1DCE0939C7F4B49C5CFAE"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimationContactLab.cs.backup_argnull_20261228_130450",
+    "sha256": "E0A4E8A506A3C35CEAC58CEFB048C20EDA1BCAD7B6ACE8CE3E9D647E3E32D89D"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimationContactLab.cs.backup_argnull_20261228_130450.meta",
+    "sha256": "42E82F3AAA810DF0DB7BD28028FC25C2199B76E89465BF39BBA9750BCFF4018B"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimationContactLab.cs.meta",
+    "sha256": "5F94FDBBCA14E0A597512892B9AC668003BF7D1832161F6E9F39457B7ACDD3C1"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimSetup.cs",
+    "sha256": "1B7A62FDE93370BA517F8C7496AC17AA82B08B8A2550412D8F340D855989D74D"
+  },
+  {
+    "path": "Assets\\Editor\\FutProAnimSetup.cs.meta",
+    "sha256": "CC3CE9D9D030E370BA9EB74740345E70E773FF77EFF79B698BA5D25927B872E3"
+  },
+  {
+    "path": "Assets\\Editor\\FutProControlsImporter.cs",
+    "sha256": "B0DCD8D17B20DEA8A227E6221678FDE624756BF9BDB4B971E4BAC3B32175DB44"
+  },
+  {
+    "path": "Assets\\Editor\\FutProControlsImporter.cs.meta",
+    "sha256": "B72B66E70CFA9A3CA3893C2B6E17DA18F5B790EDF96B85F568C82C8D21451079"
+  },
+  {
+    "path": "Assets\\Editor\\FutProHomeImport.cs",
+    "sha256": "96B5C582B14C482EFC10E065A72458D73BC2ED211895838E0792E35B1C590F34"
+  },
+  {
+    "path": "Assets\\Editor\\FutProHomeImport.cs.meta",
+    "sha256": "90836306E4957D148EF3C102C6976640D8685F28894B6CE56B1341F4E0B2C187"
+  },
+  {
+    "path": "Assets\\Editor\\FutProMatchMvpSetup.cs",
+    "sha256": "7CAFAA2655343700DEEE109ADC84187F319FEF133C17A3FDF23F10D109BC39DE"
+  },
+  {
+    "path": "Assets\\Editor\\FutProMatchMvpSetup.cs.meta",
+    "sha256": "DCF7287ED52BA8D8848C92D0DF62DFEA8CBE5B8316665AFDE533C326AB10552A"
+  },
+  {
+    "path": "Assets\\Editor\\FutProSetup.cs",
+    "sha256": "2F245F38655FA332E460AB2332B779C4B0A4119E97C1718C6C3E28F7AB4740CC"
+  },
+  {
+    "path": "Assets\\Editor\\FutProSetup.cs.meta",
+    "sha256": "58A96F52E065A9C91AF27253AC0547DC1A2EB502DA67A4409AE908E9C596D3F2"
+  },
+  {
+    "path": "Assets\\Editor\\PlayerAnimationArchitectureTests.cs",
+    "sha256": "26739F32FB8754FF6938C0712124A973EE608128ECC2498BBE8BD2F68F95F90C"
+  },
+  {
+    "path": "Assets\\Editor\\PlayerAnimationArchitectureTests.cs.meta",
+    "sha256": "3F39D8DF9C79FDF650EAB112E40FF3E7802A74DCBC3A6750420A75F9F812A027"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumDiagnostic.cs",
+    "sha256": "3243149C793CF181DF6A80F7C44DA0C3A8F22649982D036A18E0B5F5D4725350"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumDiagnostic.cs.meta",
+    "sha256": "FA16E233CEA0425B37CC908E0EE7A9C22F9B51EC82AF7A96C506523983B20EE6"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumFix.cs",
+    "sha256": "051A1DF43E5FD7041029217CFE298923367FD6E75947F89B4E577E489B83F7FE"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumFix.cs.meta",
+    "sha256": "6CB9A466D70646B3713AEAD034C10897A79474886A222D7FFA660525BA9BB2E7"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumImportLab.cs",
+    "sha256": "A972FC53DCBD360B15DAA830A2E97446E8EC7A01F0C97F32550B5DCD6BD25C20"
+  },
+  {
+    "path": "Assets\\Editor\\StadiumImportLab.cs.meta",
+    "sha256": "83B6710CCEED412F67330EE6C42FEA29CDEE3BA87C43342AB3588B9B56CD7825"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview.meta",
+    "sha256": "2AF1DBE1718D25C25ECCDE715E3D8C4F76148DCA937AEDF468ABA9A3EBE362D1"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium.meta",
+    "sha256": "F532544AC662BFFAC578D9E5C0C5C4812C6CFBDDF59E1D0DFFFAF39757985114"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview\\MatchLayoutPreview.unity",
+    "sha256": "86B8B89DAA89E2F4960D5B2E42FD42607C043F2915E0423668284ACE929AC17E"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview\\MatchLayoutPreview.unity.meta",
+    "sha256": "6A40746843F753361535CBE0025DF0F4714FD62765224A666008FA51EC3A086B"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview\\Scripts.meta",
+    "sha256": "46A94A54784B94ADF3FB41A78334D9CA734B6CB055E8F42B5B52F4F5A0BE3421"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview\\Scripts\\MatchHudPreviewBuilder.cs",
+    "sha256": "A47C9D8C2ED0BC43D80DB5224C6774F38B4380BA0EABF974DE7F7D26D9665591"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\MatchLayoutPreview\\Scripts\\MatchHudPreviewBuilder.cs.meta",
+    "sha256": "B19A6D0E98F7FDFBFA33076BFD5025EDB9A1388D715CF3791B03AE647E61FCEC"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Capturas.meta",
+    "sha256": "9315CA5798C8B33F9F885B301984EEDC8C0332B9447D22F726ACECED6FDFE487"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\ENTREGA_FASE_VISUAL_02.md",
+    "sha256": "46C41A4296571C1EDD3D19E9AD1E1946F91F1A980933544AE5E20F33C7FD3298"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\ENTREGA_FASE_VISUAL_02.md.meta",
+    "sha256": "450C99B88BCCCEF04DC97043C8B519715C64A13E9317135EDFFA322F5F6F9155"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials.meta",
+    "sha256": "73A24D0C5A02DFDB405CD3E4FFE459761FEA8C19E75988EFC402F49A245CFDFF"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models.meta",
+    "sha256": "7DF0CF61F74ACDCF9213B9B21833129027320CD7DB29B99F13A4802E298B9999"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Prefabs.meta",
+    "sha256": "10BB806BFEC2B8F5C559CEFFB1F1BA919770D52CD8221C7CEA381CD113587FA9"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\RELATORIO_FASE_VISUAL_03.md",
+    "sha256": "8CB1CADA000D9B7BA9658CCFB5B39D51C5AD3A4BCAE0C5567CED4C7F0FF9BE28"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\RELATORIO_FASE_VISUAL_03.md.meta",
+    "sha256": "DB49ED356058D06D47F6A969A98B183D2EE2EAFB297BF42D78CC40323E6517A5"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\RELATORIO_REBUILD_DEFINITIVO.md",
+    "sha256": "7D736886DF6CF76C0505F3C04AAE2744DBCDD6111A67B441E7EAE66B727DCADA"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\RELATORIO_REBUILD_DEFINITIVO.md.meta",
+    "sha256": "427CA1FA3323840E0C90538A8EEF27F424614F43043D0B37D3BF1D5A7055C469"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Scenes.meta",
+    "sha256": "11D1F67E69A73B8B21AD3213099DBE34F5996C29E629110190C371C7277B4D8C"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\StadiumDiagnostic_Report.txt",
+    "sha256": "174D4A2189D34017CE16AD853136942ADC34A78620FFC6DE6FE4A604AA759D22"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\StadiumDiagnostic_Report.txt.meta",
+    "sha256": "64DD2A67AF78056E119399E4D40AAF4302EA3C884A97B662E2D1A25D7C2E43C0"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures.meta",
+    "sha256": "0F5DC288991614400BE2B32735E95575EA4C088D3E0512F7308312C10E08E777"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Concrete.mat",
+    "sha256": "2FC2480AEC24E543D8D16DDB5D6072C5B20AD61AF643120A5CDAFB18081DFA47"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Concrete.mat.meta",
+    "sha256": "6BB493D34DEB347C8D9EC9171972397713237A7DAEA34D7BDA62884854F87928"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Grass.mat",
+    "sha256": "99BF25586E49C7CDDB52F8440902110E01149CB293BBA5B969019DE74AB1A04A"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Grass.mat.meta",
+    "sha256": "D0149A0364785580FC247D4A6BF32DC94CB35B80513DEA863FF1C0433A31278D"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Light.mat",
+    "sha256": "F15FBAE6B37497BEFCBDD0079833B159824E424F9085F1252C41D424E2EEC184"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Light.mat.meta",
+    "sha256": "33A912B0DF7A12091A735D5DE40EBB4B97E3B84BFF4BF391E02488C37D238F29"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_SeatBlue.mat",
+    "sha256": "AA72FF07AD621283E44D675EBF5F1D66AA11880A9383BA42A04F4E5BF30D1097"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_SeatBlue.mat.meta",
+    "sha256": "86F3AA0D7D300ABDE0B37A5326DFD535BEE8AAF5B3911269D1E177AE007C7AE3"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_SeatRed.mat",
+    "sha256": "62AF8CA5182ACF7B06A348E6A3228A0BC8CE3FF6F1F00C1B4C9574F6C7412278"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_SeatRed.mat.meta",
+    "sha256": "986B9252A6C8B2B111DC1B42C682A9AD9CEF1F23BD9E6899ACCEFA86BC35587F"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Steel.mat",
+    "sha256": "A84D3338703079FD29F38CBB133FD276619387DB066F1DA6D793C10813EED3D0"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_Steel.mat.meta",
+    "sha256": "73B01EE282C6CBC4285E3470BA7C0CBD92EBBB7247098222F01FEADD2A45DFA1"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_WhiteLine.mat",
+    "sha256": "D44680B648BC49848919FFE1A84B785DAE449345528667BEE65747742BC4E71C"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Materials\\Mat_WhiteLine.mat.meta",
+    "sha256": "01FCAFFAE184D8259C157CC8FC3D9A60A210E31466623687743407DD5FD7955F"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_ads.fbx",
+    "sha256": "2DB095811408F28D89A9D04B2A9B4D0C507A8C06FA3D5D00966B4832675FDAD2"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_ads.fbx.meta",
+    "sha256": "D345A20EADD6F88E49FDFCBE4732BD325269A8814FD2D1CFCB373E0BA1B8C548"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_field.fbx",
+    "sha256": "6F277579F70ED106CCC1835ED78B5D938942A157B8F0CBCC418E72296AD2CE73"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_field.fbx.meta",
+    "sha256": "9989232B4AA1814E507B9BF78851207CC2019F58590F9A03E86D6158427616B3"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_goals.fbx",
+    "sha256": "06BD21186EA51C178AD2AFF86A8E4C9D48BE5628E33B4B76268FF52E725B42CC"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_goals.fbx.meta",
+    "sha256": "4804840E4A38DBD9E865D90AA574D9E26E932C78B2F7A11F40FC3819507F8F03"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_lights.fbx",
+    "sha256": "423215DCD4C2D72DB778C7354713A8FC669E31527CE70A9B17DB74E78C2B2428"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_lights.fbx.meta",
+    "sha256": "50C5A92EA9DF259F13756CF1A68583A120084680A8BC486AFCE9706DF682B1E9"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_roof.fbx",
+    "sha256": "761A91B33602630BC95963B4391F14CA665497ACADF4045FC0A24804BBF4D1A4"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_roof.fbx.meta",
+    "sha256": "BF6F498234EA8AEAFDD3C400BF42EA20CBC35E55C4F432F838B012437421588A"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_stands.fbx",
+    "sha256": "DBB4D2A63BE7CB85CA452663A454DF7DD84536EEC00A038D046D9E82CBA3399E"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Models\\stadium_stands.fbx.meta",
+    "sha256": "23F7EC17A08E04561ACA13A6F9F5AADCE427087970693F142F4333D9EC6B5A2D"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Prefabs\\FutPro_Stadium_Preview_v2.prefab",
+    "sha256": "A9066EC333D9A849E9FA9556C7AD28E4EE1E4CAFC2CA9579C203CCCEC76E0BD3"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Prefabs\\FutPro_Stadium_Preview_v2.prefab.meta",
+    "sha256": "7119181389657E9C8AB285B3CDF4F0907CEFCCA691DFC80645B76C28B67CC7F3"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Prefabs\\FutPro_Stadium_Preview.prefab",
+    "sha256": "FE8E4B41CD99D28EF882F4873BD5E485A66315F3889520A35BDFD8F2DF6E14C4"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Prefabs\\FutPro_Stadium_Preview.prefab.meta",
+    "sha256": "B9EFBD4FD03B84E942E5657CDB47257DA36BF83991F9C8BF14C52A6B1C1F3C47"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Scenes\\StadiumPreview_Rebuild.unity",
+    "sha256": "F9E6DAF0C993E7D95EA7CA6D49F704FD83DF07CE8C2EE9DCAD2F168433B58D13"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Scenes\\StadiumPreview_Rebuild.unity.meta",
+    "sha256": "CACA9656B819104D607C1ED498899D5983D4D7F2E3A1F20DAB3495E96D83B526"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Scenes\\StadiumPreview.unity",
+    "sha256": "13E0DE498E1A50560290C956A29F0BB22001BD2A300600C4F3B2C14962F6416D"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Scenes\\StadiumPreview.unity.meta",
+    "sha256": "67A7F81FBA4160A1773B287CBDAA660323B01226C392BD001646FA10CDC37264"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_albedo.png",
+    "sha256": "482FED7AA650C25F249548116DAB23D1F6BA28DDD9D37D62C81B3A161AD89CB4"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_albedo.png.meta",
+    "sha256": "CF598AF568B5933314222ABC0A76CCB0088720B896EF87DF71BEBE354B22F736"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_normal.png",
+    "sha256": "CC6EEA6722348A212D607F9ABFC0FAB0908DE2B7B02BB0F237AEA8CA7BDA10C6"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_normal.png.meta",
+    "sha256": "40754537B7D60EBE6F35459F28F1770E90CF8800A22610A91F3295FDEF4F6244"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_roughness.png",
+    "sha256": "C4338E73A71BEB40A4E0213D7AF36E73CE88A2CBD4EAD2422181E64D58EB8F95"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\concrete_roughness.png.meta",
+    "sha256": "EB7F016C730CF54CA27EB73854A7981DEEF4EB1A66FB78995F033AC574CBE11C"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_albedo.png",
+    "sha256": "D242F70DBE29B8BB61479451EE01AD280B795B8DBFA0770EDC599961574FCFD4"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_albedo.png.meta",
+    "sha256": "DCBC182B77948ADC2392659C799344B566A1D5E66DC600BEE279C29B2A94740B"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_normal.png",
+    "sha256": "7EB954CB5C5951F7F58DB587E1DEE6079A8B9A164A847C5F6D7F995A64927314"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_normal.png.meta",
+    "sha256": "123313C74CA57AF3675AE91E9DF98E18938A00ACDBACABB3FF079ED53080C982"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_roughness.png",
+    "sha256": "CF12A915D7CF587804EB6463B307AE168E1D094A36F0B08297A9A1B53B6D0E37"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\grass_roughness.png.meta",
+    "sha256": "DDD1F479FD629FAD9B089F8645487D0DDCD4B2FADAF73ADB5E8A688ED2DFDABE"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\steel_albedo.png",
+    "sha256": "AF329E85E41C4BBE1FA1C9CD5E8B2F04F7ED0144AFEF76E67D29A0CF3A0A3F23"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\steel_albedo.png.meta",
+    "sha256": "7B4022CFF82F2D2FF349E6995D8B2D996EE7588E9B61D08AF66185F6B30419DD"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\steel_roughness.png",
+    "sha256": "D61538633180F541648A7A81952F5E34922CED17F54E736A3A1FE29BB7ED6A80"
+  },
+  {
+    "path": "Assets\\ExternalAnimationTests\\Stadium\\Textures\\steel_roughness.png.meta",
+    "sha256": "0CDD67E2549FE40EE5C1C777637DC2191164775C047EC70F97E64A549AD11438"
+  },
+  {
+    "path": "Assets\\Game\\Animations.meta",
+    "sha256": "BD8FCB5C4D5CF117794E4B0544022D7DA2EB644F3F3CBF1570CB0938BD5DFCEF"
+  },
+  {
+    "path": "Assets\\Game\\Art.meta",
+    "sha256": "3EFA3390B51F137FF84FA9E2CF13FCB3AD17EA1C8F28538CA3F8B19CAFA25BEC"
+  },
+  {
+    "path": "Assets\\Game\\Editor.meta",
+    "sha256": "72A832DAF399879973C180FE931B8D11BA95D6034267DC1AF280830984165EB5"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs.meta",
+    "sha256": "009DE91AB96192A584F74C96CFE6B914FABE8113ADCC4F968959B7A006944F77"
+  },
+  {
+    "path": "Assets\\Game\\README.md",
+    "sha256": "4CB08E4383B9E7E5370625008200FAE521F7C99C74DC0FE7C6533958ED235C2E"
+  },
+  {
+    "path": "Assets\\Game\\README.md.meta",
+    "sha256": "561A2F39262E4DAA8244A428588DD86D22CBE3F3DDA345F282F694B66126DB6E"
+  },
+  {
+    "path": "Assets\\Game\\Scenes.meta",
+    "sha256": "AA8D8C1AB741E7E8A775198563CD0F851102C69937947DF23A81029441CBD98B"
+  },
+  {
+    "path": "Assets\\Game\\Scripts.meta",
+    "sha256": "D48EF1A4CCFCEF2D0C7B28700D841D0508C2906BE6F7A50FD3745E1DD388A701"
+  },
+  {
+    "path": "Assets\\Game\\Settings.meta",
+    "sha256": "06B029B9BE119F18CFBE12EE1FF5C0C25C71CF53DDE1FE7E2A775720EC86F096"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Menu.meta",
+    "sha256": "65EC5AF511ECE95BF29F748511B17B2C5A3DC3C4A3CD886A8528BD449767FC6C"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players.meta",
+    "sha256": "43DF5229104C52B3A9B97EF83491298BC0B12AB43ABF0EC91AE23C3042FEF8EB"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Transitions.meta",
+    "sha256": "271599D1341519E331CBE486CB699E93A846994E016E69EFF3990CD59E22ECE6"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Dribble.fbx",
+    "sha256": "D37198D74F8F877531B730343A1B1DD11922ABB409D2356C48BC001146FB2687"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Dribble.fbx.meta",
+    "sha256": "1CDCCBC8381928CCC472657290D59126B064F7B59635BAFFDA01A428A1776548"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalie Throw.fbx",
+    "sha256": "5405219E98EA2854DB6CFCAC93E46157026493E1E93DF08F2F5AA2755C225CAC"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalie Throw.fbx.meta",
+    "sha256": "C0016A5845ABE112BE527F0CCBE189988472519DAEDC94F475BB5BEAF9684BFE"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Body Block.fbx",
+    "sha256": "7A78C85EA826798CD9AA8657C4DD6A44D0ED65D862190F9E717ECC73ABB1267A"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Body Block.fbx.meta",
+    "sha256": "5DCDC27AFB3A2F2F722FEE3DDB553DDFD2B5779D38B3E100E84D301D66EAB344"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Catch.fbx",
+    "sha256": "53BC037244FB050B707493E4044B316E472775FAF242C0396CF97F9B7B7CE13B"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Catch.fbx.meta",
+    "sha256": "9F6BCFD6AC13BAA568B469B4346C700833134FBDBA3CBA422F3BA833954BCC42"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Diving Save.fbx",
+    "sha256": "C9B3ADEC91CB800E16596F2A842CC6C4DD683A17EA6EAF849E3B245E94B6F6DE"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Diving Save.fbx.meta",
+    "sha256": "63B7EE952BA8A1583211E658507AC3BE1B2370AD7FEB22A659F58A6F0EB4825A"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Idle.fbx",
+    "sha256": "C266DA4673F6600203131BA46FBCFE9F31087F5D3BCC8E164B75CCFBBD621A40"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Idle.fbx.meta",
+    "sha256": "337B3513F6FE6782A51955DB80C3530E32EFAB1B7C4FB95CA424BB3EF64AD6E6"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Sidestep.fbx",
+    "sha256": "32348FD85CEF6C171E902A7F513D7B44A7E9D88BD02A3ECDD98B2FC24BAD3E15"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Goalkeeper Sidestep.fbx.meta",
+    "sha256": "839B48A13A262EB287E9D67AAA81FFB1366A396955D46D7D57B01CE5167D99B7"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Header Soccerball.fbx",
+    "sha256": "B88B9B92E65360C12FDF546F07B01996CF8E7875D8A4527BCAD20B67D1FF237E"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Header Soccerball.fbx.meta",
+    "sha256": "4254C3F4DB4BE2BD5803E7AC99BA0B05011D58531A2E5396B0AD437722BAF267"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Kick Soccerball.fbx",
+    "sha256": "10A699187A9C7B8C4B6F12276D1B13323A76076530F023DC5D7AC644BE3BF481"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Kick Soccerball.fbx.meta",
+    "sha256": "58CDB90422CCE5F6C4AF6867C902855B3749721E058F2349F6D776395E2F6157"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Offensive Idle.fbx",
+    "sha256": "C163381D27F277FDED2B837B49A2D61454F3B4D5954563A5A8482F682340A74B"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Offensive Idle.fbx.meta",
+    "sha256": "480B5DFD7E0F65369CE3EA30A6E854B1AE9CF59D82F4F1A176663EE094AA4672"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Receive Soccerball.fbx",
+    "sha256": "F909937DEB0F820B6239B6B6835C274178CD7E9F26E63044BA571D7D254A0609"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Receive Soccerball.fbx.meta",
+    "sha256": "9B16EC830D3847006821B5F6D471A17D541F27DD042855F966413774FBF610EE"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Idle.fbx",
+    "sha256": "D1093BC194C8A956CA199E0710997E2DCE7E1BA7E4782AE53B9CD54339521855"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Idle.fbx.meta",
+    "sha256": "DC9943A9C72CE2D902A9DF2AC8D69CE116E013AA222AC49941DB1F80DC67CB88"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Pass.fbx",
+    "sha256": "DAF0A47810FA95E224E4E7429B08FBE7C5D1D8858A81242590124B5ED31F698A"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Pass.fbx.meta",
+    "sha256": "064ED6EB666FDDE37351E54D06D3AD756BB9098F2F98CB4E72A308D3B590EFA0"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Tackle.fbx",
+    "sha256": "0217D85649BA036CAF9BE2F07011C380EAA70234FF998C42E70892F5C7378E9F"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Soccer Tackle.fbx.meta",
+    "sha256": "9C1D88E2DD72FE79C01B867EEE5445609AD0627B713F1269CD6DD964728D70C6"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Standing Up.fbx",
+    "sha256": "F0E1C4070C4B6BC08FB0986FEDDF825BEE4D3A8F19BBC5E39A514D676D74F5BB"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Standing Up.fbx.meta",
+    "sha256": "73E23ED6CF2B622A06A21FE1451C165ED3E83FEA45DF68A1F97E510D2DBB8E29"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Strike Foward Jog.fbx",
+    "sha256": "0B5746FDAECF34B39AB66F63A28E0C99A2CF022E9F6E7B421585FC3F22946B4D"
+  },
+  {
+    "path": "Assets\\Game\\Animations\\Players\\Strike Foward Jog.fbx.meta",
+    "sha256": "D0548BCE757A48912CFB150F4AAEAE1EAFCC5A87C968D44A9B0E9D73D915DA86"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds.meta",
+    "sha256": "829B53590880A8939CD581FB988158DD20D7E42670CE56D5D13E1FA2A77FF711"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards.meta",
+    "sha256": "B47034D3255D0184226E23AE8140673BA70DB8CC2ECCA4A3773126C70840FE3E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters.meta",
+    "sha256": "67D5680F93CFF7B18AE7AC8981F0674FB09CCF2EED0F7AB0106B62A023F0C1B6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment.meta",
+    "sha256": "89E695183BE511AC8537A039B06225BBE51C086786A03AB08D1806AB25C107B1"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Icons.meta",
+    "sha256": "C4A483B0F2644E9609B8DB9E40580FE9E058124552DC69A42ED78D45761341F6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Materials.meta",
+    "sha256": "5C6A5D42ECC05C1DC74989CC90C0F63CE7930BCB78B0888A6219E28375571CF6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Stadium.meta",
+    "sha256": "136C3E641E4B56E153415E7EC8B9D75703745680ABF690498A90BBE87757524F"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\ataque-contra-ataque.png",
+    "sha256": "A427964DE8B5574BA982D28F0D9E159DB7A1B8C7612EB93CDF3295E4C2F68595"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\ataque-contra-ataque.png.meta",
+    "sha256": "6BEFB1A0A7B18C14955AA33EDB738569B8A1C23C2E415D824A75456D6156B382"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\divisoes.png",
+    "sha256": "E25FE4312F570C0E7EF077B6DD297EEA13F4781637E82FB26FD317E540935D05"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\divisoes.png.meta",
+    "sha256": "A190C34730FE57A65B4A4C59E7E62AF07ED09113EBB34743B1967CB6C796FBAC"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\eventos.png",
+    "sha256": "D4BBD163B557A6276D3414F6470BBDA335A8B7FEDF21A9BF8550A233A5536E9A"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\eventos.png.meta",
+    "sha256": "CDFC4C2E5D751B799FFF7B1E5D08BBE1ECDBA9F888EEBD7658A50A7D7AB0BF0B"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\fundo.png",
+    "sha256": "18A31FF348474E4610DBE5204F4430971D95ADCC524BAB63A9A7CC0BADC4F553"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\fundo.png.meta",
+    "sha256": "1E2660FF95CD7B991432E1601BDAB2FE418F954CF73832163166FE559F1DC880"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\jornada-do-clube.png",
+    "sha256": "8F84A0F293E57E78DBEBA09A50E01AB6016BA16509C5EA8FC905A8E8E43DCB62"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\jornada-do-clube.png.meta",
+    "sha256": "074A948E6F88A72B55CBFD20BB01F1218302EB543B5773CBAFA6503291CEB851"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\logo-time.png",
+    "sha256": "CD29B132F1D4076D9A5C739BD36F768D1B526C6B375B8BB4A9FF9C5E63BC996A"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\logo-time.png.meta",
+    "sha256": "616DA6D985837DD2A51A80C422EC777C079FBD93042FB5768ABC933CC88066EE"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\loja-do-clube.png",
+    "sha256": "6FF9730BEF69DC7E8D79FE4987BBCC0772EAB2ED8734EA340379BE6FF6D10810"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\loja-do-clube.png.meta",
+    "sha256": "83E363817B268BEFF4BD5A1B901DE0F63E9BD75946E0BB66A2CFE527C51C0D6E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\meu-time.png",
+    "sha256": "29BB36F60BED072649A149ACB46A4DDB24B14BBBC5ADA6332ACEF78E65338C46"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\meu-time.png.meta",
+    "sha256": "ACFC54FD59B0349BF6056ED07F29F5A55D6F771809B6923DDF8C232DD1963555"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\onze-contra-onze.png",
+    "sha256": "D3010B75FAAF524596C315A81924BAC9BE6D36C2CF8281FEDD2D93F3809730C6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\onze-contra-onze.png.meta",
+    "sha256": "1755A495675C6219D80A6F2F8646CACA307170F81181EE15739FC912F928283C"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\pacotes.png",
+    "sha256": "A426DD69A5156333840C47B65A61DE51F9122549DE07B044DF9F7528D27B0BF9"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Backgrounds\\pacotes.png.meta",
+    "sha256": "CCF6FE39343E084EB52EDB252204ECC418128F49F7F5D37F093E51A94E14FF71"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\bronze.png",
+    "sha256": "21F038E4C6D5A691D6000E8B6A06D0C0FD486ACD0298F31389D729B9A81498DB"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\bronze.png.meta",
+    "sha256": "9C8DB55E9141876BF93A4B5C9D1E0FA066EEB581B679C18656BD2CB378F62E95"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\elite.png",
+    "sha256": "6592FA4F9AFCD5689C3788F28C2A9319CC2851D07AD84A5D568A218F74642671"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\elite.png.meta",
+    "sha256": "50A5515EB0383CE4B9206F85B58CCE8CEC3281E951588C60B7F4A60E6E607BE8"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\idolo-comum.png",
+    "sha256": "2494B3B8B1D3324530F0D30D10F7F14F9A0F109EC3DD4A7E1BE7F5BB78BA7C49"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\idolo-comum.png.meta",
+    "sha256": "7939A3B5981D1FA71326A7B5446E9E0EA0308CFACF19ED5281B4EC9B911374B9"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\idolo-lendario.png",
+    "sha256": "98F937E2BE32242AEFB1E37AB99E0355EE4EF8F026732C0F3A489F54FAC61860"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\idolo-lendario.png.meta",
+    "sha256": "3D80300BC5A85D1A4E2B8B7F996B5EC3D5BD7AF0D1B27CE0551C2379020A795F"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\lendario.png",
+    "sha256": "F7E617EE8E86B171DAF00C44E01F2643C386693D105101D3C5743F441ED998B6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\lendario.png.meta",
+    "sha256": "269DA775FE18DB61852610A4756B9AB86B61E111960CC0C3F5B75ACF3C6BA7FF"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro-classico.png",
+    "sha256": "D7CAD2E963A0DDB929D9EE751C96FED81A5A760A150468ACC36D1177E4496A9F"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro-classico.png.meta",
+    "sha256": "EECF8CB43CEEF2B08B8789AFEC1316406C350173D2AC17F7E93BB211E34169B7"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro-raro.png",
+    "sha256": "703705254197E2872A7F58B19D6BEF2392069A4C18DF48EF438453F9EB45EBD8"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro-raro.png.meta",
+    "sha256": "D54D8B57EEEF2E6905E34607DCEE4860AE04B0DC273C340E41DB060B355CB886"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro.png",
+    "sha256": "1BD6FF7221C2CEEDCDF5A28CCA426B6903091EB62FD2B79CC9CE2E3BCAE9680D"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\ouro.png.meta",
+    "sha256": "449882106D881CDD37C4CA061EC45B1939D0AE95917706AD2E26328E256F0AAC"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\prata.png",
+    "sha256": "5F74C8932086EE86992FA4E673C6817C9A954A85A7679798031DE29AD3D83811"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Cards\\prata.png.meta",
+    "sha256": "2A7442AE4D9B65160E65B19D653A0722153E74D2C2BF20A76DA5FA5E81EB0B39"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\andersen.png",
+    "sha256": "996AFDE5B4ACE2B49F849B25DE9E282AEA3AE7E8B751DCB64610A429A88028A4"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\andersen.png.meta",
+    "sha256": "AA4179AD8A6FDA3C4E298F4E66AFA828D55282FE87882C5C360526AD1015BBF1"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_0.png",
+    "sha256": "833D068FB4AD88A484B79C56BDA7FBB37B594C659C6BED2F286FE61223D67B46"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_0.png.meta",
+    "sha256": "EEED8528998F4608DF9963AA92F4C39D0487F8250CB34E15C0F2610605A4D7D5"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_1.png",
+    "sha256": "8B88053939D04F0ABE8C8F5DA7F2693B0325C06F41EB90308948C71990E4B8BA"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_1.png.meta",
+    "sha256": "C3D55E22BCD32F5520A64FFD2C380B2840747F068E4D4C36ADD1169ABE79FC12"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_2.png",
+    "sha256": "7DD2EFB8D981ED2A8F74F8938D119B2AEEE5181A0D75C3FAE09DF84ACFC58085"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_2.png.meta",
+    "sha256": "2904853E2C3377720F4B63FCEB245650E9A304D952BBF3C7AC12914F842CA571"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_3.png",
+    "sha256": "EB235A8430E21F8C56340E3932E2E0A8365E18D5E80E6B148387AD9327E2C78C"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_-2UOMgBVEYIE7b_3.png.meta",
+    "sha256": "9BFFEF1307423B1EF4E7DE68314F327CF74BFD6AAA18F2540D1C4646D4A9773B"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_IbS5wp8yCwQ4JF_0.png",
+    "sha256": "C790A09AED935CF65F2C4FB963BB2444A17DA4ADDEF7A59C489B0656448A8525"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_IbS5wp8yCwQ4JF_0.png.meta",
+    "sha256": "667B215D5702D1F8395B4E60F81803CFEDD07B13A1AE3F0101290763C4C2D4BF"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_IbS5wp8yCwQ4JF_1.png",
+    "sha256": "30DD010E32C08DCA1EC77765837044861CCDDD6811360381F4FE9D9A7F904013"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_IbS5wp8yCwQ4JF_1.png.meta",
+    "sha256": "3891D10D2FF46F3CB7F3000310AE573FDB09E19C155BDDDA8D9712C3E2A1DF2E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_knpUnyHqC5YBMw_0.png",
+    "sha256": "0AF2E2997BA22FDAA63F7FD507E5AD37947500DD589ED92E980642040806AF89"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_knpUnyHqC5YBMw_0.png.meta",
+    "sha256": "3E95658877DF2022BD38302A5AF1A23DEB0ECF038DD350E810AA8FCC7E47EB26"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_knpUnyHqC5YBMw_1.png",
+    "sha256": "3294E7AD42399190C976FC3D5F4692BA9AD5868DD055B5C9CC1C5D672812A4AE"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_knpUnyHqC5YBMw_1.png.meta",
+    "sha256": "FDA3BA32E86B43D27AA15C373E283DC103E7DA5BAA049D008DA63084FB15D7D8"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_onEgFwdgKXt_OG_0.png",
+    "sha256": "5D9721C02CF1D08AD4895BF6E880FEFAB156537275E8E022850613348218155D"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_onEgFwdgKXt_OG_0.png.meta",
+    "sha256": "16F0799A1D548A2B6285843F3BE65D1C6E7336C583D9EE0AB00D81B4CC334B36"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_onEgFwdgKXt_OG_1.png",
+    "sha256": "20BC5103B6AAF1A2C862A6BCECD8B9B0CAE3EE10012F3BD91843FC2BFC48E870"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Characters\\VeniceAI_onEgFwdgKXt_OG_1.png.meta",
+    "sha256": "A0684223846F1F649EFB84A296222C4BC16F6DA9DBF400C98EC3D3D344E1CD92"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium.meta",
+    "sha256": "5D6501316AC761BB061E28BF0E5227600D96B9BF10C4F4202207AAB965F393EF"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\DeliveryReport.md",
+    "sha256": "96B4AD45FCD2657509B0DE6CFCB1027E07A2C43AF496BA617B92BAF8E107E51E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\DeliveryReport.md.meta",
+    "sha256": "0DF982C54C70D9F8BCBF2526272DA55FED9C3BEA7DE1A903F17E55D47AE0D0D1"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\Fase7I8_VisualRebuild_Results.json",
+    "sha256": "22981B50019FE8B6A477227EAA4DAE4C8DAA5E4DD6C0FDCFC312E3F2D916733B"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\Fase7I8_VisualRebuild_Results.json.meta",
+    "sha256": "ACF6B20321F8409BBD88460A13B967C18C9B1CCB8BAA63B77AB50F73843717D3"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC.meta",
+    "sha256": "96D3C383802858FFB6F9C2272BEADED783082B38D3D93711222EEEF086AF52F5"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_ads.fbx",
+    "sha256": "2DB095811408F28D89A9D04B2A9B4D0C507A8C06FA3D5D00966B4832675FDAD2"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_ads.fbx.meta",
+    "sha256": "0411534134A37EA290783CDEE9922A474B3EAFBA6D8653480B16B8D55D635CA9"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_field.fbx",
+    "sha256": "6F277579F70ED106CCC1835ED78B5D938942A157B8F0CBCC418E72296AD2CE73"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_field.fbx.meta",
+    "sha256": "388EEE02CAE7554B8EEB6AA95C84B460BE9BDEEDE184C2E3018228F7BE697CD9"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_goals.fbx",
+    "sha256": "06BD21186EA51C178AD2AFF86A8E4C9D48BE5628E33B4B76268FF52E725B42CC"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_goals.fbx.meta",
+    "sha256": "9D645B3959048EA8FCC5E4EB8498275A40D22C653743DAFB2383861C1FC97262"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_lights.fbx",
+    "sha256": "423215DCD4C2D72DB778C7354713A8FC669E31527CE70A9B17DB74E78C2B2428"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_lights.fbx.meta",
+    "sha256": "6C89158F7A003CBECFC424501D354AD4928492458391C87D4ECB541D029016AA"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_roof.fbx",
+    "sha256": "761A91B33602630BC95963B4391F14CA665497ACADF4045FC0A24804BBF4D1A4"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_roof.fbx.meta",
+    "sha256": "1695B13491C0A15F8BE228EB57AFE94FF2312FEADD087843A969A9B876BB5869"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_stands.fbx",
+    "sha256": "DBB4D2A63BE7CB85CA452663A454DF7DD84536EEC00A038D046D9E82CBA3399E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\stadium_stands.fbx.meta",
+    "sha256": "3895B67FEA722E8E6A345AAE2E29B1A62D1043E43E023C3AA22D2EAA239F5E90"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\Stadium.prefab",
+    "sha256": "2ACB4C2C842F97687F3E84797F442D177FF5BB471FC2148C7C2E182F8DB9CE1E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\Stadium.prefab.meta",
+    "sha256": "1B1793FC80F61EA11E9634BC0BE20330711129793A76A7AF32CFDBF0955A663D"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials.meta",
+    "sha256": "4ED9551A6A3FB82805277D895BB6904CA4D7C1EEA598A41D346E00C2822B5FE3"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models.meta",
+    "sha256": "A8E8B144AA3C3F33D4759046103E776A2D26E1512894119BCF0DBA7E67AFD810"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures.meta",
+    "sha256": "CC29D63AC0129A927329781856584476EDE363CFE9AD87E8D8C300E4D9178911"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Concrete.mat",
+    "sha256": "60B45EB49B55242DE6DDA93689ED984ABF5353F2D452941371D4AEF7FF0E03A2"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Concrete.mat.meta",
+    "sha256": "813BA39F6B42E1D27864CA8A779F55216F2822DB69916D5E3096DFD03FC296C5"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Grass.mat",
+    "sha256": "C8AF1F4D859E783A7628A9108545BDD377E186B9D103B7E032C8E5BBB87738FA"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Grass.mat.meta",
+    "sha256": "903A29A1C73D4CD37D68C0C60EC3465376495B1F1C3CFB266C3E8D511DA4B366"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_SeatRed.mat",
+    "sha256": "0D5872DA149129908CABEBDC35A7BC971751E10F0D44A10F3E67425C568B00C8"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_SeatRed.mat.meta",
+    "sha256": "0F125F1930CF0CF899895ED436B09DFB9D4CDFB8AAB087AE5A3B30B0DC6CB60F"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Steel.mat",
+    "sha256": "3B172C39E8963A16E3975C343445640793BA410AD7A99A256251A2E259C25611"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_Steel.mat.meta",
+    "sha256": "9ABD2B1E603DEB41CF548014AC9158E596D176BE12F8C3BE4C7B835197F626E7"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_WhiteLine.mat",
+    "sha256": "4AAAACA0CAC6D4BF143DFCCE89795124AA04F58C8987FC44F9B46EE84E084682"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Materials\\Mat_WhiteLine.mat.meta",
+    "sha256": "690A33A8B3FF75330794ED9ECE844825452ECEC019112D68E6149BDE46BE00AA"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_ads.fbx",
+    "sha256": "2DB095811408F28D89A9D04B2A9B4D0C507A8C06FA3D5D00966B4832675FDAD2"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_ads.fbx.meta",
+    "sha256": "47C230812FCB708314BF0DA6A5F341162E70F6076CD5DC26461A53F792CC5BFB"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_field.fbx",
+    "sha256": "6F277579F70ED106CCC1835ED78B5D938942A157B8F0CBCC418E72296AD2CE73"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_field.fbx.meta",
+    "sha256": "593D690C14A9352A88CDC629B41F802BC1DEA10BE125794E861F30EB74C7F805"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_goals.fbx",
+    "sha256": "06BD21186EA51C178AD2AFF86A8E4C9D48BE5628E33B4B76268FF52E725B42CC"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_goals.fbx.meta",
+    "sha256": "22FFE588F4CE2E3573B54FA0A57525AA9110D8D06E42AF528829C32F08A8FC08"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_lights.fbx",
+    "sha256": "423215DCD4C2D72DB778C7354713A8FC669E31527CE70A9B17DB74E78C2B2428"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_lights.fbx.meta",
+    "sha256": "4307CB9578CF9FCB681D618488B4F6B393826B615FC8D6789ACC1E9CEC2E9590"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_roof.fbx",
+    "sha256": "761A91B33602630BC95963B4391F14CA665497ACADF4045FC0A24804BBF4D1A4"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_roof.fbx.meta",
+    "sha256": "175979BCC065D1679F6F576BC36EAA18007F056DFDFA8C59AADF09ABA1EE1151"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_stands.fbx",
+    "sha256": "DBB4D2A63BE7CB85CA452663A454DF7DD84536EEC00A038D046D9E82CBA3399E"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Models\\stadium_stands.fbx.meta",
+    "sha256": "A74A4567E56EC77004B3F0906F50EF57453C3C830B440277D7881DD78041FD48"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_albedo.png",
+    "sha256": "482FED7AA650C25F249548116DAB23D1F6BA28DDD9D37D62C81B3A161AD89CB4"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_albedo.png.meta",
+    "sha256": "C34D5651D0F21BF87DF00EBF753C050EB4E0262D82D20E8F7F466315CD4A3675"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_normal.png",
+    "sha256": "CC6EEA6722348A212D607F9ABFC0FAB0908DE2B7B02BB0F237AEA8CA7BDA10C6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_normal.png.meta",
+    "sha256": "F96DE3669A47664A4539D8033816AE581EAA40790BEE859995E5A5D913B32248"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_roughness.png",
+    "sha256": "C4338E73A71BEB40A4E0213D7AF36E73CE88A2CBD4EAD2422181E64D58EB8F95"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\concrete_roughness.png.meta",
+    "sha256": "648271B88E3EF61E3004576A66B700FF5F4EDDEA3CD2406CB8E378EDB532DD6C"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_albedo.png",
+    "sha256": "D242F70DBE29B8BB61479451EE01AD280B795B8DBFA0770EDC599961574FCFD4"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_albedo.png.meta",
+    "sha256": "C732B618DC4A33D4DE52DE2E630BBC12B9F8B245101F8CA7198F609767C5F898"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_normal.png",
+    "sha256": "7EB954CB5C5951F7F58DB587E1DEE6079A8B9A164A847C5F6D7F995A64927314"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_normal.png.meta",
+    "sha256": "D88DB7385D420C60D0DE7FAA6F5A3CDC0BF93AA67AD5ECAFA33530A408FB458B"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_roughness.png",
+    "sha256": "CF12A915D7CF587804EB6463B307AE168E1D094A36F0B08297A9A1B53B6D0E37"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\grass_roughness.png.meta",
+    "sha256": "EA1DA587BEF905BED7CB3D5892BC7E8E7D8964746F6CC43ECFF436614113F2E6"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\steel_albedo.png",
+    "sha256": "AF329E85E41C4BBE1FA1C9CD5E8B2F04F7ED0144AFEF76E67D29A0CF3A0A3F23"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\steel_albedo.png.meta",
+    "sha256": "9D11A2F879BBA3D6B4A72821E331699ACBDC541D51562A6DD51F45D2262378EA"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\steel_roughness.png",
+    "sha256": "D61538633180F541648A7A81952F5E34922CED17F54E736A3A1FE29BB7ED6A80"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Environment\\Stadium\\MeridianoFC\\Textures\\steel_roughness.png.meta",
+    "sha256": "20F4E88290117B63D861D9736BBBA57D2F5917E5F55927925A2D9AE77F37F12F"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Materials\\StadiumMaterials.cs",
+    "sha256": "4389F8526521E1E2BEA400DE0732CFBBA3E361F7047AC63232E6B264F94F387A"
+  },
+  {
+    "path": "Assets\\Game\\Art\\Materials\\StadiumMaterials.cs.meta",
+    "sha256": "3ED166AFE3BACFE66C4538DE41AA3AC55CDC19760560D0935DC8E424AEC90C19"
+  },
+  {
+    "path": "Assets\\Game\\Editor\\StadiumConfigurator.cs",
+    "sha256": "022D1034FBD97F749879ACFE5639FF916034C37F7CAB07F4AA958BF4981BAC60"
+  },
+  {
+    "path": "Assets\\Game\\Editor\\StadiumConfigurator.cs.meta",
+    "sha256": "B2280BDD625EAEBA42B3F0BDB1A3E3D9F67B722CA1C4B460B69D71697C5650A9"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Cards.meta",
+    "sha256": "4E63670174D387DE6748C08A61B6430116DBA9CA570915F8C5D2658ECD6BFC73"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Panels.meta",
+    "sha256": "725466A621AAA4800F88B8219213CAC33660AB4766A0B56B370C90FC46261EDA"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Players.meta",
+    "sha256": "1077EEF42863FE13E8D24843491C1661FF01B74334301B51DC2BB41D54A4E774"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Stadium.meta",
+    "sha256": "1C097D7FCCB4C23FF95D5A6A6510CB6DEEA09FB050F3BC094D1EEF392C5EF071"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\UI.meta",
+    "sha256": "DEC0E0F2A4403E6D658F2804189C47C29CA941ECC076D4A15DF210ECAFAD985B"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Stadium\\MeridianoFC_Stadium.prefab",
+    "sha256": "32496D9B9BF0534CB722AD898FA8C00F8E484FED37FA2198E292443C4F007A7D"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Stadium\\MeridianoFC_Stadium.prefab.meta",
+    "sha256": "63F6219823A45CAEFF099C796C2A96C7E8D21B70A401CEF841643FF8799C48A5"
+  },
+  {
+    "path": "Assets\\Game\\Prefabs\\Stadium\\Stadium.meta",
+    "sha256": "65480C579D3FB8682741B574F9B72809CEA8E7D05B0DBF0081E606F9B4687808"
+  },
+  {
+    "path": "Assets\\Game\\Scenes\\Main.unity",
+    "sha256": "07FCE8B04804DDCCB3026DB5B43D8DC41BA138E49D50D36A5C24877081EACDCA"
+  },
+  {
+    "path": "Assets\\Game\\Scenes\\Main.unity.meta",
+    "sha256": "B5815A6B12AFAF810577BC89041C4CE46516C7CD6609693F8DB616F8E5584D80"
+  },
+  {
+    "path": "Assets\\Game\\Scripts\\Core.meta",
+    "sha256": "614766FED9F2060104CB517A0CBB9B1E1FDDD8E242F4EBAD77286C3E9AF8574E"
+  },
+  {
+    "path": "Assets\\Game\\Scripts\\Data.meta",
+    "sha256": "660BBCFC20E89745F72FACF33F2CED212AAE51F05C42AD607B6CE75AE3059E73"
+  },
+  {
+    "path": "Assets\\Game\\Scripts\\UI.meta",
+    "sha256": "5F010A7C01F834FE86BC23D53A2F43F2E5C12FC3FA5775D35FEBFBF892CA477E"
+  },
+  {
+    "path": "Assets\\Resources\\AppIcon.jpg",
+    "sha256": "D67A74A4209FA7BFE0C584A66AB8A670AA028112BA38E99B7A1FCABAE2411FD9"
+  },
+  {
+    "path": "Assets\\Resources\\AppIcon.jpg.meta",
+    "sha256": "244BAE8E03C157C55A7E2E75BB5341FE0B81CA272BAADDBF2C181815D13B3650"
+  },
+  {
+    "path": "Assets\\Resources\\campo-meu-time.png",
+    "sha256": "0718B563BDA77493A616A7F9CBA625314A00DFFE05766C46687905B059F077BD"
+  },
+  {
+    "path": "Assets\\Resources\\campo-meu-time.png.meta",
+    "sha256": "D1DBBE2D549EB4D2015581452DEF050E7A624FA3A28F00420B456A5719A3A9EF"
+  },
+  {
+    "path": "Assets\\Resources\\cartas.meta",
+    "sha256": "2B80E93213206710A3EEDA66D8AE84EB31CB76754A3EED378E6A5FA6BB11A661"
+  },
+  {
+    "path": "Assets\\Resources\\Controls.meta",
+    "sha256": "3B46D5E48A2EBAAA4B8F2D7B33C8D327D74465A303BC587A6F92B926745183AE"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts.meta",
+    "sha256": "6D0A50C47C8BE392FBDF51A1EF133D4F643042FCBC9BFB4C3BB140C14D774364"
+  },
+  {
+    "path": "Assets\\Resources\\fut-coin.png",
+    "sha256": "82D9967DC9FA1DA93DD82709B8AA79F91D9AE2351508FB28FE659EB9D7FD1DCF"
+  },
+  {
+    "path": "Assets\\Resources\\fut-coin.png.meta",
+    "sha256": "08F43813C2BB0BCD0361084A864A90D503A703B8C8EA7B49D3310DC9CDED2DC9"
+  },
+  {
+    "path": "Assets\\Resources\\fut-points.png",
+    "sha256": "507B6A06ED0BB6003EA737F11B87F4B505AC8327000CDF40CB5BC3ABBE088885"
+  },
+  {
+    "path": "Assets\\Resources\\fut-points.png.meta",
+    "sha256": "1214D23092B360712B43507B6E649CE6ED699ED8D3AA2FA2DBA507C6F8F6CA9B"
+  },
+  {
+    "path": "Assets\\Resources\\game-data.json",
+    "sha256": "B4F22634099CD995EF993AC9A6DAD1D7AAA1C83079720A24E957A551B71DAFE9"
+  },
+  {
+    "path": "Assets\\Resources\\game-data.json.meta",
+    "sha256": "03D5F6A5FF2F1A074F408DC5F267295FAD5D609887D23E3653DB71907EE9A6EB"
+  },
+  {
+    "path": "Assets\\Resources\\gema.png",
+    "sha256": "8F3148E39978B42C77F74F81F2DEF43C8DBD34923581CA11E9711037873E2404"
+  },
+  {
+    "path": "Assets\\Resources\\gema.png.meta",
+    "sha256": "28EE5334E02A64D1AD00D7F4A9E91325DAEB248012FD600973A05707A1CC68A0"
+  },
+  {
+    "path": "Assets\\Resources\\Goalkeeper.controller",
+    "sha256": "3764F853FBC1D165974B0A9E964B388134CA74AD486AF62677280C9E5DC7A509"
+  },
+  {
+    "path": "Assets\\Resources\\Goalkeeper.controller.meta",
+    "sha256": "A00E86A47A8A2E350B9099E38CD8E5B438600E8025F4A5BB36898042065FD0BF"
+  },
+  {
+    "path": "Assets\\Resources\\Goalkeeper.prefab",
+    "sha256": "336FD814EEBBADEADA93A3CB16ADD0D9A336D71DA8735959E0E4CAB9233A725C"
+  },
+  {
+    "path": "Assets\\Resources\\Goalkeeper.prefab.meta",
+    "sha256": "68BE06B8501FE961DA12881DE7A77AC1FCEAEB3C3266EF15477207F77A58B033"
+  },
+  {
+    "path": "Assets\\Resources\\Menu.meta",
+    "sha256": "AF65420B875B15E92C4A1CB1E6BFA4B3E2B7BF6871205EC1EA4A47860BC00064"
+  },
+  {
+    "path": "Assets\\Resources\\Player.controller",
+    "sha256": "06B20839145EC54C34B89DD93FFEF23389A4CD3BE062EB1773F09A13FF531EED"
+  },
+  {
+    "path": "Assets\\Resources\\Player.controller.meta",
+    "sha256": "F18517974D47095400CA9359AFBEC18B2C042D9DB85BF5DC50BDBCA71DDCD6A9"
+  },
+  {
+    "path": "Assets\\Resources\\Player.prefab",
+    "sha256": "2107C2117749147D3C56B808CA127798CD853487563ECE44B1AD154DB0A8297B"
+  },
+  {
+    "path": "Assets\\Resources\\Player.prefab.meta",
+    "sha256": "9124108FFB393A88D5828E73309538F8244AC4097E62A5568A4DB31F4F870FB7"
+  },
+  {
+    "path": "Assets\\Resources\\Splash.jpg",
+    "sha256": "1B8B1E1D8341D391D52F3FF56A586DF7C3EF25AB020BA950C6AC9FE12F5D01F2"
+  },
+  {
+    "path": "Assets\\Resources\\Splash.jpg.meta",
+    "sha256": "3EED005F4C4F597AA1779EC11A0258BC0725D64CDF85C42E58996C1636213912"
+  },
+  {
+    "path": "Assets\\Resources\\Stadium.jpg",
+    "sha256": "1BB5237218823AE1EB5801135733FB6B71CFF8244C3C350F5476E44007D82365"
+  },
+  {
+    "path": "Assets\\Resources\\Stadium.jpg.meta",
+    "sha256": "3D0F5276B2FFC963A1B4F7613BCDBEC39902856EDEC5AD8FEAD49C576919755D"
+  },
+  {
+    "path": "Assets\\Resources\\Stadium.meta",
+    "sha256": "EC4C2A4BD9DA62EBE1C09DEF9204016E08A80FD2C940F38E6BFD78991F247C82"
+  },
+  {
+    "path": "Assets\\Resources\\ui.meta",
+    "sha256": "54E8B77C36B3B107721A2B1AE8683ADE8F4B7A0D05CBC200827533EEDF9890A1"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\bronze.png",
+    "sha256": "21F038E4C6D5A691D6000E8B6A06D0C0FD486ACD0298F31389D729B9A81498DB"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\bronze.png.meta",
+    "sha256": "156BCCACEDA4552A97349167FCEEC16EE0CDFF1BF3877B4C4FDF745694F04E19"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\elite.png",
+    "sha256": "6592FA4F9AFCD5689C3788F28C2A9319CC2851D07AD84A5D568A218F74642671"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\elite.png.meta",
+    "sha256": "101F5DF9A7BD5F91B2AEB1ECDFAC0BA1F92A61626206BCEDADC57475712608D9"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\idolo-comum.png",
+    "sha256": "2494B3B8B1D3324530F0D30D10F7F14F9A0F109EC3DD4A7E1BE7F5BB78BA7C49"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\idolo-comum.png.meta",
+    "sha256": "917B24DF791FA19EDDCA5CD5C10FB3C88200772A572F12F3BBB20DEA04DC9E60"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\idolo-lendario.png",
+    "sha256": "98F937E2BE32242AEFB1E37AB99E0355EE4EF8F026732C0F3A489F54FAC61860"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\idolo-lendario.png.meta",
+    "sha256": "FED58A7A796A7AEC678092E91458179E38A3B43EEAA419C4187278C3564883B7"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\lendario.png",
+    "sha256": "F7E617EE8E86B171DAF00C44E01F2643C386693D105101D3C5743F441ED998B6"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\lendario.png.meta",
+    "sha256": "32A1F1F46E35281F93CBB500B8787D33C5461B223588E94E5991B641A660284D"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro-classico.png",
+    "sha256": "D7CAD2E963A0DDB929D9EE751C96FED81A5A760A150468ACC36D1177E4496A9F"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro-classico.png.meta",
+    "sha256": "5701D5A5DA38F7C95478B484CBA870144C89CD38E154059F234314A4EE5BBC78"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro-raro.png",
+    "sha256": "703705254197E2872A7F58B19D6BEF2392069A4C18DF48EF438453F9EB45EBD8"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro-raro.png.meta",
+    "sha256": "5B87F2F322F7087CA6FF20806E2F10F4A1A9C1E3F4EE0F9C0CDA6370DEA10E48"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro.png",
+    "sha256": "1BD6FF7221C2CEEDCDF5A28CCA426B6903091EB62FD2B79CC9CE2E3BCAE9680D"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\ouro.png.meta",
+    "sha256": "167F8EE2090F3B22EB18EC4B8BC83DCEFF21D8F032F62F67EEA2BBD574A8B1DA"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\prata.png",
+    "sha256": "5F74C8932086EE86992FA4E673C6817C9A954A85A7679798031DE29AD3D83811"
+  },
+  {
+    "path": "Assets\\Resources\\cartas\\prata.png.meta",
+    "sha256": "764C611D89911759B8C164DEFE463FBD632DCDFF4E5B7C3F631F64C6F7950399"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_chute.png",
+    "sha256": "239621892F1AF21402951DEB01095B3289EB579171072C96D0EFF944194F5EFC"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_chute.png.meta",
+    "sha256": "045385084B6E737AFBB83C9F616F59917D1076A2AD0F95F574F31E2ED7106C73"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_drible.png",
+    "sha256": "302FD58447A174614EB88FB1BF0B0189E7B4B2BAB4CE3F20910DBB2584CBAA20"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_drible.png.meta",
+    "sha256": "A0AC0A0B1A0B9FBCB50FFAD537CBB6404F24CA838EE282BC641854E98F61C4A0"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_enfiado.png",
+    "sha256": "172E0542D1D16DAE13B36E84AC0C9D1FC6A65D0D6A689D9BB74B6BDAD632323C"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_enfiado.png.meta",
+    "sha256": "33BC8F4F545F55DAE6D468E45C7E5A107C10C168F0756C901EB5C4927A7ACAD9"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_passe.png",
+    "sha256": "556068F64DE5EEBA630C93A323ABA97ED843DBAC2313BACDEB086DABC5B69DE8"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\botao_passe.png.meta",
+    "sha256": "6AB591D848B46DC17CB5B7FBD3F479099E286768DCEFAF5773B3DA9430F7F5DF"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\joystick_base.png",
+    "sha256": "C2CD564274CA98E075EEFD66764CE9F2BB305EF4659FE58CCE624178E72D40A6"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\joystick_base.png.meta",
+    "sha256": "0540DF78549C75C2517950A3AD57E2345E956CD095EAEDFB6A38B80E88DF6890"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\joystick_pino.png",
+    "sha256": "F49A46A6073416AAC08336C12E18883631D901C706FC63422D6A640286A192D5"
+  },
+  {
+    "path": "Assets\\Resources\\Controls\\joystick_pino.png.meta",
+    "sha256": "BD80485D4712318AB28F2C27920EC2125C428C50A2599F7F08C5054F300E8231"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\BarlowCondensed-SemiBold.ttf",
+    "sha256": "7B619D14BC2327509A9EF32B0890F709626F7ECC9FF61191C2A4314C5499D2D9"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\BarlowCondensed-SemiBold.ttf.meta",
+    "sha256": "C9236C5826E5622D2F27C6903F7106E65192FE4513D15D77B1FB90A73DB55734"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\BebasNeue-Regular.ttf",
+    "sha256": "08E4623805102D819F58601E46E345648846075E363B2CEB23313C2D1C83EC73"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\BebasNeue-Regular.ttf.meta",
+    "sha256": "6F64ACA139264217BB592827D73644727AC1206B0754B8E03AE30A2649C7F368"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\Oswald-Bold.ttf",
+    "sha256": "5B38C246E255A12F5712D640D56BCCED0472466FC68983D2D0410EC0457C2817"
+  },
+  {
+    "path": "Assets\\Resources\\Fonts\\Oswald-Bold.ttf.meta",
+    "sha256": "6CBECD8DDF7B0B531E4BC25A81ED95DBFDD97C1D353A0D081CFB58C9E407A4C7"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\ataque-contra-ataque.png",
+    "sha256": "A427964DE8B5574BA982D28F0D9E159DB7A1B8C7612EB93CDF3295E4C2F68595"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\ataque-contra-ataque.png.meta",
+    "sha256": "C62A0CD541D3A43B46984D61854AD8DF14F60F80EAB6BDABBA966AF76C3166D9"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\divisoes.png",
+    "sha256": "E25FE4312F570C0E7EF077B6DD297EEA13F4781637E82FB26FD317E540935D05"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\divisoes.png.meta",
+    "sha256": "0DFC047E27B3BC70F2A2144B6744893E696427633E5FA8F3EF28E31F2D026A2B"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\eventos.png",
+    "sha256": "D4BBD163B557A6276D3414F6470BBDA335A8B7FEDF21A9BF8550A233A5536E9A"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\eventos.png.meta",
+    "sha256": "BEC6A5FE6DEB40FC290D554B3170DA9C427F058D1E16F62DF876FE260EB8A3E1"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\fundo.png",
+    "sha256": "18A31FF348474E4610DBE5204F4430971D95ADCC524BAB63A9A7CC0BADC4F553"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\fundo.png.meta",
+    "sha256": "BAF783E7AEFF1381CC1E620AD12E2F9D651BA8829816CD8E0322B4DD78215770"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home.meta",
+    "sha256": "FD162BD27AB3515B32E7D81FE6D7C4D9993A7DCB975AE338BB8CCCEECC070567"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-atividades.png",
+    "sha256": "97E481038DDAEDBBD1D517F1E4F4629D08D78F099DB3AC19B1F1ACB695F183AE"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-atividades.png.meta",
+    "sha256": "C86227966ACBC9EB85622E341210C4F775CBA3A77A72CA3389348ED64A0A404A"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-inicio.png",
+    "sha256": "F458F4262A4B2F98C9C2E02BE53CC9EA8AF1143C5C5E87A5C10ECB189F2F67BC"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-inicio.png.meta",
+    "sha256": "1E320B2B9FA10E9AF00CCFF9F91E8D8D95F1C83B994937A7553A2AE55D02940F"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-loja.png",
+    "sha256": "9B3A0C1B9D777EC299B69B60C0ECBE016FB003DC848213A65CFF7B74CB6B732F"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-loja.png.meta",
+    "sha256": "6B0402D13AC6722A9124EBA26AFB197F5C9C46CB8ED5875CCC8BD81BEA479B6E"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-mercado.png",
+    "sha256": "740493436B383946C09383D6C7A4489993F03F2FB0363DB24D062407B4DCC52B"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-mercado.png.meta",
+    "sha256": "BE5F1C820CC0A50BE9B111A3E8043503FE9DD796A1EBAAB591000D305228C452"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-treino.png",
+    "sha256": "D8AD6A7D7A4C27BD9FAA37298B894CC8BE42F4168822A48C6ADC190A0164C5B4"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\icon-treino.png.meta",
+    "sha256": "2255E6BBD1F3C22B7EB800A26248983B7B2939335FD536C1FF6E6E3D467B6BDA"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\jornada-do-clube.png",
+    "sha256": "8F84A0F293E57E78DBEBA09A50E01AB6016BA16509C5EA8FC905A8E8E43DCB62"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\jornada-do-clube.png.meta",
+    "sha256": "F5CF39C3B1EBD27B2E1892B0FA94A4AA287F16C4E78C532A6DCE7EF03C863FD7"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\logo-time.png",
+    "sha256": "CD29B132F1D4076D9A5C739BD36F768D1B526C6B375B8BB4A9FF9C5E63BC996A"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\logo-time.png.meta",
+    "sha256": "8235CB9459193072522DE23971E58FE5EE96B398BC85431673835A26F15383D5"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\loja-do-clube.png",
+    "sha256": "6FF9730BEF69DC7E8D79FE4987BBCC0772EAB2ED8734EA340379BE6FF6D10810"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\loja-do-clube.png.meta",
+    "sha256": "033B47FF3FB6CA9A850B3876A51AE1A8F53F7EF4BC11C9757D36D2A08F69FDB8"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\meu-time.png",
+    "sha256": "29BB36F60BED072649A149ACB46A4DDB24B14BBBC5ADA6332ACEF78E65338C46"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\meu-time.png.meta",
+    "sha256": "8933775A425DAB3D3BE082E9A1DDAF375298FAD5F4324100CA0429D0465D3F5F"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\onze-contra-onze.png",
+    "sha256": "D3010B75FAAF524596C315A81924BAC9BE6D36C2CF8281FEDD2D93F3809730C6"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\onze-contra-onze.png.meta",
+    "sha256": "55C454C67849C55F43E4DA2DB8F657B7210D3D02E00F612E95E15589CD7B3886"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\pacotes.png",
+    "sha256": "A426DD69A5156333840C47B65A61DE51F9122549DE07B044DF9F7528D27B0BF9"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\pacotes.png.meta",
+    "sha256": "50275ED7BE5520DF3A48F4246C4060F0DB0A9F03DC2CF7A582E6928F99327449"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\ataque.png",
+    "sha256": "F75510F542DE5B1462FF5445FE2B3DDBFEF6FBE2C3EFCA50BA77C670E6B7E292"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\ataque.png.meta",
+    "sha256": "C20703A382C64041C6C08A243A5C4E567B126D6F2CAD1126DDD2F95A15E00A72"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\bg.png",
+    "sha256": "FE098B223186AB8479BC5CEC8535CA60C006D8FAF68D449C936C58F84974842F"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\bg.png.meta",
+    "sha256": "EA90518E4AC01B8D3914761B0BF58F0AC8BA79670849BE1D4077C77C7C78A1FB"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-a.png",
+    "sha256": "24AFF343B848A172A17877F35D28D83728486F828984D028407C8255EB66B86B"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-a.png.meta",
+    "sha256": "3D55189E29DC629C7ACCA6B4F9FEE99993D6D4B23A71BABB63BE6E3723AB47CB"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-b.png",
+    "sha256": "CE1A7BCF14E58E1E4A97457F01B1E8D2B6A4DA436B2FE6F382819CBFA56E7024"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-b.png.meta",
+    "sha256": "DA84D56A9BFB0543E71964315E5163B03BED3C4F75B9C3A1537EA6ED6B2D08B9"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-c.png",
+    "sha256": "476067AE713AC91F1A585121C90BD4BFA5CC93918BBC3FB5272CADACDE63EF76"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-c.png.meta",
+    "sha256": "10B567A7FE5F3BC24E110B6EA1DED2FC6D5A069F9D635C39016925301393AB35"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-d.png",
+    "sha256": "9EA058841B53E9DC342CE8731E796F6039928FAF823B3626D078C27AFBE83B32"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\carousel-d.png.meta",
+    "sha256": "EB5187B118541E9D98A6F8C00BA00FDF9A7E652FD39644273BDD9BAC0FCF5A59"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\crest.png",
+    "sha256": "D26981CAD1AD253F58A2B5236A7E32AD5F186BBBA5A0F02712C261F24010B743"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\crest.png.meta",
+    "sha256": "01A57EB339547018905B765DC37D5EF0E344927DF4F764E975B7BEFF0A16D8A3"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\divisoes.png",
+    "sha256": "E71965514653912BE71A43E47492901443BA1201E9F724207E6DE9B892D5714C"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\divisoes.png.meta",
+    "sha256": "2A71B3C4FB15FC00651C13E1E560F75F147330BBC941393E9AB53375FA396B7C"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\event-night.png",
+    "sha256": "8361A74131B250DBF30E1A6D93FBCF7C4F9F78180FA46E560C3857BD19032A89"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\event-night.png.meta",
+    "sha256": "41EE3279525BF3841E4DD6931E1F7A128EA0D3CE0E7D2EE7D5CE1BDE3DA75006"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\event-trophy.png",
+    "sha256": "2D571DFE300ECE5871830DCF6393092E78F122651F6AF67B699E18524F5D4A06"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\event-trophy.png.meta",
+    "sha256": "8EA69921B6CC12D0B50E59FDE98656981EFE6899D96FF092E7732B883E33338D"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\eventos.png",
+    "sha256": "0AE1E6D5187869AAF054C2BEA46E7A827BEAB40A2CEEEAF139B845CA314F56F0"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\eventos.png.meta",
+    "sha256": "4A23D66B2D20E22B6A96F88D6BD082575755A75532D3C5C6284DD903DF316727"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\heroes.png",
+    "sha256": "D6C7DFB6FFC45010F07291485A6BB05579A2201ECA5CA9B045E9C36D5B34BFE9"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\heroes.png.meta",
+    "sha256": "366D8E0357B435C2D2BE3BCF90DB3818971710B1A30D5C89C8002D4950908CD0"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\jornada.png",
+    "sha256": "F77D830E53D487EC8D1497D4210926C1945876B5B4F78FC3C8FFEE12618CDC87"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\jornada.png.meta",
+    "sha256": "5FA2806EBF6932DB3A3C94A8A787D1B1772B4EEFEC0680056FC66C9801B24BCD"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\logo.png",
+    "sha256": "BCF61112AACBAC388CB1D6A04E0CF7737867E65E434143AA629EBD8DEBA5DE3F"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\logo.png.meta",
+    "sha256": "78C3930BB271BC018E4A8038922BEEA87EEF53226766C985D93040F1E8A9D755"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\loja.png",
+    "sha256": "A0B92634DF5FF16A8E09ECFECA283F354DCDEFF419933A2AD6353AE299C71F1E"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\loja.png.meta",
+    "sha256": "590FA8EA92D5C7BE8D500B14579B1445C6485FA2D3B60E227E1D84D84BD17359"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\meu-time.png",
+    "sha256": "83F731E4E984135EC98270A641FE16C889D2280647522B5AA43E7F780F23FAED"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\meu-time.png.meta",
+    "sha256": "07A7E3E5DA543B64D399D1CF209CD4BAEAA8DE11DC7617D57B67255A87D8F113"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\mode-x1.png",
+    "sha256": "4323FDEED872C4DA857CECBF8251362C5240EA80406F91DC7A9C3577FD725A44"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\mode-x1.png.meta",
+    "sha256": "3F865461B1FE1558256E2F2819FE1A0CA89476BC407335804B0273AB78872368"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\onze.png",
+    "sha256": "86D2EFACC7A479C67FD83288812040E9DA085064201CCCE78E55F2A8AC0874E2"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\onze.png.meta",
+    "sha256": "67AA77067235A8F5E7CF6CDA1E2B795829D56F0B6C83C154A08322A0715DDCF1"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\pacotes.png",
+    "sha256": "1555B6EF0D99F48C75BFF08A2D7677CC5FAF7E63EFD4F17C6F2B554445E69555"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\pacotes.png.meta",
+    "sha256": "688785888153ED49895586357E8163897A868A9B6FF271A49C07D1F5D5C1E60A"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\symbol.png",
+    "sha256": "39A3E12CB94834F773366A9A33ABF07A28909D293DDA7D2CC98FCAC05B5CCBFC"
+  },
+  {
+    "path": "Assets\\Resources\\Menu\\Home\\symbol.png.meta",
+    "sha256": "72C1C57303036A9AE68D5641757352491CC7E75CC474606F9182A96150E36E92"
+  },
+  {
+    "path": "Assets\\Resources\\Stadium\\MeridianoFC_Stadium.prefab",
+    "sha256": "32496D9B9BF0534CB722AD898FA8C00F8E484FED37FA2198E292443C4F007A7D"
+  },
+  {
+    "path": "Assets\\Resources\\Stadium\\MeridianoFC_Stadium.prefab.meta",
+    "sha256": "6550F54CCD93FE18CF1576792AB633AE281E8C12FC67B639E74297A7DA802EC2"
+  },
+  {
+    "path": "Assets\\Resources\\ui\\chem-badge.png",
+    "sha256": "61B1DECFD332618FABF33E3104F1C21A6280C5933AE801330D0EA353B0D94984"
+  },
+  {
+    "path": "Assets\\Resources\\ui\\chem-badge.png.meta",
+    "sha256": "9DA63CB50EE6984A3D7ADB89904BA962A3C738B975BC732738C2E5573330EC81"
+  },
+  {
+    "path": "Assets\\Resources\\ui\\ovr-shield.png",
+    "sha256": "4ACC7ABB7FE9C3FCB1EE5F021806AD9F2C88E219F4C33E65DBEF87ABE3D695CC"
+  },
+  {
+    "path": "Assets\\Resources\\ui\\ovr-shield.png.meta",
+    "sha256": "9405885F2BA24AE9163203B306F0A41A7ED2F238E6A768F458C377D98B42B2FF"
+  },
+  {
+    "path": "Assets\\Scripts\\__TemporaryAnimationFbxGalleryRuntime.cs",
+    "sha256": "E22792FAF7EAF3C98063CA01F45BB7D0240AA5DB4EF6E241C7CABEF77F60BB31"
+  },
+  {
+    "path": "Assets\\Scripts\\__TemporaryAnimationFbxGalleryRuntime.cs.meta",
+    "sha256": "EC651DC24CE2F8210EC78684475BF6D3113E0FFA02A73A44547E6B9DE280A063"
+  },
+  {
+    "path": "Assets\\Scripts\\__TemporaryAnimationValidationHarness.cs",
+    "sha256": "8A453189CFF88464DC21F057025DF3AF568A2A47231DEC621ACC3092DA36217F"
+  },
+  {
+    "path": "Assets\\Scripts\\__TemporaryAnimationValidationHarness.cs.meta",
+    "sha256": "223F9EF3CCDAA11D1C26542A87214C0037ABDC125766F043B1EC54F9B82374F9"
+  },
+  {
+    "path": "Assets\\Scripts\\_Backups.meta",
+    "sha256": "50FC54E0B65EB189E4489A4173138F5C3A01C2500D76079814CA48194885B94E"
+  },
+  {
+    "path": "Assets\\Scripts\\BotaoAcao.cs",
+    "sha256": "EC10CEB4C68164581B25A12C654402FFAAA520472F1C023BC6741D4B041A0EAB"
+  },
+  {
+    "path": "Assets\\Scripts\\BotaoAcao.cs.meta",
+    "sha256": "7F7A55934F79D80E368A54D1ED8BC3A57EEECAEE6FBDBD2597894FE786EAE951"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Actor.cs",
+    "sha256": "9BD9089D16D3D88FF09A26A8A09723EACCABE417FEEDCE1EDA6B2A24511F4608"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Actor.cs.backup_phaseB_20261228",
+    "sha256": "EDD2540B8DE7227FCB603FB024FAA76AFB6F4B0346DDA22A734E80955EAA6DF4"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Actor.cs.backup_phaseB_20261228.meta",
+    "sha256": "7CA01772AA6CE5222A8EDF8E0868123201786C35998D3708D6623064990926DF"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Actor.cs.meta",
+    "sha256": "EBE4C1E7BEC016226B86D076A07103537656A92EB8C56F4AB454B2A175624C14"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.AiTelemetry.cs",
+    "sha256": "CD223ED6C9F998EBE72522A70EEB6E6769CF91DA0ACC6D39BFCA770B6C144250"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.AiTelemetry.cs.meta",
+    "sha256": "32B028FF55C95C9EC948EE5D60629DF88D89DF9238C22C704D19E6227CE5CF1E"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs",
+    "sha256": "1816FE478502CB7425D380D8F06A60ECECE7181736B9EB9E1D7ED57FEE14B43D"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_input_test_20261228",
+    "sha256": "E0A8A455954A59CA16D1F0E911B076D183B63C6E0B81602A13047B72D821E7C0"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_input_test_20261228.meta",
+    "sha256": "F9AFD16796C514DB80F195AA3445A54FC63EB1F1F3BD62ED6C1B8C88F45760A0"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_joystick_20261228",
+    "sha256": "4C3FBA52FE1AB2F38D13B9D490CD1D05925DC02DCA82204790B18431392DFF5C"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_joystick_20261228.meta",
+    "sha256": "D73AAF472032C56CDACC4CE3BDB25C948E847A52ABCC94F50447B8773A0C083F"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_phaseA_camera_20261228",
+    "sha256": "10034055F8F5F43CB1E7AFC7BE49B42CDD3805DE4447554CBD1367EC7BD9E81C"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.backup_phaseA_camera_20261228.meta",
+    "sha256": "4A0C3B53E5A1543D3A2187C913E9D6E2CFF23EB36CB6277370C8E99A01B05766"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.App.cs.meta",
+    "sha256": "36308F90A4C44C6E5671CF65A68F982D68F81E16A3211E20B008FE3639B693FB"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.BallContact.cs",
+    "sha256": "8559FC694B4B14E9BC4CF4F2F09E532CCEEAA121679CB58C7A624A7D5B5CA402"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.BallContact.cs.meta",
+    "sha256": "8BC9EB2A65B9FBEBC848A0985572C036A0EF68BE9469FF1F13A3720FFF343145"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Cards.cs",
+    "sha256": "7387BC785F50C2B65E76D1DD624DC53E0D4897A5AD8EFC8086115676A4CCDC02"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Cards.cs.meta",
+    "sha256": "9A405C9AD86BA6845913058CCF16F3E21D89D26B823F1DF6324914475B19A80D"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Catalog.cs",
+    "sha256": "B5F03FAE284EECCB7D7636A9B15A51601F2D078E75E076AF8A76B7553B9F7AEA"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Catalog.cs.meta",
+    "sha256": "FF904E7666ACDA5F8B89BE42AEF23E56933206579514E90E15CA44DB0B8F4ACA"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Home.cs",
+    "sha256": "D671B8123A8DA6BA3615864ABC584B2E626FC690A6D5B32EA112F8F6B791925E"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Home.cs.meta",
+    "sha256": "257612838F6521DEFE590B01DCDC6C76184C477A1275A598B48FE5074D3B6B56"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.HomeChrome.cs",
+    "sha256": "75054F58B0EBF5D141E124AE62BC0F4E01423378B0FC3EDFFB441F01D7C1E2DD"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.HomeChrome.cs.meta",
+    "sha256": "289C34FA308F66B163CC99C279B3677C21DCD57329C205D3E7BDAA7621C0617F"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.HomePremium.cs",
+    "sha256": "3F831B442BA0AA81D9A283D9D6CC09E002D47029C462889988676A092BDE95D6"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.HomePremium.cs.meta",
+    "sha256": "2BAB0271EBE72B2551FD6C1FD5A77B3E5D0111891973ABA6EB2BE99E08757CA8"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Market.cs",
+    "sha256": "39F3996F33619B506AC2C00B7A1F040F54D12FBC4536F8075097D809C5E7E95E"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Market.cs.meta",
+    "sha256": "F589F6698D4A49E470276EAE02E50C674A3F21BAE5465ABA44617040C30EA3F2"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.MarketUi.cs",
+    "sha256": "4CCDF30A07E7BC5D34E1D06B93686750F6B0C8A783D7CC20595BF8D19E9C38B8"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.MarketUi.cs.meta",
+    "sha256": "76F94C83E0E6AE109DDAEFEF14857F22359F5F8569BF22BFB41AE8EB6CC88D8F"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs",
+    "sha256": "AC1404F4F4FA45C810B66F961BA398673605E0CD56FBB5D6809AC6569CD43D1D"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseA_20261228",
+    "sha256": "2B186EB925ED9E297CDB69A5435EFCC54BF62CDF4FD214358941197851065ED1"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseA_20261228.meta",
+    "sha256": "0BF12FB1CB67E41959CF1B53AA24CF367C61953B33E301EDE2685463CABDA31E"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseA_stop_20261228",
+    "sha256": "441FD9C86192ABB7A03AF2D17B0599FDBB3F2C0272AD21673456010C0D7B79A5"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseA_stop_20261228.meta",
+    "sha256": "F55F2FAC75D217186F0028A639412691906D882FE0886581938C8718D68AE079"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseB_20261228",
+    "sha256": "F081FDDC0CF94BB658DA7B7A8D5D48AD3F3CFCC825A2FC695CFA60BBEF493987"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.backup_phaseB_20261228.meta",
+    "sha256": "8E37F463AF63DB4DC33B3E320EF90CB564B995DB9573A250A8664BF120F7D22A"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Match.cs.meta",
+    "sha256": "FE10DFB912F8C278E11C2A91C90AA29999A0C0C95553BCD666EAB0C41CDBFCE4"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Packs.cs",
+    "sha256": "E54C71F5E4005373B1FEEA875552D3D174A7FFF4D418D9F83FE373EAA562C204"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Packs.cs.meta",
+    "sha256": "045ECB25F41894EA179627BE39C5E6C8CAA3871F1C4F26A887EF287AFB29FD5D"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Progress.cs",
+    "sha256": "6A9F481B9D1511B38A9579451BFB7571370A04B614EB57059F5FA62452CBFA3B"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Progress.cs.meta",
+    "sha256": "2024EF7B6AF0DCFA878B928B8BED248DF6FD099D571DA71DB614DABC26FF74FE"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Save.cs",
+    "sha256": "BB7B4544F6F1BFED41E7AB4F8887BF4429DBEDA8DAF9F16C3835F918E8551266"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Save.cs.meta",
+    "sha256": "A99B2BEE37F30C601E85DCC5537EE6E12E172EBDCFE05FCE8BF02513CBD20F9A"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Skills.cs",
+    "sha256": "0FF3392029404D7EE795343773575E23D485E1F6A839863FF46D978830E602CC"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Skills.cs.meta",
+    "sha256": "68AAEBF1E0F4777AB84A81897919A0195EC66D677392376A5751273874C17CEF"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Squad.cs",
+    "sha256": "53C69136A38BA80ECC8EEDD7EEE14FCB95BB08851BE9C76453F3B386C5DBB672"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Squad.cs.meta",
+    "sha256": "7F41F8C8526F7002EFB3F2227D369A530261D796744078D1DCE637F1F7168A0C"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Stadium.cs",
+    "sha256": "868789E79ADACDDBFBB4F0C78E2713213C7424F911F07AB96C3146D32DA82D77"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Stadium.cs.meta",
+    "sha256": "1ACA93F011B23F13276C6EC7E8D7B7E619BBCC550D0025CEF43292C47BE7E0A2"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Team.cs",
+    "sha256": "E637F821A6A97FA30F46A7CEAA2B5A341962A1E8B7E00F9D7BFE1AF62AF32311"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Team.cs.meta",
+    "sha256": "F25932B60F08DBD3F2317607F7D580753320471F6076B89DB6CB007BEDC33F1C"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Team3D.cs",
+    "sha256": "82685BC4364E2780883DEF53452420FE8263D120D91A324FABB0B2B3D997B917"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Team3D.cs.meta",
+    "sha256": "E8FB4884962835C0BE9F8C6B5DC91533ED7992155BC27849803FFA77137256A1"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.TeamUi.cs",
+    "sha256": "4AC1505B86DFDA05F98DDFAFDBD3F5BD09EB4A4B91CB54162FEFFD8BE3676545"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.TeamUi.cs.meta",
+    "sha256": "46E884DF0B9767A8472BFB529EB0632310189D88A4C4DA7B94E00071C2DD6789"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Training.cs",
+    "sha256": "2D80CF1791294ED40D5C28FC42A78340BE6CC0C2B1C3D8CF342B656D776915BE"
+  },
+  {
+    "path": "Assets\\Scripts\\FutPro.Training.cs.meta",
+    "sha256": "BD76207949D1490B12C764345450CF370CBD3B54A08AAEEB016EDCB9985280F8"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay.meta",
+    "sha256": "93FB38A5051E6D8CD85E5761A22990ACACFF6759916C62EB2C85AABABD4D3CD9"
+  },
+  {
+    "path": "Assets\\Scripts\\MeridianoStadiumPrefabReference.cs",
+    "sha256": "81B962EB33FADA2F7849382B39AF5A78B53BC255FD6BFB029626E2729BAE628B"
+  },
+  {
+    "path": "Assets\\Scripts\\MeridianoStadiumPrefabReference.cs.meta",
+    "sha256": "81E6D86B7463AA35569D07F09B70E23A080DBEF501FD1E0ECA7E5AD6F53C3E32"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerActionController.cs",
+    "sha256": "764069A7F1434C5F26D03D098949960746F6B63F19387BED47FCB7E7F37855B4"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerActionController.cs.meta",
+    "sha256": "E49B27B0F9F0D7C587B89134637EE8B85F50E3E27D793DC3763EC4EB208E3B27"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationBridge.cs",
+    "sha256": "6D50FC7477CE2B24CD99345CC8655363E84EE887298E6C62507CA65C655D2CA1"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationBridge.cs.meta",
+    "sha256": "7FA8097F613BE79778178688CA48A2402123A82814C6EF780EF4EB6842252172"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationController.cs",
+    "sha256": "350567CF1AF37746385D50DC70D77A2713E95754B90B5E15FEEA610878F67BD9"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationController.cs.meta",
+    "sha256": "657D04441E060F891CE942B0C4C0510CBECD12919991201C492AB33A6FBF7C87"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationStateMachine.cs",
+    "sha256": "04AB5ADC9ED66EE61A785D90B32FBB29AE1F49148B47C8AF6220DDE6966E10ED"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationStateMachine.cs.meta",
+    "sha256": "39E8D2EF99205AC57C4DC65D906E5BE41CA896BBA14A1DE6DF5609D6F70C973D"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationTypes.cs",
+    "sha256": "B29827801355BBBF2C656A68B78960E145CBF152A4626C390B59A3A14648ADD1"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerAnimationTypes.cs.meta",
+    "sha256": "F4B072175C2EED5496E8C0E3530DD8A791FBA53F84C4E765B8CD79ADD2750646"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerLocomotion.cs",
+    "sha256": "3AC89FC3F496D1624C3D2CCC692522DADCE16AC2227F1D1B5C15905CA313509D"
+  },
+  {
+    "path": "Assets\\Scripts\\PlayerLocomotion.cs.meta",
+    "sha256": "7DE9F4AF34E4CF78BAAA5E2BCF82F5A7F89E4B12B5A001411CB02867BC7744E9"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.GoalkeeperAI.cs",
+    "sha256": "18F3D2C7D9DDA2C3D6D419F9A8F9BEDD45C5AFC7169FB575CD86870CBC2B2D90"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.GoalkeeperAI.cs.meta",
+    "sha256": "8E19EFE75DBC9B51F3D0B87F244A27640075009288AD9BA93C0734E7312F0589"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.LocomotionAndBall.cs",
+    "sha256": "4BCFC1059409D24FF928217D415A31622BB864F1D21B2DADCDB6D9D51E5AF9C2"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.LocomotionAndBall.cs.meta",
+    "sha256": "CA6DE4A6615EAAA3417A27A52C85864A60320F7DA80EED367CF50652E77D3E08"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.PassingAndShooting.cs",
+    "sha256": "8B330CBBAC7C88B58F45C4D526E99BA203CF65CF2B7D2C7606D0FDA32A1AB5D4"
+  },
+  {
+    "path": "Assets\\Scripts\\Gameplay\\FutPro.PassingAndShooting.cs.meta",
+    "sha256": "9FA628F84109B03CE04C62D10FFA83189D1DA046857A460DA5770DB15040D188"
+  },
+  {
+    "path": "Assets\\Scripts\\_Backups\\FutPro.Match.cs.bak",
+    "sha256": "C3C1A7A837630A9EC50140D7C1E6590CE3A0A21891AE206D59EAAABA6D1D3B7E"
+  },
+  {
+    "path": "Assets\\Scripts\\_Backups\\FutPro.Match.cs.bak.meta",
+    "sha256": "A684FEA502749A1B04C03182C928C3E252950BDEA999FF9CC70FAB0716F31271"
+  },
+  {
+    "path": "Assets\\Settings\\Build Profiles.meta",
+    "sha256": "B7D5FE705EFF71B35B728DB9732D79BED5B7FD578AFA46C93D3B62A02458A358"
+  },
+  {
+    "path": "Assets\\Settings\\DefaultVolumeProfile.asset",
+    "sha256": "57BEAF2B3DDE4C4A612F41B5E661778BB9626FD4B6CC898FDD5C937D55F7DCE1"
+  },
+  {
+    "path": "Assets\\Settings\\DefaultVolumeProfile.asset.meta",
+    "sha256": "EFBCB026CEE6B8E32FDF27018C06B0515296A6CCBB43969E792FEA270310700A"
+  },
+  {
+    "path": "Assets\\Settings\\Mobile_Renderer.asset",
+    "sha256": "AA93274C9521FA941170BECEC9E87C5FA36B8587EEFD5EEB5C0EED0D1D4B1DBE"
+  },
+  {
+    "path": "Assets\\Settings\\Mobile_Renderer.asset.meta",
+    "sha256": "A148EE2B4987B05B8FF7AE5F9BF84916184F77AEFDDC821DCEB551F5A69F8179"
+  },
+  {
+    "path": "Assets\\Settings\\Mobile_RPAsset.asset",
+    "sha256": "CD9206FFE68CB090A46AF72F27E7DCEE3E4B3C7402418F1E345CC41F7B9DE630"
+  },
+  {
+    "path": "Assets\\Settings\\Mobile_RPAsset.asset.meta",
+    "sha256": "53EA46647712C615FD1A3F2E0DDDFA8559EEEDC649E9A1DBF93FF913DE28544C"
+  },
+  {
+    "path": "Assets\\Settings\\PC_Renderer.asset",
+    "sha256": "3D0B01D8DED3327263B6690BE128A3DE58D17C514943AE42FE743A3E084A9C79"
+  },
+  {
+    "path": "Assets\\Settings\\PC_Renderer.asset.meta",
+    "sha256": "B5DF8DDB2708C6ED4C133A5FF9EE95A75CC20E4EE3ED6181366A61AEDBAF31EC"
+  },
+  {
+    "path": "Assets\\Settings\\PC_RPAsset.asset",
+    "sha256": "A02F9085416C285DBC313B92F93E83F9CC00D8B6872AA2AF4A3DA97FE2A79A4B"
+  },
+  {
+    "path": "Assets\\Settings\\PC_RPAsset.asset.meta",
+    "sha256": "BB469B9B6F318E9E9BED29C3B2E73E79371C04743C6F95DD6603941F1CD3E53E"
+  },
+  {
+    "path": "Assets\\Settings\\SampleSceneProfile.asset",
+    "sha256": "A8677D4BAC051D24CAA11CD622E39F968155EE277BFCE132274F1DE225692FE9"
+  },
+  {
+    "path": "Assets\\Settings\\SampleSceneProfile.asset.meta",
+    "sha256": "2E23ABC214069F0ADBF2B2207F1DB54BE7876629EC2A3681D0F4AA5B61622EF0"
+  },
+  {
+    "path": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset",
+    "sha256": "530ED5694F6B8B5662DB44E4967E4F3C363C983860F7CA13BFE14C2E1C5AA371"
+  },
+  {
+    "path": "Assets\\Settings\\UniversalRenderPipelineGlobalSettings.asset.meta",
+    "sha256": "F61661D8BC8DBE531DAF09F6211EF978C7BA145C9207C8E76524396AE0722D7C"
+  },
+  {
+    "path": "Assets\\Settings\\Build Profiles\\Android™.asset",
+    "sha256": "E9A393E408DEAC25A7D9303A6A848051562F05F857F7A5B39C3925A5AEACF827"
+  },
+  {
+    "path": "Assets\\Settings\\Build Profiles\\Android™.asset.meta",
+    "sha256": "1ECF62544F7B114E0921F521EE0EF7E6DF2CB055E956FE52544EED60989CBAD0"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas.meta",
+    "sha256": "4CF3412A1BC1BEAF7E9319EE5DECBB4D4B6E66AA1AFC02502C62F4BB8143F5D2"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\game-data.json",
+    "sha256": "B4F22634099CD995EF993AC9A6DAD1D7AAA1C83079720A24E957A551B71DAFE9"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\game-data.json.meta",
+    "sha256": "620F3A49342F858C24E8A22CEAD3581E93651FEA3FA86E88B8B14ABFC6BADB0D"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\bronze.png",
+    "sha256": "21F038E4C6D5A691D6000E8B6A06D0C0FD486ACD0298F31389D729B9A81498DB"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\bronze.png.meta",
+    "sha256": "1C863535487F8070B8290A76F171C3DEDBAFA213A14245A433728D86B20146F6"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\elite.png",
+    "sha256": "6592FA4F9AFCD5689C3788F28C2A9319CC2851D07AD84A5D568A218F74642671"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\elite.png.meta",
+    "sha256": "F25B9AF7E6F0921F3E636EF570EC576356BC43DF9984D254A9E49D992AF8BE9E"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\idolo-comum.png",
+    "sha256": "2494B3B8B1D3324530F0D30D10F7F14F9A0F109EC3DD4A7E1BE7F5BB78BA7C49"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\idolo-comum.png.meta",
+    "sha256": "F624F6FD253ACECDB59E685006C9DDFCFB489CD85E13C4281778B792FAA4BB55"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\idolo-lendario.png",
+    "sha256": "79D0FE6DC9BEBE068D8AEAB03003EAF274BF85AE064BD489943A9892F5AD3AE1"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\idolo-lendario.png.meta",
+    "sha256": "52EB30D04BA164C1648A27C342008879E753FBA4D5043DF70EBD97C2C160ABFD"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\lendario.png",
+    "sha256": "F7E617EE8E86B171DAF00C44E01F2643C386693D105101D3C5743F441ED998B6"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\lendario.png.meta",
+    "sha256": "E8D899599161677C53F90EB883B4A7F5991190C3743104219E812C2C004E0088"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro-classico.png",
+    "sha256": "D7CAD2E963A0DDB929D9EE751C96FED81A5A760A150468ACC36D1177E4496A9F"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro-classico.png.meta",
+    "sha256": "143FB01547EFAAF49AAC2CF60487A4ABA21F86E7FFE7670AAE8A482C326E8C93"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro-raro.png",
+    "sha256": "703705254197E2872A7F58B19D6BEF2392069A4C18DF48EF438453F9EB45EBD8"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro-raro.png.meta",
+    "sha256": "6C97A00CBCD47A07C43868909B749C48CC95E5CB3C7C3B94D1528CDF52C627F6"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro.png",
+    "sha256": "1BD6FF7221C2CEEDCDF5A28CCA426B6903091EB62FD2B79CC9CE2E3BCAE9680D"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\ouro.png.meta",
+    "sha256": "82639D5BCC51F3DFDA748235C666189BFF936FE8E6285BC51C091E7C58323259"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\prata.png",
+    "sha256": "5F74C8932086EE86992FA4E673C6817C9A954A85A7679798031DE29AD3D83811"
+  },
+  {
+    "path": "Assets\\StreamingAssets\\cartas\\prata.png.meta",
+    "sha256": "AAF53BB4AF3A0F974C68B5C8D54DCC3ECA73731466398CCEA433D6112956975C"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Fonts.meta",
+    "sha256": "11E80153FA39B86EFADB8917ECDE12A0402FE0729F2C88F6F8D1999F3FB04748"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources.meta",
+    "sha256": "167448559DB07C9857B206A0F5A0AEDCD6A6DAD900D618B35B0702D636573805"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders.meta",
+    "sha256": "C109EB7E331AFFEDB377F7051DF3D4881F8529B65F9593234585713E6E94ED30"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Fonts\\LiberationSans - OFL.txt",
+    "sha256": "37F8552E9A874EC10710DC0EDE6A9ADF168E6609FBD02A507F35629373B85A48"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Fonts\\LiberationSans - OFL.txt.meta",
+    "sha256": "5DBEC32C014C17D94674AF5F1494D49B42BA00EDD50397F895F088C868CCBF86"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Fonts\\LiberationSans.ttf",
+    "sha256": "E5B0AF421EA2BFBC1AC8D251D647268087AE82786234C57F757D1F0B90FA8B49"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Fonts\\LiberationSans.ttf.meta",
+    "sha256": "E2E35A015703584FB119355FA02631764D111C3E112D32519801D46BD697B596"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials.meta",
+    "sha256": "8917470A9265BEB1EF55A28C6A3718EB12EC8004554499998CC345056247995F"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\LineBreaking Following Characters.txt",
+    "sha256": "3A73E5FFE2510756DD3C2E982FDC1218B4BE82C6E21ABDE88070D6860E1BC8E6"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\LineBreaking Following Characters.txt.meta",
+    "sha256": "D5A86D8B7DB6AA3CA6F4A63750EB94E0C42A64909B47D8C6C6F2565845534490"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\LineBreaking Leading Characters.txt",
+    "sha256": "62D3F4D5F64AAF885692D2D13A8313F6918E6E4C5AEB3990A43F614652BFD89C"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\LineBreaking Leading Characters.txt.meta",
+    "sha256": "6A925814D5E251A0CED6DE210DB2BACF2DE29B4F0DC2991E85C908632E9565E4"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Style Sheets.meta",
+    "sha256": "1FDF0423552F46284FB97894F36ADCD34D32E595AAF5C7CF1CE38A2349FAAF89"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\TMP Settings.asset",
+    "sha256": "7BE438062CDC296835A1258B68BCBEB8E9FDC4B01EA27C05A24A1074260F7424"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\TMP Settings.asset.meta",
+    "sha256": "A65193B095EC3606789A3191751A837704CF52D4F461993AE7903024C6D43F45"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\DefaultFont.asset",
+    "sha256": "9566C01F03CDD1D7DD559CA41299314D84096746DEAC8927D4D4E9BC5E0BA779"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\DefaultFont.asset.meta",
+    "sha256": "90D6746B4A89673372E73AF78A94772EC0EA49F8CEBB5BFD9E313913CB677A91"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Drop Shadow.mat",
+    "sha256": "B6B65C34E4907DD3006C2217FC8A4CEF81B6DA24DF0A3DE8E2288199EB6C5A9D"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Drop Shadow.mat.meta",
+    "sha256": "EF2EEE63B288D47823DA38109E3E8C879F4717A82DC662AC2D5E2460DACDE698"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Fallback.asset",
+    "sha256": "E2D77876F2B90D98BA2424F6FC32B1403EA701DE8FD24A8FE8E571ECC3CDC10A"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Fallback.asset.meta",
+    "sha256": "D6D86504040CF6E736767FDA9BDEF494AFB06D5304384243E2DD703EBA3A4A3D"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Outline.mat",
+    "sha256": "25874340976D40E9F9E8ABF731B7F32E5A478541DEAD9288140BD60C7A3287D9"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF - Outline.mat.meta",
+    "sha256": "A8CF0EE9888A163E892368B4660B9C62A7375E7F8AFDB8EE02E5C91CA1CDB355"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF.asset",
+    "sha256": "AC9CC9A1AB21DC484B861E531EA7D5F78938259450AE96CA139EC643D7EFF5C7"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Fonts & Materials\\LiberationSans SDF.asset.meta",
+    "sha256": "37233890984555987CB585551BC885069F2849A9B0D1C2191AF073B9376AA10F"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Style Sheets\\Default Style Sheet.asset",
+    "sha256": "93E073CDB91B7E3D2FA31E2DD13626D7B9D2F327904BA8C3C2B97A3EECFBABAC"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Resources\\Style Sheets\\Default Style Sheet.asset.meta",
+    "sha256": "B832663CA09EC7AF8C8E816FD91A718B2AF6C21AB4F126FA818871AD53BCE763"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\SDFFunctions.hlsl",
+    "sha256": "3FCCF8791239FC9D7151896594DED99EDA92BF454BD53E9D0A29D5F49123A73B"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\SDFFunctions.hlsl.meta",
+    "sha256": "E1D0C5347B3C55930759F5BC0985E11611A4B2FF22EEF24523EB108687BD1642"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader",
+    "sha256": "42892A52F22BDDE6D482CF2DA5F35E4B813063FC6FE42189EEE5562080079494"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader.meta",
+    "sha256": "91BE1D5618A7DA33C878E20CF2BE3E13B897D4976C70BDE0CDA7A67DBD502CD2"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader",
+    "sha256": "B50AFC7EDC8A710F8B4159149B2391E7238B5E4076CC0EA2119090ED29E13B4A"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader.meta",
+    "sha256": "7430F3E97AE1B46F34E1CA75508705BB7B944307C41DC568EA728011F327086D"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader",
+    "sha256": "1D32F34C71276C1321AA0540A2410E15808743A38B2026923045A4DEC4A79B58"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader.meta",
+    "sha256": "3D462E6F8BA57F45DC5E6000020DB066C36ED5A1A24F74F749727812373C2325"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader",
+    "sha256": "A0D318756CBA0F95A7052C387E629D0ADD3E9A4125C8333F1D1ED591AF5F17CB"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader.meta",
+    "sha256": "FB8FC84B612E19C169CDF3596195B416E68D227A8987A0EAA90D8C137FB69797"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SpaceWarp.shader",
+    "sha256": "CDC87D1DF815B00E49CB2FD3010E872FDF740F89F81C915FD1A3D974BD8A596E"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SpaceWarp.shader.meta",
+    "sha256": "BC7460EF63F01A2B0B6751D2B884E2FD9722B47154355A8FE3DEB2AE785C41B2"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD SpaceWarp.shader",
+    "sha256": "40F4D9F424E2B72CB80AF23439F383BC9502582780436222D84806CEDBB8797B"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD SpaceWarp.shader.meta",
+    "sha256": "F7D4082F4E7C62A4DB152EE4C1432F41F53CAAF8D364862215D1AC27DB520B6A"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader",
+    "sha256": "2A991951B00B0C052363A1025F655450054325437B3D13C2623A987C8EC77C30"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader.meta",
+    "sha256": "BEA74D576F181A8BB04B8CF02EEDD0136540325ECB2824928A3AA52C75ADCB13"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-HDRP LIT.shadergraph",
+    "sha256": "BF68062F68B38B588ABD1C354F64E905F824D9A2C47F92EBDD70A32989EB2097"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-HDRP LIT.shadergraph.meta",
+    "sha256": "D1B70558E8B974D918E13C010DB6D375FEF815BA530BC2421AB031AA3A784EE8"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-HDRP UNLIT.shadergraph",
+    "sha256": "8A969C2D775079CCE4E1C45D5EB6D3964B27D44DC884178363050C74FD5E9742"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-HDRP UNLIT.shadergraph.meta",
+    "sha256": "8CD498CE8F6ED2E7C0560D605EB912455CD6FDAF09A4D545D9743F63B3426BD0"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader",
+    "sha256": "41CFF58473557BF760D03513A8C098F43A24E4EEB4C8CCD7D828C045A338A9ED"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader.meta",
+    "sha256": "3744D078F9A8B6D3C5D9BCA51E43F9223544FCAFAF9396E121F49EA84A0609D3"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader",
+    "sha256": "FB286386D0592CE6D63EB736F180B4B0F638EC538B0855AA54767A438EBD1173"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader.meta",
+    "sha256": "1EECA1536C7506F79D4D877B866A5FB88DB8F402634E091B6D78AA9D21C9D18B"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SpaceWarp.shader",
+    "sha256": "A3B57270E9FA24EE64755F191755D63ABF34F7050E4172B988CC1622F051B55F"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SpaceWarp.shader.meta",
+    "sha256": "8F8955CA75950B16C9A6A23F2F37AB3ADA23F3FF2E06F29D9516C617864E573E"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD SpaceWarp.shader",
+    "sha256": "030F4289A3B041BFF42831BD0A0AC08D22700F257EAE38CE3DCF9366478A3CE0"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD SpaceWarp.shader.meta",
+    "sha256": "E0DCD630980B5847605E5C5EC58898BC3D9EEDF17588FC42155CE2AB0D255321"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader",
+    "sha256": "8B30C140F6AF9134392FE6ECF4C0676DB73F873489AC52ADFB47BBD288CB51B8"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader.meta",
+    "sha256": "E3412891B9306B017E60CBA4AE4F6D258EE8B161D986DCDE9CEFB3D60345514D"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader",
+    "sha256": "DD92066FCCFF4CE3C49EAA1E13C9FA1A9427E864B2FCB57E1E010C5E47459AC1"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile-2-Pass.shader.meta",
+    "sha256": "65ECBCE6F1621F2D7DDC5E6004DDA5E55E1F58EC6E01178F3691E1E81E01DE55"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+    "sha256": "A954EA0FC2C7C03AE3FEEB717BC5B06D478B31886C776C8809A1FA1D0AE08927"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader.meta",
+    "sha256": "F2112F50C72762D4E6731391495EA11F76975D677B698E9BCFDD38275EA18F9D"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader",
+    "sha256": "F9FAE5906DD37D89298338953294459975DE58A5421E68DD9E82A79794B95509"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader.meta",
+    "sha256": "95AA060F371EE503A22C0A0B018E029C0328BD82B9317FEAA784432B0A787343"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader",
+    "sha256": "5DADB68B56429547918B392626E9AF8FD5173936D20BB43CFCA58DFA00947257"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader.meta",
+    "sha256": "42439F5AC7491998F562E8EDE73D64C3512953EB99FB1B49E833F5D9999A7660"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-URP Lit.shadergraph",
+    "sha256": "E0148CE8E5904232A4E711376A45B7AF2A007FB9690C5A69C1CB4952A696CDBF"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-URP Lit.shadergraph.meta",
+    "sha256": "4C36ABF5F2611C9D2CB04E7DA8C30E42077503A17CB218020E171B6D3FF664F7"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-URP Unlit.shadergraph",
+    "sha256": "DC15B6819AD87A4B34ED888AE2C274624EFC0ADA902D1A9E7752D87922414DCC"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-URP Unlit.shadergraph.meta",
+    "sha256": "F1EF815E2672FD770F47EE424C64F7ECDBDC642B7475828C29DB032586AA10B6"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader",
+    "sha256": "10EFE6D4728474A09970B857FAF37913793E168DC13DBD4D7316B54B37615D97"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader.meta",
+    "sha256": "0897FB06D170043FFFA2D28783B347BBAEE87A3F09F08374CA44B2C3848697D6"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader",
+    "sha256": "AF669BB9AE136C8099F8E0A94A6933FD2F1E1FB0A6842129939A319FAB4B8DBB"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader.meta",
+    "sha256": "9609584C5249687F3765F0018A93DFD6445C7E35D5AEE4E87556F111C8852819"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Mobile.cginc",
+    "sha256": "D9D43DDD9810476162F21B42477D9CE2CDC4E6CC7571D354C3253AAFC6673EAD"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Mobile.cginc.meta",
+    "sha256": "2E16FA15EF884A60A402D8B696F8B09E5315CBB468BA223D256030C7FE2B0667"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc",
+    "sha256": "66DB1F03E8D7A413EBA79BCB6602FDB2DE710B586F34A6F2584ED6F68F028E90"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc.meta",
+    "sha256": "EDACE33591894D86D9A4144466FB3606E538D3341030FE22F908551755120EA5"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc",
+    "sha256": "244B442520282A66363D121C8D2AEEB30BB1E72CBBADBF41CE68D9100322ADE5"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc.meta",
+    "sha256": "247746F3A4E39DD24D1AD99E4FAE03AE8976586307948B2846529A876DCB0A63"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro.cginc",
+    "sha256": "14EDB7D7B88CAF2B82CAE68200ABE895E5B5B3474C3FFFBF0E9B4B09A4E2467E"
+  },
+  {
+    "path": "Assets\\TextMesh Pro\\Shaders\\TMPro.cginc.meta",
+    "sha256": "A9CF9D5431B809E36B8FFFF4377B5EBDA7D386A36D48838CD134BC09F3CAEC6C"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Editor.meta",
+    "sha256": "7036BDBC8AF05799B5FD508484343B35C28A68B390198DA4673D34357D7D667F"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Icons.meta",
+    "sha256": "546E7D7AF6B4D5E17D284C8F1188D05472E681911B8359905EE9B9E20769A106"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Readme.cs",
+    "sha256": "BB2E692EBFAB803E97F21693BE8010D3C6A1A3DCCF16F573935DC7438410CC2C"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Readme.cs.meta",
+    "sha256": "80A3DF9969FAB6E656583EE9BBCA884D0507E2B7DE3417F6EA3118FBA901CD60"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets.meta",
+    "sha256": "930D0C8276CEA1559A3E315F8500EA6CA8B58D980EEE3B44AAA1D461742C47E0"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Editor\\ReadmeEditor.cs",
+    "sha256": "E6F267A909F9EFFBE6F5E0D068480519E25AAB6D53AEE13BC330296F34CF8139"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Editor\\ReadmeEditor.cs.meta",
+    "sha256": "F59080B424C16FA13EDD105BF006FDBAD98C11FCE0C921043E63C8877F144CD9"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Icons\\URP.png",
+    "sha256": "1D17A9FF3537859ABE2C008603D29D90CF43191AE77AA386167CC65E53BA03D9"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\Icons\\URP.png.meta",
+    "sha256": "B330F1FCFC4E6CECCC95FC34A38434141603469B135633E1C4E8A03C19F9FDBC"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditor.uss",
+    "sha256": "DFFAA875912D410A9EC426F47D29179094837E7C98893A6F7067D3F7D1DD93D9"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditor.uss.meta",
+    "sha256": "0B7D3988E424498E61B8AD246996CBDEF616DFCEEEADE3D8EBE974546F13F5AE"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditorDark.uss",
+    "sha256": "55520CCB7AB7E06C25283F608A4391F25C3A62E19F4BD8EE270BB80FB50F3FF8"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditorDark.uss.meta",
+    "sha256": "E42F7F9DDA8A158EBE18760E1AD684EB113EF70061A046955DB87592610BD8F2"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditorLight.uss",
+    "sha256": "5E9ACE1270007DC66B8B1C29063DE8D3A6F056485AE116DFA38D2C5519334445"
+  },
+  {
+    "path": "Assets\\TutorialInfo\\StyleSheets\\ReadmeEditorLight.uss.meta",
+    "sha256": "0E4AF29F8ADDCCEE1C225BD695B280D2E712E59B8801B574481A934F7F78C2ED"
+  },
+  {
+    "path": "Packages\\manifest.json",
+    "sha256": "FA4127E5372F4B12E798D17C722F885D8FCDFFE0C4136F97F18EF31553CCCC06"
+  },
+  {
+    "path": "Packages\\packages-lock.json",
+    "sha256": "9149DE00FBEC205FBAC7A84963873B5A834FDE4973B49BA871A58F2C0D2DD27A"
+  },
+  {
+    "path": "ProjectSettings\\AudioManager.asset",
+    "sha256": "AEEDEB3243F07B61DBBE854AA08B5EF6F0B5274DD9852AD9F6129DDE3E105A31"
+  },
+  {
+    "path": "ProjectSettings\\ClusterInputManager.asset",
+    "sha256": "40E65DD214BF254955D2C8829CA8CE2130FD3510485560CE012E9A1DDD93E623"
+  },
+  {
+    "path": "ProjectSettings\\DynamicsManager.asset",
+    "sha256": "BF017B547BB77CE3443DD5287DDF2516A74FD167F4F2EE5D798340694F51776D"
+  },
+  {
+    "path": "ProjectSettings\\EditorBuildSettings.asset",
+    "sha256": "04CF9AC234FC42E81DE39FAB6BE605A80C7FCDD831AAEE0F67F45FC86007DDE8"
+  },
+  {
+    "path": "ProjectSettings\\EditorSettings.asset",
+    "sha256": "DA2EB79F1111D5B7564E56896C8BCAD6DA1993F0FE1C85A0C1BBC18E8D054688"
+  },
+  {
+    "path": "ProjectSettings\\GraphicsSettings.asset",
+    "sha256": "B3614C6D20A98E9522BE473011849DC5228E6156B8721D68B4B6ECED9CEE0A67"
+  },
+  {
+    "path": "ProjectSettings\\InputManager.asset",
+    "sha256": "7A1BB836A1008D26D0860D143E9D9DF7CA41731D30A72901B518063819C62DF2"
+  },
+  {
+    "path": "ProjectSettings\\MemorySettings.asset",
+    "sha256": "1E8379A461B10AE09F3F696911088C16875D63E87ED5F2D95DF9E1892703F9FD"
+  },
+  {
+    "path": "ProjectSettings\\MultiplayerManager.asset",
+    "sha256": "B1BD740A5686523CABE9C0681E037B33908BD1765491B95A3C6AF0F68F7D2FBC"
+  },
+  {
+    "path": "ProjectSettings\\NavMeshAreas.asset",
+    "sha256": "80106CFA7E6181A1928B142C075F3E510D527441E3D79BC83590E4AC91E7CD66"
+  },
+  {
+    "path": "ProjectSettings\\PackageManager.policy",
+    "sha256": "A1AA8217972514684A1A62A18D2F72B439D19FD3D461BBBEC8EC6CBFAF525BFB"
+  },
+  {
+    "path": "ProjectSettings\\PackageManagerSettings.asset",
+    "sha256": "F281D96E785DF430D30CE0A515F4FE5C625EF44467125879F4B9F4CB087E1578"
+  },
+  {
+    "path": "ProjectSettings\\Physics2DSettings.asset",
+    "sha256": "D57A0FE55659C33879E8B70BC01C5EA9CDF082069DAB649905C6C5138531E6EB"
+  },
+  {
+    "path": "ProjectSettings\\PhysicsCoreProjectSettings2D.asset",
+    "sha256": "BEDC5339A832C60DC3F11B84ABC4F4384DBFA20B0CD9AD6C444B907E751FC35E"
+  },
+  {
+    "path": "ProjectSettings\\PresetManager.asset",
+    "sha256": "29C125923FE6E29F90190D4FCE1C82D660E7051546E2C9D02908D18C9CF2436C"
+  },
+  {
+    "path": "ProjectSettings\\ProjectAuditorSettings.asset",
+    "sha256": "CD1E86592DC2960DD75591FA2ED726033EEEE50BF4F7C8C40B093EF17F2CB02B"
+  },
+  {
+    "path": "ProjectSettings\\ProjectSettings.asset",
+    "sha256": "20A4C6604522334ADDB2F336D028FDB52BB72670D001C0E390B927442E3A27DE"
+  },
+  {
+    "path": "ProjectSettings\\ProjectVersion.txt",
+    "sha256": "AE20BA5ACB5F301326DBC63334F1CE9A837A1DA36C4ED2F2D85079646468A166"
+  },
+  {
+    "path": "ProjectSettings\\QualitySettings.asset",
+    "sha256": "7FA3E21095B718CECEA9E9BEFEB6D56ACED5ECA369A1C5844214FC3E1ED7F415"
+  },
+  {
+    "path": "ProjectSettings\\SceneTemplateSettings.json",
+    "sha256": "BB9098B3BFCDE78D93E264B96F7B77B5430E64E8C57A7AAD7F5A5D9C3945E16A"
+  },
+  {
+    "path": "ProjectSettings\\ShaderGraphSettings.asset",
+    "sha256": "CDBA1E5D65BCF6E3269D76ED3E60B6C21F98322002996642C9D74F1EB89F6B91"
+  },
+  {
+    "path": "ProjectSettings\\TagManager.asset",
+    "sha256": "23FC56B484AA3D7EDF5914CD3591F7A823CCEF5E3F3496F8A51F30388EAD63DC"
+  },
+  {
+    "path": "ProjectSettings\\TimeManager.asset",
+    "sha256": "1A83E54ADBBDA7C9F4851103A0C6AB7F6448A3343D4EA5B7620452FA08416ECD"
+  },
+  {
+    "path": "ProjectSettings\\UIToolkitProjectSettings.asset",
+    "sha256": "2A3DFC8D3D533F2BB391D360BEDFB829209E28E180E9A64675713421AD8B88C2"
+  },
+  {
+    "path": "ProjectSettings\\UnityConnectSettings.asset",
+    "sha256": "428C3037CF3BFEAD2E21175D2C4CC6E260B51C9DA25DC06516C40B75744939B4"
+  },
+  {
+    "path": "ProjectSettings\\URPProjectSettings.asset",
+    "sha256": "9AEF6546A46B21F00E18FB0125F135541F442F0F78496F2A610EE13DB9B5D643"
+  },
+  {
+    "path": "ProjectSettings\\VersionControlSettings.asset",
+    "sha256": "E7BDA45BF7A394745FEE1316E6C71FA676004D591AD1F3AA247FD3E4CEB86071"
+  },
+  {
+    "path": "ProjectSettings\\VFXManager.asset",
+    "sha256": "F066C6483919961332415EE64204F74FE52F38C02E82892EB02B7A5B2E381F0E"
+  },
+  {
+    "path": "ProjectSettings\\XRSettings.asset",
+    "sha256": "EDD2BEB4A2E388312B4B7DA241AA51070434005D82C59363F1237DD2E567585F"
+  },
+  {
+    "path": "ProjectSettings\\Packages\\com.unity.dedicated-server\\ContentSelectionSettings.asset",
+    "sha256": "6E3B3ED3D04FD2567FCE6EB7B44AC449E7071276D9881B5043C2EA464E1C0845"
+  }
+]

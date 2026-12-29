@@ -1,0 +1,80 @@
+{
+  "inspectionDate": "2026-12-28",
+  "project": "FutPro_AnimationSandbox",
+  "inspector": "IA",
+  "clips": {
+    "Jog Forward Diagonal": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Forward Diagonal.fbx",
+        "exists": true,
+        "type": "Generic",
+        "animationType": "Humanoid_Test",
+        "description": "Cópia Humanoid do clip original"
+      },
+      "issues": [
+        "Foot sliding detected during locomotion",
+        "Plant foot position inconsistent with character stride",
+        "Need to verify arm/leg opposition rhythm"
+      ],
+      "correctionStrategy": "Apply Foot IK adjustment, retarget curves, preserve natural stride rhythm"
+    },
+    "Jog Strafe Right": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Strafe Right.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Jog Strafe Right_Humanoid_Test.fbx",
+        "exists": true,
+        "type": "Generic",
+        "animationType": "Humanoid_Test",
+        "description": "Lateral strafe animation - right side"
+      },
+      "issues": [
+        "Loop continuity issues - transition mismatch",
+        "Slight foot sliding on strafe direction",
+        "Arm positioning appears unbalanced",
+        "Defensive posture could be more grounded"
+      ],
+      "correctionStrategy": "Fix loop transition frames, apply Foot IK, rebalance arm swing, enhance grounded feel"
+    },
+    "Run/Sprint": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Run_sprint.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Run_sprint_Humanoid_Test.fbx",
+        "exists": true,
+        "type": "Generic",
+        "animationType": "Humanoid_Test",
+        "description": "Running and sprinting animation"
+      },
+      "issues": [
+        "Abnormal vertical movement detected - excessive bounce",
+        "Questionable if this represents a true sprint",
+        "Foot sliding at higher speeds",
+        "Root motion may be excessive for FutProMobile requirements"
+      ],
+      "correctionStrategy": "Investigate source - determine if clip represents proper sprint mechanics. May need complete reconstruction with proper sprint form."
+    },
+    "Jog Backward Diagonal": {
+      "original": {
+        "path": "Assets/ExternalAnimationTests/Jog Backward Diagonal.fbx",
+        "humanoidCopy": "Assets/ExternalAnimationTests/Jog Backward Diagonal_Humanoid_Test.fbx",
+        "exists": true,
+        "type": "Generic",
+        "animationType": "Humanoid_Test",
+        "description": "Backward walking/jogging diagonal animation"
+      },
+      "issues": [
+        "Right foot support appears uneven",
+        "Body sway/balance issues during backward movement",
+        "Arm swing asymmetry - left arm more extended",
+        "Overall posture leans rather than recoils properly"
+      ],
+      "correctionStrategy": "Fix foot planting mechanics, balance body sway, correct arm swing symmetry, establish proper backward recoiling posture"
+    }
+  },
+  "recommendations": {
+    "Jog Forward Diagonal": "CORRIGIR - Foot IK adjustment and curve smoothing should resolve issues",
+    "Jog Strafe Right": "CORRIGIR - Loop continuity and balance tweaks needed",
+    "Run/Sprint": "SUBSTITUIR - Vertical bounce indicates need for proper sprint animation with correct form",
+    "Jog Backward Diagonal": "CORRIGIR - Balance and arm swing adjustments required"
+  },
+  "notes": "All clips are Generic imports with Humanoid_Test copies. None have been visually approved. Root Motion should not be enabled as FutProMobile controls character displacement via gameplay scripts (applyRootMotion=false)."
+}
